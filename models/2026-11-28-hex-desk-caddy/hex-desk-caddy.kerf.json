@@ -1,0 +1,1080 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "hex-desk-caddy",
+ "features": [
+  {
+   "id": "f1d15d",
+   "type": "variable",
+   "name": "Variable 1",
+   "params": {
+    "vname": "wall",
+    "value": "2"
+   }
+  },
+  {
+   "id": "f2ls60",
+   "type": "sketch",
+   "name": "BodyOuter",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 2.5717582782094417e-15,
+       "y": 42
+      },
+      {
+       "id": "p2",
+       "x": -36.37306695894642,
+       "y": 21.000000000000014
+      },
+      {
+       "id": "p3",
+       "x": -36.37306695894643,
+       "y": -20.99999999999999
+      },
+      {
+       "id": "p4",
+       "x": -7.715274834628325e-15,
+       "y": -42
+      },
+      {
+       "id": "p5",
+       "x": 36.37306695894641,
+       "y": -21.000000000000018
+      },
+      {
+       "id": "p6",
+       "x": 36.373066958946424,
+       "y": 21
+      }
+     ],
+     "ents": [
+      {
+       "id": "outer.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 42,
+       "construction": true
+      },
+      {
+       "id": "outer.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "outer.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "outer.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "outer.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "outer.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "outer.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0ei6",
+       "type": "onEntity",
+       "a": "p1",
+       "e1": "outer.circle"
+      },
+      {
+       "id": "c1o4a",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "outer.circle"
+      },
+      {
+       "id": "c20ie",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "outer.circle"
+      },
+      {
+       "id": "c3hwp",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "outer.circle"
+      },
+      {
+       "id": "c4ay8",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "outer.circle"
+      },
+      {
+       "id": "c5kyz",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "outer.circle"
+      },
+      {
+       "id": "c6v4t",
+       "type": "equal",
+       "e1": "outer.0",
+       "e2": "outer.1"
+      },
+      {
+       "id": "c71nr",
+       "type": "equal",
+       "e1": "outer.0",
+       "e2": "outer.2"
+      },
+      {
+       "id": "c8sx0",
+       "type": "equal",
+       "e1": "outer.0",
+       "e2": "outer.3"
+      },
+      {
+       "id": "c9621",
+       "type": "equal",
+       "e1": "outer.0",
+       "e2": "outer.4"
+      },
+      {
+       "id": "c1083l",
+       "type": "equal",
+       "e1": "outer.0",
+       "e2": "outer.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "outer",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 42,
+       "sides": 6
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f3d3vf",
+   "type": "extrude",
+   "name": "Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f2ls60",
+      "pt": [
+       -7.105427357601002e-15,
+       -2.3684757858670005e-15
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "83",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "BodyOuter"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f2ls60\",\"pt\":[-7.105427357601002e-15,-2.3684757858670005e-15]}]"
+    }
+   }
+  },
+  {
+   "id": "f4dtje",
+   "type": "sketch",
+   "name": "Pocket",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f5r36o"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 2.4303115729079223e-15,
+       "y": 39.69
+      },
+      {
+       "id": "p2",
+       "x": -34.37254827620436,
+       "y": 19.845000000000013
+      },
+      {
+       "id": "p3",
+       "x": -34.37254827620438,
+       "y": -19.844999999999988
+      },
+      {
+       "id": "p4",
+       "x": -7.290934718723767e-15,
+       "y": -39.69
+      },
+      {
+       "id": "p5",
+       "x": 34.372548276204355,
+       "y": -19.845000000000017
+      },
+      {
+       "id": "p6",
+       "x": 34.37254827620436,
+       "y": 19.845
+      }
+     ],
+     "ents": [
+      {
+       "id": "inner.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 39.69,
+       "construction": true
+      },
+      {
+       "id": "inner.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "inner.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "inner.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "inner.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "inner.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "inner.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0k77",
+       "type": "onEntity",
+       "a": "p1",
+       "e1": "inner.circle"
+      },
+      {
+       "id": "c1snk",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "inner.circle"
+      },
+      {
+       "id": "c2jh5",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "inner.circle"
+      },
+      {
+       "id": "c363m",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "inner.circle"
+      },
+      {
+       "id": "c4h5g",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "inner.circle"
+      },
+      {
+       "id": "c56iz",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "inner.circle"
+      },
+      {
+       "id": "c6r5m",
+       "type": "equal",
+       "e1": "inner.0",
+       "e2": "inner.1"
+      },
+      {
+       "id": "c7stj",
+       "type": "equal",
+       "e1": "inner.0",
+       "e2": "inner.2"
+      },
+      {
+       "id": "c8rfk",
+       "type": "equal",
+       "e1": "inner.0",
+       "e2": "inner.3"
+      },
+      {
+       "id": "c9oga",
+       "type": "equal",
+       "e1": "inner.0",
+       "e2": "inner.4"
+      },
+      {
+       "id": "c10yz4",
+       "type": "equal",
+       "e1": "inner.0",
+       "e2": "inner.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "inner",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 39.69,
+       "sides": 6
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "FloorPlane"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f5r36o\"}]"
+    }
+   }
+  },
+  {
+   "id": "f5r36o",
+   "type": "plane",
+   "name": "FloorPlane",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "2.4",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f61hks",
+   "type": "sketch",
+   "name": "Pocket2",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f5r36o"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 2.4303115729079223e-15,
+       "y": 39.69
+      },
+      {
+       "id": "p2",
+       "x": -34.37254827620436,
+       "y": 19.845000000000013
+      },
+      {
+       "id": "p3",
+       "x": -34.37254827620438,
+       "y": -19.844999999999988
+      },
+      {
+       "id": "p4",
+       "x": -7.290934718723767e-15,
+       "y": -39.69
+      },
+      {
+       "id": "p5",
+       "x": 34.372548276204355,
+       "y": -19.845000000000017
+      },
+      {
+       "id": "p6",
+       "x": 34.37254827620436,
+       "y": 19.845
+      }
+     ],
+     "ents": [
+      {
+       "id": "inner.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 39.69,
+       "construction": true
+      },
+      {
+       "id": "inner.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "inner.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "inner.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "inner.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "inner.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "inner.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c04bd",
+       "type": "onEntity",
+       "a": "p1",
+       "e1": "inner.circle"
+      },
+      {
+       "id": "c1eu9",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "inner.circle"
+      },
+      {
+       "id": "c20kr",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "inner.circle"
+      },
+      {
+       "id": "c3ax0",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "inner.circle"
+      },
+      {
+       "id": "c4nz3",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "inner.circle"
+      },
+      {
+       "id": "c570b",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "inner.circle"
+      },
+      {
+       "id": "c64ik",
+       "type": "equal",
+       "e1": "inner.0",
+       "e2": "inner.1"
+      },
+      {
+       "id": "c7lzz",
+       "type": "equal",
+       "e1": "inner.0",
+       "e2": "inner.2"
+      },
+      {
+       "id": "c8y3s",
+       "type": "equal",
+       "e1": "inner.0",
+       "e2": "inner.3"
+      },
+      {
+       "id": "c9eaf",
+       "type": "equal",
+       "e1": "inner.0",
+       "e2": "inner.4"
+      },
+      {
+       "id": "c10lid",
+       "type": "equal",
+       "e1": "inner.0",
+       "e2": "inner.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "inner",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 39.69,
+       "sides": 6
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "FloorPlane"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f5r36o\"}]"
+    }
+   }
+  },
+  {
+   "id": "f7njpi",
+   "type": "extrude",
+   "name": "Hollow",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f61hks",
+      "pt": [
+       -7.105427357601002e-15,
+       -2.3684757858670005e-15
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "80.6",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Pocket2"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f61hks\",\"pt\":[-7.105427357601002e-15,-2.3684757858670005e-15]}]"
+    }
+   }
+  },
+  {
+   "id": "f88255",
+   "type": "plane",
+   "name": "RimPlane",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "83",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f96gwe",
+   "type": "sketch",
+   "name": "RimRing",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f88255"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 2.5717582782094417e-15,
+       "y": 42
+      },
+      {
+       "id": "p2",
+       "x": -36.37306695894642,
+       "y": 21.000000000000014
+      },
+      {
+       "id": "p3",
+       "x": -36.37306695894643,
+       "y": -20.99999999999999
+      },
+      {
+       "id": "p4",
+       "x": -7.715274834628325e-15,
+       "y": -42
+      },
+      {
+       "id": "p5",
+       "x": 36.37306695894641,
+       "y": -21.000000000000018
+      },
+      {
+       "id": "p6",
+       "x": 36.373066958946424,
+       "y": 21
+      },
+      {
+       "id": "p7",
+       "x": 2.4303115729079223e-15,
+       "y": 39.69
+      },
+      {
+       "id": "p8",
+       "x": -34.37254827620436,
+       "y": 19.845000000000013
+      },
+      {
+       "id": "p9",
+       "x": -34.37254827620438,
+       "y": -19.844999999999988
+      },
+      {
+       "id": "p10",
+       "x": -7.290934718723767e-15,
+       "y": -39.69
+      },
+      {
+       "id": "p11",
+       "x": 34.372548276204355,
+       "y": -19.845000000000017
+      },
+      {
+       "id": "p12",
+       "x": 34.37254827620436,
+       "y": 19.845
+      }
+     ],
+     "ents": [
+      {
+       "id": "ro.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 42,
+       "construction": true
+      },
+      {
+       "id": "ro.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "ro.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "ro.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "ro.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "ro.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "ro.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "ri.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 39.69,
+       "construction": true
+      },
+      {
+       "id": "ri.0",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p8",
+       "construction": false
+      },
+      {
+       "id": "ri.1",
+       "type": "line",
+       "p1": "p8",
+       "p2": "p9",
+       "construction": false
+      },
+      {
+       "id": "ri.2",
+       "type": "line",
+       "p1": "p9",
+       "p2": "p10",
+       "construction": false
+      },
+      {
+       "id": "ri.3",
+       "type": "line",
+       "p1": "p10",
+       "p2": "p11",
+       "construction": false
+      },
+      {
+       "id": "ri.4",
+       "type": "line",
+       "p1": "p11",
+       "p2": "p12",
+       "construction": false
+      },
+      {
+       "id": "ri.5",
+       "type": "line",
+       "p1": "p12",
+       "p2": "p7",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0c8d",
+       "type": "onEntity",
+       "a": "p1",
+       "e1": "ro.circle"
+      },
+      {
+       "id": "c194d",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "ro.circle"
+      },
+      {
+       "id": "c29ro",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "ro.circle"
+      },
+      {
+       "id": "c334z",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "ro.circle"
+      },
+      {
+       "id": "c4h9z",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "ro.circle"
+      },
+      {
+       "id": "c5bvn",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "ro.circle"
+      },
+      {
+       "id": "c6nxq",
+       "type": "equal",
+       "e1": "ro.0",
+       "e2": "ro.1"
+      },
+      {
+       "id": "c74tk",
+       "type": "equal",
+       "e1": "ro.0",
+       "e2": "ro.2"
+      },
+      {
+       "id": "c8q1d",
+       "type": "equal",
+       "e1": "ro.0",
+       "e2": "ro.3"
+      },
+      {
+       "id": "c98pg",
+       "type": "equal",
+       "e1": "ro.0",
+       "e2": "ro.4"
+      },
+      {
+       "id": "c10jmo",
+       "type": "equal",
+       "e1": "ro.0",
+       "e2": "ro.5"
+      },
+      {
+       "id": "c11eg5",
+       "type": "onEntity",
+       "a": "p7",
+       "e1": "ri.circle"
+      },
+      {
+       "id": "c127kh",
+       "type": "onEntity",
+       "a": "p8",
+       "e1": "ri.circle"
+      },
+      {
+       "id": "c13fd3",
+       "type": "onEntity",
+       "a": "p9",
+       "e1": "ri.circle"
+      },
+      {
+       "id": "c147m2",
+       "type": "onEntity",
+       "a": "p10",
+       "e1": "ri.circle"
+      },
+      {
+       "id": "c15fvf",
+       "type": "onEntity",
+       "a": "p11",
+       "e1": "ri.circle"
+      },
+      {
+       "id": "c16tgh",
+       "type": "onEntity",
+       "a": "p12",
+       "e1": "ri.circle"
+      },
+      {
+       "id": "c17dge",
+       "type": "equal",
+       "e1": "ri.0",
+       "e2": "ri.1"
+      },
+      {
+       "id": "c18qmw",
+       "type": "equal",
+       "e1": "ri.0",
+       "e2": "ri.2"
+      },
+      {
+       "id": "c19bwk",
+       "type": "equal",
+       "e1": "ri.0",
+       "e2": "ri.3"
+      },
+      {
+       "id": "c20cl7",
+       "type": "equal",
+       "e1": "ri.0",
+       "e2": "ri.4"
+      },
+      {
+       "id": "c212sb",
+       "type": "equal",
+       "e1": "ri.0",
+       "e2": "ri.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "ro",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 42,
+       "sides": 6
+      },
+      {
+       "type": "polygon",
+       "id": "ri",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 39.69,
+       "sides": 6
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "RimPlane"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f88255\"}]"
+    }
+   }
+  },
+  {
+   "id": "faxf70",
+   "type": "extrude",
+   "name": "Rim",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f96gwe",
+      "pt": [
+       35.706227398032404,
+       6.614999999999994
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "12",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "RimRing",
+      "region": 0
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f96gwe\",\"pt\":[35.706227398032404,6.614999999999994]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f3d3vf": {
+   "name": "Body",
+   "color": "#2f3a45",
+   "material": "pla",
+   "hidden": false
+  },
+  "faxf70": {
+   "name": "Accent Rim",
+   "color": "#d9b36a",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "variable": 1,
+  "sketch": 4,
+  "extrude": 3,
+  "plane": 2
+ }
+}
