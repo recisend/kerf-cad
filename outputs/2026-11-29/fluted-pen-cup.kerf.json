@@ -1,0 +1,147 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "fluted-pen-cup",
+ "features": [
+  {
+   "id": "f1w67i",
+   "type": "variable",
+   "name": "Variable 1",
+   "params": {
+    "vname": "outerR",
+    "value": "40 mm"
+   }
+  },
+  {
+   "id": "f2v5kd",
+   "type": "primitive",
+   "name": "Body",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "100 mm",
+    "r": "40 mm",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "0",
+    "y": "0",
+    "z": "0",
+    "op": "new",
+    "targets": []
+   }
+  },
+  {
+   "id": "f3bv1w",
+   "type": "primitive",
+   "name": "Cavity",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "98 mm",
+    "r": "37 mm",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "0",
+    "y": "0",
+    "z": "3 mm",
+    "op": "remove",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f2v5kd"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"f2v5kd\"}]"
+    }
+   }
+  },
+  {
+   "id": "f4c72s",
+   "type": "primitive",
+   "name": "Flute",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "110 mm",
+    "r": "3 mm",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "41.5 mm",
+    "y": "0",
+    "z": "-5 mm",
+    "op": "remove",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f2v5kd"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"f2v5kd\"}]"
+    }
+   }
+  },
+  {
+   "id": "f5fmf8",
+   "type": "cpattern",
+   "name": "Flute ring",
+   "params": {
+    "mode": "feature",
+    "parts": [],
+    "features": [
+     {
+      "kind": "feature",
+      "id": "f4c72s"
+     }
+    ],
+    "axisSel": "Z",
+    "axis": [],
+    "angle": "360",
+    "count": "24",
+    "equal": true,
+    "flip": false,
+    "merge": false,
+    "__sel": {
+     "features": [
+      "Flute"
+     ]
+    },
+    "__selres": {
+     "features": "[{\"kind\":\"feature\",\"id\":\"f4c72s\"}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f2v5kd": {
+   "name": "Fluted Pen Cup",
+   "color": "#e8e2d6",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "variable": 1,
+  "primitive": 3,
+  "cpattern": 1
+ }
+}
