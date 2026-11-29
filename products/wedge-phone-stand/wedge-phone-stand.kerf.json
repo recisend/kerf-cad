@@ -1,0 +1,897 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "facet-phone-stand",
+ "features": [
+  {
+   "id": "f13ps9",
+   "type": "variable",
+   "name": "Variable 1",
+   "params": {
+    "vname": "width",
+    "value": "70"
+   }
+  },
+  {
+   "id": "f2mzm4",
+   "type": "sketch",
+   "name": "Profile",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "right"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 112,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 92,
+       "y": 120
+      },
+      {
+       "id": "p3",
+       "x": 85,
+       "y": 120
+      },
+      {
+       "id": "p4",
+       "x": 28,
+       "y": 6
+      },
+      {
+       "id": "p5",
+       "x": 14,
+       "y": 6
+      },
+      {
+       "id": "p6",
+       "x": 14,
+       "y": 14
+      },
+      {
+       "id": "p7",
+       "x": 6,
+       "y": 14
+      },
+      {
+       "id": "p8",
+       "x": 6,
+       "y": 6
+      },
+      {
+       "id": "p9",
+       "x": 0,
+       "y": 6
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "O",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline1.6",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "polyline1.7",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p8",
+       "construction": false
+      },
+      {
+       "id": "polyline1.8",
+       "type": "line",
+       "p1": "p8",
+       "p2": "p9",
+       "construction": false
+      },
+      {
+       "id": "polyline1.9",
+       "type": "line",
+       "p1": "p9",
+       "p2": "O",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0y06",
+       "type": "horizontal",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c1jab",
+       "type": "horizontal",
+       "e1": "polyline1.2"
+      },
+      {
+       "id": "c2av9",
+       "type": "horizontal",
+       "e1": "polyline1.4"
+      },
+      {
+       "id": "c31wg",
+       "type": "vertical",
+       "e1": "polyline1.5"
+      },
+      {
+       "id": "c4e7v",
+       "type": "horizontal",
+       "e1": "polyline1.6"
+      },
+      {
+       "id": "c58zz",
+       "type": "vertical",
+       "e1": "polyline1.7"
+      },
+      {
+       "id": "c6qjq",
+       "type": "horizontal",
+       "e1": "polyline1.8"
+      },
+      {
+       "id": "c7sca",
+       "type": "vertical",
+       "e1": "polyline1.9"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         112,
+         0
+        ],
+        [
+         92,
+         120
+        ],
+        [
+         85,
+         120
+        ],
+        [
+         28,
+         6
+        ],
+        [
+         14,
+         6
+        ],
+        [
+         14,
+         14
+        ],
+        [
+         6,
+         14
+        ],
+        [
+         6,
+         6
+        ],
+        [
+         0,
+         6
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "right"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"right\"}]"
+    }
+   }
+  },
+  {
+   "id": "f30svl",
+   "type": "extrude",
+   "name": "Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f2mzm4",
+      "pt": [
+       75,
+       42
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "symmetric",
+    "depth": "#width",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Profile"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f2mzm4\",\"pt\":[75,42]}]"
+    }
+   }
+  },
+  {
+   "id": "f4b745",
+   "type": "sketch",
+   "name": "Window",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "right"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 36,
+       "y": 8
+      },
+      {
+       "id": "p2",
+       "x": 103.7,
+       "y": 8
+      },
+      {
+       "id": "p3",
+       "x": 86.75,
+       "y": 109.5
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c06xj",
+       "type": "horizontal",
+       "e1": "polyline1.0"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         36,
+         8
+        ],
+        [
+         103.7,
+         8
+        ],
+        [
+         86.75,
+         109.5
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "right"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"right\"}]"
+    }
+   }
+  },
+  {
+   "id": "f6ofvj",
+   "type": "sketch",
+   "name": "Cable slot",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "front"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -10,
+       "y": 10
+      },
+      {
+       "id": "p2",
+       "x": 10,
+       "y": 10
+      },
+      {
+       "id": "p3",
+       "x": 10,
+       "y": 18
+      },
+      {
+       "id": "p4",
+       "x": 0,
+       "y": 28
+      },
+      {
+       "id": "p5",
+       "x": -10,
+       "y": 18
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0q35",
+       "type": "horizontal",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c1sxb",
+       "type": "vertical",
+       "e1": "polyline1.1"
+      },
+      {
+       "id": "c2p61",
+       "type": "vertical",
+       "e1": "polyline1.4"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         -10,
+         10
+        ],
+        [
+         10,
+         10
+        ],
+        [
+         10,
+         18
+        ],
+        [
+         0,
+         28
+        ],
+        [
+         -10,
+         18
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "front"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"front\"}]"
+    }
+   }
+  },
+  {
+   "id": "f7ucq6",
+   "type": "extrude",
+   "name": "Truss window",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f4b745",
+      "pt": [
+       75.48333333333333,
+       41.833333333333336
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "symmetric",
+    "depth": "#width + 10",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Window"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f4b745\",\"pt\":[75.48333333333333,41.833333333333336]}]"
+    }
+   }
+  },
+  {
+   "id": "f80suv",
+   "type": "extrude",
+   "name": "Cable slot cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f6ofvj",
+      "pt": [
+       0,
+       18.666666666666668
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "symmetric",
+    "depth": "300",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Cable slot"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f6ofvj\",\"pt\":[0,18.666666666666668]}]"
+    }
+   }
+  },
+  {
+   "id": "f9tdf4",
+   "type": "fillet",
+   "name": "Soften edges",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       -35,
+       0,
+       6
+      ],
+      "b": [
+       35,
+       0,
+       6
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       -35,
+       6,
+       6
+      ],
+      "b": [
+       35,
+       6,
+       6
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       35,
+       28,
+       6
+      ],
+      "b": [
+       -35,
+       28,
+       6
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       35,
+       14,
+       6
+      ],
+      "b": [
+       -35,
+       14,
+       6
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       -35,
+       92,
+       120
+      ],
+      "b": [
+       35,
+       92,
+       120
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       35,
+       36,
+       8
+      ],
+      "b": [
+       -35,
+       36,
+       8
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       -35,
+       103.69999694824219,
+       8
+      ],
+      "b": [
+       35,
+       103.69999694824219,
+       8
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       -35,
+       86.75,
+       109.5
+      ],
+      "b": [
+       35,
+       86.75,
+       109.5
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       -35,
+       85,
+       120
+      ],
+      "b": [
+       35,
+       85,
+       120
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       -35,
+       0,
+       0
+      ],
+      "b": [
+       35,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       35,
+       112,
+       0
+      ],
+      "b": [
+       -35,
+       112,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       -10,
+       6,
+       10
+      ],
+      "b": [
+       10,
+       6,
+       10
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       -35,
+       6,
+       14
+      ],
+      "b": [
+       -10,
+       6,
+       14
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       35,
+       6,
+       14
+      ],
+      "b": [
+       10,
+       6,
+       14
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       -35,
+       14,
+       14
+      ],
+      "b": [
+       -10,
+       14,
+       14
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       35,
+       14,
+       14
+      ],
+      "b": [
+       10,
+       14,
+       14
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       -10,
+       14,
+       10
+      ],
+      "b": [
+       10,
+       14,
+       10
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       -10,
+       37,
+       10
+      ],
+      "b": [
+       10,
+       37,
+       10
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       -10,
+       103.36600494384766,
+       10
+      ],
+      "b": [
+       10,
+       103.36600494384766,
+       10
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       -10,
+       30,
+       10
+      ],
+      "b": [
+       10,
+       30,
+       10
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f30svl",
+      "a": [
+       -10,
+       110.33333587646484,
+       10
+      ],
+      "b": [
+       10,
+       110.33333587646484,
+       10
+      ]
+     }
+    ],
+    "radius": "1.5",
+    "__sel": {
+     "edges": {
+      "parallel_to": "x"
+     }
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[-35,0,6],\"b\":[35,0,6]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[-35,6,6],\"b\":[35,6,6]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[35,28,6],\"b\":[-35,28,6]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[35,14,6],\"b\":[-35,14,6]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[-35,92,120],\"b\":[35,92,120]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[35,36,8],\"b\":[-35,36,8]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[-35,103.69999694824219,8],\"b\":[35,103.69999694824219,8]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[-35,86.75,109.5],\"b\":[35,86.75,109.5]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[-35,85,120],\"b\":[35,85,120]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[-35,0,0],\"b\":[35,0,0]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[35,112,0],\"b\":[-35,112,0]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[-10,6,10],\"b\":[10,6,10]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[-35,6,14],\"b\":[-10,6,14]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[35,6,14],\"b\":[10,6,14]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[-35,14,14],\"b\":[-10,14,14]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[35,14,14],\"b\":[10,14,14]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[-10,14,10],\"b\":[10,14,10]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[-10,37,10],\"b\":[10,37,10]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[-10,103.36600494384766,10],\"b\":[10,103.36600494384766,10]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[-10,30,10],\"b\":[10,30,10]},{\"kind\":\"edge\",\"part\":\"f30svl\",\"a\":[-10,110.33333587646484,10],\"b\":[10,110.33333587646484,10]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f30svl": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "variable": 1,
+  "sketch": 3,
+  "extrude": 4,
+  "fillet": 1
+ }
+}
