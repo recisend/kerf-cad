@@ -1,0 +1,941 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "hex-lattice-phone-stand",
+ "features": [
+  {
+   "id": "f11h0v",
+   "type": "sketch",
+   "name": "Profile",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "right"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 75,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 58.5,
+       "y": 76
+      },
+      {
+       "id": "p3",
+       "x": 52.1,
+       "y": 76
+      },
+      {
+       "id": "p4",
+       "x": 20.4,
+       "y": 8
+      },
+      {
+       "id": "p5",
+       "x": 5,
+       "y": 8
+      },
+      {
+       "id": "p6",
+       "x": 5,
+       "y": 22
+      },
+      {
+       "id": "p7",
+       "x": 0,
+       "y": 22
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "O",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline1.6",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "polyline1.7",
+       "type": "line",
+       "p1": "p7",
+       "p2": "O",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0zcy",
+       "type": "horizontal",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c14da",
+       "type": "horizontal",
+       "e1": "polyline1.2"
+      },
+      {
+       "id": "c2qti",
+       "type": "horizontal",
+       "e1": "polyline1.4"
+      },
+      {
+       "id": "c3fm1",
+       "type": "vertical",
+       "e1": "polyline1.5"
+      },
+      {
+       "id": "c4a9w",
+       "type": "horizontal",
+       "e1": "polyline1.6"
+      },
+      {
+       "id": "c5nok",
+       "type": "vertical",
+       "e1": "polyline1.7"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         75,
+         0
+        ],
+        [
+         58.5,
+         76
+        ],
+        [
+         52.1,
+         76
+        ],
+        [
+         20.4,
+         8
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         5,
+         22
+        ],
+        [
+         0,
+         22
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "right"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"right\"}]"
+    }
+   }
+  },
+  {
+   "id": "f2909n",
+   "type": "extrude",
+   "name": "Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f11h0v",
+      "pt": [
+       49.166666666666664,
+       28
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "symmetric",
+    "depth": "80",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Profile"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f11h0v\",\"pt\":[49.166666666666664,28]}]"
+    }
+   }
+  },
+  {
+   "id": "f3glei",
+   "type": "sketch",
+   "name": "Hex cuts",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "right"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 43,
+       "y": 19
+      },
+      {
+       "id": "p2",
+       "x": 39.5,
+       "y": 25.062
+      },
+      {
+       "id": "p3",
+       "x": 32.5,
+       "y": 25.062
+      },
+      {
+       "id": "p4",
+       "x": 29,
+       "y": 19
+      },
+      {
+       "id": "p5",
+       "x": 32.5,
+       "y": 12.938
+      },
+      {
+       "id": "p6",
+       "x": 39.5,
+       "y": 12.938
+      },
+      {
+       "id": "p7",
+       "x": 55.57,
+       "y": 26.26
+      },
+      {
+       "id": "p8",
+       "x": 52.07,
+       "y": 32.322
+      },
+      {
+       "id": "p9",
+       "x": 45.07,
+       "y": 32.322
+      },
+      {
+       "id": "p10",
+       "x": 41.57,
+       "y": 26.26
+      },
+      {
+       "id": "p11",
+       "x": 45.07,
+       "y": 20.198
+      },
+      {
+       "id": "p12",
+       "x": 52.07,
+       "y": 20.198
+      },
+      {
+       "id": "p13",
+       "x": 68.14,
+       "y": 19
+      },
+      {
+       "id": "p14",
+       "x": 64.64,
+       "y": 25.062
+      },
+      {
+       "id": "p15",
+       "x": 57.64,
+       "y": 25.062
+      },
+      {
+       "id": "p16",
+       "x": 54.14,
+       "y": 19
+      },
+      {
+       "id": "p17",
+       "x": 57.64,
+       "y": 12.938
+      },
+      {
+       "id": "p18",
+       "x": 64.64,
+       "y": 12.938
+      },
+      {
+       "id": "p19",
+       "x": 55.57,
+       "y": 40.78
+      },
+      {
+       "id": "p20",
+       "x": 52.07,
+       "y": 46.842
+      },
+      {
+       "id": "p21",
+       "x": 45.07,
+       "y": 46.842
+      },
+      {
+       "id": "p22",
+       "x": 41.57,
+       "y": 40.78
+      },
+      {
+       "id": "p23",
+       "x": 45.07,
+       "y": 34.718
+      },
+      {
+       "id": "p24",
+       "x": 52.07,
+       "y": 34.718
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "polyline2.0",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p8",
+       "construction": false
+      },
+      {
+       "id": "polyline2.1",
+       "type": "line",
+       "p1": "p8",
+       "p2": "p9",
+       "construction": false
+      },
+      {
+       "id": "polyline2.2",
+       "type": "line",
+       "p1": "p9",
+       "p2": "p10",
+       "construction": false
+      },
+      {
+       "id": "polyline2.3",
+       "type": "line",
+       "p1": "p10",
+       "p2": "p11",
+       "construction": false
+      },
+      {
+       "id": "polyline2.4",
+       "type": "line",
+       "p1": "p11",
+       "p2": "p12",
+       "construction": false
+      },
+      {
+       "id": "polyline2.5",
+       "type": "line",
+       "p1": "p12",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "polyline3.0",
+       "type": "line",
+       "p1": "p13",
+       "p2": "p14",
+       "construction": false
+      },
+      {
+       "id": "polyline3.1",
+       "type": "line",
+       "p1": "p14",
+       "p2": "p15",
+       "construction": false
+      },
+      {
+       "id": "polyline3.2",
+       "type": "line",
+       "p1": "p15",
+       "p2": "p16",
+       "construction": false
+      },
+      {
+       "id": "polyline3.3",
+       "type": "line",
+       "p1": "p16",
+       "p2": "p17",
+       "construction": false
+      },
+      {
+       "id": "polyline3.4",
+       "type": "line",
+       "p1": "p17",
+       "p2": "p18",
+       "construction": false
+      },
+      {
+       "id": "polyline3.5",
+       "type": "line",
+       "p1": "p18",
+       "p2": "p13",
+       "construction": false
+      },
+      {
+       "id": "polyline4.0",
+       "type": "line",
+       "p1": "p19",
+       "p2": "p20",
+       "construction": false
+      },
+      {
+       "id": "polyline4.1",
+       "type": "line",
+       "p1": "p20",
+       "p2": "p21",
+       "construction": false
+      },
+      {
+       "id": "polyline4.2",
+       "type": "line",
+       "p1": "p21",
+       "p2": "p22",
+       "construction": false
+      },
+      {
+       "id": "polyline4.3",
+       "type": "line",
+       "p1": "p22",
+       "p2": "p23",
+       "construction": false
+      },
+      {
+       "id": "polyline4.4",
+       "type": "line",
+       "p1": "p23",
+       "p2": "p24",
+       "construction": false
+      },
+      {
+       "id": "polyline4.5",
+       "type": "line",
+       "p1": "p24",
+       "p2": "p19",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         43,
+         19
+        ],
+        [
+         39.5,
+         25.062
+        ],
+        [
+         32.5,
+         25.062
+        ],
+        [
+         29,
+         19
+        ],
+        [
+         32.5,
+         12.938
+        ],
+        [
+         39.5,
+         12.938
+        ]
+       ],
+       "closed": true
+      },
+      {
+       "type": "polyline",
+       "points": [
+        [
+         55.57,
+         26.26
+        ],
+        [
+         52.07,
+         32.322
+        ],
+        [
+         45.07,
+         32.322
+        ],
+        [
+         41.57,
+         26.26
+        ],
+        [
+         45.07,
+         20.198
+        ],
+        [
+         52.07,
+         20.198
+        ]
+       ],
+       "closed": true
+      },
+      {
+       "type": "polyline",
+       "points": [
+        [
+         68.14,
+         19
+        ],
+        [
+         64.64,
+         25.062
+        ],
+        [
+         57.64,
+         25.062
+        ],
+        [
+         54.14,
+         19
+        ],
+        [
+         57.64,
+         12.938
+        ],
+        [
+         64.64,
+         12.938
+        ]
+       ],
+       "closed": true
+      },
+      {
+       "type": "polyline",
+       "points": [
+        [
+         55.57,
+         40.78
+        ],
+        [
+         52.07,
+         46.842
+        ],
+        [
+         45.07,
+         46.842
+        ],
+        [
+         41.57,
+         40.78
+        ],
+        [
+         45.07,
+         34.718
+        ],
+        [
+         52.07,
+         34.718
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "right"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"right\"}]"
+    }
+   }
+  },
+  {
+   "id": "f4imcs",
+   "type": "extrude",
+   "name": "Hex lattice cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f3glei",
+      "pt": [
+       36,
+       19
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f3glei",
+      "pt": [
+       48.57,
+       26.26
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f3glei",
+      "pt": [
+       61.14000000000001,
+       19
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f3glei",
+      "pt": [
+       48.57,
+       40.78
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "symmetric",
+    "depth": "100",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Hex cuts",
+      "region": "all"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f3glei\",\"pt\":[36,19]},{\"kind\":\"region\",\"sketch\":\"f3glei\",\"pt\":[48.57,26.26]},{\"kind\":\"region\",\"sketch\":\"f3glei\",\"pt\":[61.14000000000001,19]},{\"kind\":\"region\",\"sketch\":\"f3glei\",\"pt\":[48.57,40.78]}]"
+    }
+   }
+  },
+  {
+   "id": "f5284m",
+   "type": "sketch",
+   "name": "Cable notch",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "front"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -8,
+       "y": 8
+      },
+      {
+       "id": "p2",
+       "x": 8,
+       "y": 8
+      },
+      {
+       "id": "p3",
+       "x": 8,
+       "y": 30
+      },
+      {
+       "id": "p4",
+       "x": -8,
+       "y": 30
+      }
+     ],
+     "ents": [
+      {
+       "id": "rectangle1.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "corner1": [
+        -8,
+        8
+       ],
+       "corner2": [
+        8,
+        30
+       ]
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "front"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"front\"}]"
+    }
+   }
+  },
+  {
+   "id": "f6qt6r",
+   "type": "extrude",
+   "name": "Cable notch cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f5284m",
+      "pt": [
+       -2.6666666666666665,
+       22.666666666666668
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "16",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Cable notch"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f5284m\",\"pt\":[-2.6666666666666665,22.666666666666668]}]"
+    }
+   }
+  },
+  {
+   "id": "f9y18d",
+   "type": "chamfer",
+   "name": "Bottom elephant-foot chamfer",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "part": "f2909n",
+      "a": [
+       -40,
+       0,
+       0
+      ],
+      "b": [
+       -40,
+       75,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2909n",
+      "a": [
+       -40,
+       75,
+       0
+      ],
+      "b": [
+       40,
+       75,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2909n",
+      "a": [
+       40,
+       75,
+       0
+      ],
+      "b": [
+       40,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2909n",
+      "a": [
+       -40,
+       0,
+       0
+      ],
+      "b": [
+       40,
+       0,
+       0
+      ]
+     }
+    ],
+    "distance": "0.6",
+    "asym": false,
+    "distance2": "4",
+    "__sel": {
+     "edges": {
+      "edges_of": "bottom"
+     }
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"part\":\"f2909n\",\"a\":[-40,0,0],\"b\":[-40,75,0]},{\"kind\":\"edge\",\"part\":\"f2909n\",\"a\":[-40,75,0],\"b\":[40,75,0]},{\"kind\":\"edge\",\"part\":\"f2909n\",\"a\":[40,75,0],\"b\":[40,0,0]},{\"kind\":\"edge\",\"part\":\"f2909n\",\"a\":[-40,0,0],\"b\":[40,0,0]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f2909n": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 3,
+  "extrude": 3,
+  "chamfer": 1
+ }
+}
