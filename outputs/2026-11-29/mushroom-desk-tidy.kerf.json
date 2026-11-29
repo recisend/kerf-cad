@@ -1,0 +1,332 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Untitled part studio",
+ "features": [
+  {
+   "id": "f1pvuq",
+   "type": "sketch",
+   "name": "profile",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "front"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 30,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 24,
+       "y": 10
+      },
+      {
+       "id": "p3",
+       "x": 24,
+       "y": 45
+      },
+      {
+       "id": "p4",
+       "x": 44,
+       "y": 65
+      },
+      {
+       "id": "p5",
+       "x": 44,
+       "y": 75
+      },
+      {
+       "id": "p6",
+       "x": 20,
+       "y": 75
+      },
+      {
+       "id": "p7",
+       "x": 20,
+       "y": 3
+      },
+      {
+       "id": "p8",
+       "x": 0,
+       "y": 3
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "O",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline1.6",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "polyline1.7",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p8",
+       "construction": false
+      },
+      {
+       "id": "polyline1.8",
+       "type": "line",
+       "p1": "p8",
+       "p2": "O",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0b62",
+       "type": "horizontal",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c1rgz",
+       "type": "vertical",
+       "e1": "polyline1.2"
+      },
+      {
+       "id": "c2vfn",
+       "type": "vertical",
+       "e1": "polyline1.4"
+      },
+      {
+       "id": "c3w5w",
+       "type": "horizontal",
+       "e1": "polyline1.5"
+      },
+      {
+       "id": "c470n",
+       "type": "vertical",
+       "e1": "polyline1.6"
+      },
+      {
+       "id": "c5u0s",
+       "type": "horizontal",
+       "e1": "polyline1.7"
+      },
+      {
+       "id": "c6d49",
+       "type": "vertical",
+       "e1": "polyline1.8"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         30,
+         0
+        ],
+        [
+         24,
+         10
+        ],
+        [
+         24,
+         45
+        ],
+        [
+         44,
+         65
+        ],
+        [
+         44,
+         75
+        ],
+        [
+         20,
+         75
+        ],
+        [
+         20,
+         3
+        ],
+        [
+         0,
+         3
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "front"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"front\"}]"
+    }
+   }
+  },
+  {
+   "id": "f2ikpd",
+   "type": "revolve",
+   "name": "Revolve 1",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f1pvuq",
+      "pt": [
+       29.333333333333332,
+       65
+      ]
+     }
+    ],
+    "op": "new",
+    "axisSel": "Z",
+    "axis": [],
+    "revType": "full",
+    "angle": "180",
+    "flip": false,
+    "targets": [],
+    "__sel": {
+     "entities": [
+      {
+       "sketch": "profile"
+      }
+     ]
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f1pvuq\",\"pt\":[29.333333333333332,65]}]"
+    }
+   }
+  },
+  {
+   "id": "f3ly6s",
+   "type": "primitive",
+   "name": "Primitive 1",
+   "params": {
+    "shape": "sphere",
+    "w": "40",
+    "d": "30",
+    "h": "20",
+    "r": "4.5",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "36",
+    "y": "0",
+    "z": "57",
+    "op": "add",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f2ikpd"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"f2ikpd\"}]"
+    }
+   }
+  },
+  {
+   "id": "f4u3fj",
+   "type": "cpattern",
+   "name": "Circular pattern 1",
+   "params": {
+    "mode": "feature",
+    "parts": [],
+    "features": [
+     {
+      "kind": "feature",
+      "id": "f3ly6s"
+     }
+    ],
+    "axisSel": "Z",
+    "axis": [],
+    "angle": "360",
+    "count": "7",
+    "equal": true,
+    "flip": false,
+    "merge": false,
+    "__sel": {
+     "features": [
+      "Primitive 1"
+     ]
+    },
+    "__selres": {
+     "features": "[{\"kind\":\"feature\",\"id\":\"f3ly6s\"}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f2ikpd": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 1,
+  "revolve": 1,
+  "primitive": 1,
+  "cpattern": 1
+ }
+}
