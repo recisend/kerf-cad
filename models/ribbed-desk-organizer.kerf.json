@@ -1,0 +1,109 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "ribbed-desk-organizer",
+ "features": [
+  {
+   "id": "f1sbfa",
+   "type": "primitive",
+   "name": "Body",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "100",
+    "r": "38",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "0",
+    "y": "0",
+    "z": "0",
+    "op": "new",
+    "targets": []
+   }
+  },
+  {
+   "id": "f26doi",
+   "type": "primitive",
+   "name": "Rib",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "100",
+    "r": "2.4",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "38",
+    "y": "0",
+    "z": "0",
+    "op": "add",
+    "targets": []
+   }
+  },
+  {
+   "id": "f3ctxt",
+   "type": "cpattern",
+   "name": "Rib pattern",
+   "params": {
+    "mode": "feature",
+    "parts": [],
+    "features": [
+     {
+      "kind": "feature",
+      "id": "f26doi"
+     }
+    ],
+    "axisSel": "Z",
+    "axis": [],
+    "angle": "360",
+    "count": "24",
+    "equal": true,
+    "flip": false,
+    "merge": false,
+    "__sel": {
+     "features": "Rib"
+    },
+    "__selres": {
+     "features": "[{\"kind\":\"feature\",\"id\":\"f26doi\"}]"
+    }
+   }
+  },
+  {
+   "id": "f46kjl",
+   "type": "primitive",
+   "name": "Cavity",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "100",
+    "r": "35.5",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "0",
+    "y": "0",
+    "z": "3",
+    "op": "remove",
+    "targets": []
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f1sbfa": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "primitive": 3,
+  "cpattern": 1
+ }
+}
