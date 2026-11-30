@@ -1,0 +1,229 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Untitled part studio",
+ "features": [
+  {
+   "id": "fmu0jo",
+   "type": "primitive",
+   "name": "Body",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "72",
+    "r": "36",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "0",
+    "y": "0",
+    "z": "0",
+    "op": "new",
+    "targets": []
+   }
+  },
+  {
+   "id": "fnunr6",
+   "type": "primitive",
+   "name": "Rib",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "72",
+    "r": "3.2",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "36",
+    "y": "0",
+    "z": "0",
+    "op": "add",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "fmu0jo"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"fmu0jo\"}]"
+    }
+   }
+  },
+  {
+   "id": "fouqch",
+   "type": "cpattern",
+   "name": "Ribs",
+   "params": {
+    "mode": "feature",
+    "parts": [],
+    "features": [
+     {
+      "kind": "feature",
+      "id": "fnunr6"
+     }
+    ],
+    "axisSel": "Z",
+    "axis": [],
+    "angle": "360",
+    "count": "18",
+    "equal": true,
+    "flip": false,
+    "merge": false,
+    "__sel": {
+     "features": [
+      "Rib"
+     ]
+    },
+    "__selres": {
+     "features": "[{\"kind\":\"feature\",\"id\":\"fnunr6\"}]"
+    }
+   }
+  },
+  {
+   "id": "fp5w55",
+   "type": "primitive",
+   "name": "Cavity",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "70",
+    "r": "34.4",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "0",
+    "y": "0",
+    "z": "2.4",
+    "op": "remove",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "fmu0jo"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"fmu0jo\"}]"
+    }
+   }
+  },
+  {
+   "id": "fqd7yy",
+   "type": "primitive",
+   "name": "Drain",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "5",
+    "r": "4",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "0",
+    "y": "0",
+    "z": "-1",
+    "op": "remove",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "fmu0jo"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"fmu0jo\"}]"
+    }
+   }
+  },
+  {
+   "id": "frorap",
+   "type": "primitive",
+   "name": "SaucerBody",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "10",
+    "r": "42.6",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "95",
+    "y": "0",
+    "z": "0",
+    "op": "new",
+    "targets": []
+   }
+  },
+  {
+   "id": "fs00dm",
+   "type": "primitive",
+   "name": "SaucerCavity",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "10",
+    "r": "41",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "95",
+    "y": "0",
+    "z": "2",
+    "op": "remove",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "frorap"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 2"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"frorap\"}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "fmu0jo": {
+   "name": "Fluted Planter",
+   "color": "#4f8a6b",
+   "material": "pla",
+   "hidden": false
+  },
+  "frorap": {
+   "name": "Saucer",
+   "color": "#e8e2d4",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "primitive": 6,
+  "cpattern": 1
+ }
+}
