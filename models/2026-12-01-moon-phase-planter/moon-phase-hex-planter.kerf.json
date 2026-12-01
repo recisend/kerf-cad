@@ -1,0 +1,1663 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Moon Phase Hex Planter",
+ "features": [
+  {
+   "id": "f1t27r",
+   "type": "variable",
+   "name": "Variable 1",
+   "params": {
+    "vname": "wall",
+    "value": "2.4"
+   }
+  },
+  {
+   "id": "f2haf6",
+   "type": "sketch",
+   "name": "Outer",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 2.4492935982947065e-15,
+       "y": 40
+      },
+      {
+       "id": "p2",
+       "x": -34.64101615137754,
+       "y": 20.000000000000014
+      },
+      {
+       "id": "p3",
+       "x": -34.641016151377556,
+       "y": -19.99999999999999
+      },
+      {
+       "id": "p4",
+       "x": -7.347880794884118e-15,
+       "y": -40
+      },
+      {
+       "id": "p5",
+       "x": 34.641016151377535,
+       "y": -20.000000000000018
+      },
+      {
+       "id": "p6",
+       "x": 34.64101615137754,
+       "y": 20
+      }
+     ],
+     "ents": [
+      {
+       "id": "polygon1.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 40,
+       "construction": true
+      },
+      {
+       "id": "polygon1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polygon1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polygon1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polygon1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polygon1.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polygon1.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0do2",
+       "type": "onEntity",
+       "a": "p1",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c1atg",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c2jki",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c3nwx",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c4l15",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c58tu",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c6053",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.1"
+      },
+      {
+       "id": "c7zst",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.2"
+      },
+      {
+       "id": "c8m1v",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.3"
+      },
+      {
+       "id": "c97vw",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.4"
+      },
+      {
+       "id": "c10eao",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 40,
+       "sides": 6,
+       "angle": 0
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f31yeb",
+   "type": "extrude",
+   "name": "Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f2haf6",
+      "pt": [
+       -7.105427357601002e-15,
+       -2.3684757858670005e-15
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "75",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Outer"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f2haf6\",\"pt\":[-7.105427357601002e-15,-2.3684757858670005e-15]}]"
+    }
+   }
+  },
+  {
+   "id": "f4u4tc",
+   "type": "sketch",
+   "name": "Pocket",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "f31yeb",
+      "n": [
+       0,
+       0,
+       1
+      ],
+      "p": [
+       0,
+       0,
+       75
+      ]
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 2.2796800166127977e-15,
+       "y": 37.23
+      },
+      {
+       "id": "p2",
+       "x": -32.24212578289464,
+       "y": 18.61500000000001
+      },
+      {
+       "id": "p3",
+       "x": -32.242125782894654,
+       "y": -18.614999999999988
+      },
+      {
+       "id": "p4",
+       "x": -6.839040049838393e-15,
+       "y": -37.23
+      },
+      {
+       "id": "p5",
+       "x": 32.24212578289464,
+       "y": -18.615000000000016
+      },
+      {
+       "id": "p6",
+       "x": 32.24212578289465,
+       "y": 18.615
+      }
+     ],
+     "ents": [
+      {
+       "id": "polygon1.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 37.23,
+       "construction": true
+      },
+      {
+       "id": "polygon1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polygon1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polygon1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polygon1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polygon1.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polygon1.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0tqu",
+       "type": "onEntity",
+       "a": "p1",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c1100",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c2lcs",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c3o80",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c4l54",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c5dbs",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c6o6a",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.1"
+      },
+      {
+       "id": "c7cey",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.2"
+      },
+      {
+       "id": "c83jo",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.3"
+      },
+      {
+       "id": "c9kfy",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.4"
+      },
+      {
+       "id": "c10xvg",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 37.23,
+       "sides": 6,
+       "angle": 0
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": {
+      "face": "top"
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"f31yeb\",\"n\":[0,0,1],\"p\":[0,0,75]}]"
+    }
+   }
+  },
+  {
+   "id": "f6ih21",
+   "type": "shell",
+   "name": "Hollow",
+   "params": {
+    "faces": [
+     {
+      "kind": "face",
+      "part": "f31yeb",
+      "n": [
+       0,
+       0,
+       1
+      ],
+      "p": [
+       0,
+       0,
+       75
+      ]
+     }
+    ],
+    "part": [],
+    "thickness": "#wall",
+    "__sel": {
+     "faces": {
+      "face": "top"
+     }
+    },
+    "__selres": {
+     "faces": "[{\"kind\":\"face\",\"part\":\"f31yeb\",\"n\":[0,0,1],\"p\":[0,0,75]}]"
+    }
+   }
+  },
+  {
+   "id": "f7cnxk",
+   "type": "sketch",
+   "name": "Moon 1",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "f31yeb",
+      "n": [
+       1,
+       0,
+       0
+      ],
+      "p": [
+       34.64101791381836,
+       6.666666666666666,
+       25
+      ]
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 0,
+       "y": 37.5
+      },
+      {
+       "id": "p2",
+       "x": 0,
+       "y": 50.5
+      },
+      {
+       "id": "p3",
+       "x": 0,
+       "y": 24.5
+      },
+      {
+       "id": "p4",
+       "x": 14.4,
+       "y": 37.5
+      }
+     ],
+     "ents": [
+      {
+       "id": "arc1",
+       "type": "arc",
+       "c": "p1",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "arc2",
+       "type": "arc",
+       "c": "p4",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "arc",
+       "start": [
+        0,
+        50.5
+       ],
+       "end": [
+        0,
+        24.5
+       ],
+       "mid": [
+        -13,
+        37.5
+       ]
+      },
+      {
+       "type": "arc",
+       "start": [
+        0,
+        24.5
+       ],
+       "end": [
+        0,
+        50.5
+       ],
+       "mid": [
+        -5,
+        37.5
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": {
+      "face": "+x"
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"f31yeb\",\"n\":[1,0,0],\"p\":[34.64101791381836,6.666666666666666,25]}]"
+    }
+   }
+  },
+  {
+   "id": "f8g1l4",
+   "type": "extrude",
+   "name": "Moon 1 cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f7cnxk",
+      "pt": [
+       -7.935534865630497,
+       44.734195886413566
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "1.2",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Moon 1"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f7cnxk\",\"pt\":[-7.935534865630497,44.734195886413566]}]"
+    }
+   }
+  },
+  {
+   "id": "f91iqk",
+   "type": "sketch",
+   "name": "Moon 2",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "f31yeb",
+      "n": [
+       0.4999999843788445,
+       0.8660254128033169,
+       0
+      ],
+      "p": [
+       11.547005971272785,
+       33.33333333333333,
+       25
+      ]
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 0,
+       "y": 37.5
+      },
+      {
+       "id": "p2",
+       "x": 0,
+       "y": 50.5
+      },
+      {
+       "id": "p3",
+       "x": 0,
+       "y": 24.5
+      }
+     ],
+     "ents": [
+      {
+       "id": "arc1",
+       "type": "arc",
+       "c": "p1",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "line2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p2",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0de4",
+       "type": "vertical",
+       "e1": "line2"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "arc",
+       "start": [
+        0,
+        50.5
+       ],
+       "end": [
+        0,
+        24.5
+       ],
+       "mid": [
+        -13,
+        37.5
+       ]
+      },
+      {
+       "type": "line",
+       "from": [
+        0,
+        24.5
+       ],
+       "to": [
+        0,
+        50.5
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": {
+      "face": {
+       "normal": [
+        0.5,
+        0.866,
+        0
+       ]
+      }
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"f31yeb\",\"n\":[0.4999999843788445,0.8660254128033169,0],\"p\":[11.547005971272785,33.33333333333333,25]}]"
+    }
+   }
+  },
+  {
+   "id": "far3mt",
+   "type": "extrude",
+   "name": "Moon 2 cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f91iqk",
+      "pt": [
+       -8.01449771302842,
+       36.67056578227819
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "1.2",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Moon 2"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f91iqk\",\"pt\":[-8.01449771302842,36.67056578227819]}]"
+    }
+   }
+  },
+  {
+   "id": "fb73xj",
+   "type": "sketch",
+   "name": "Moon 3",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "f31yeb",
+      "n": [
+       -0.4999999843788445,
+       0.8660254128033169,
+       0
+      ],
+      "p": [
+       -23.09401194254557,
+       26.666666666666664,
+       25
+      ]
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 0,
+       "y": 37.5
+      },
+      {
+       "id": "p2",
+       "x": 0,
+       "y": 50.5
+      },
+      {
+       "id": "p3",
+       "x": 0,
+       "y": 24.5
+      },
+      {
+       "id": "p4",
+       "x": -8.571428571428571,
+       "y": 37.5
+      }
+     ],
+     "ents": [
+      {
+       "id": "arc1",
+       "type": "arc",
+       "c": "p1",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "arc2",
+       "type": "arc",
+       "c": "p4",
+       "p1": "p3",
+       "p2": "p2",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "arc",
+       "start": [
+        0,
+        50.5
+       ],
+       "end": [
+        0,
+        24.5
+       ],
+       "mid": [
+        -13,
+        37.5
+       ]
+      },
+      {
+       "type": "arc",
+       "start": [
+        0,
+        24.5
+       ],
+       "end": [
+        0,
+        50.5
+       ],
+       "mid": [
+        7,
+        37.5
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": {
+      "face": {
+       "normal": [
+        -0.5,
+        0.866,
+        0
+       ]
+      }
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"f31yeb\",\"n\":[-0.4999999843788445,0.8660254128033169,0],\"p\":[-23.09401194254557,26.666666666666664,25]}]"
+    }
+   }
+  },
+  {
+   "id": "fclsc7",
+   "type": "sketch",
+   "name": "Moon 4",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "f31yeb",
+      "n": [
+       -1,
+       0,
+       0
+      ],
+      "p": [
+       -34.64101791381836,
+       -6.666666666666666,
+       25
+      ]
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 0,
+       "y": 37.5
+      }
+     ],
+     "ents": [
+      {
+       "id": "circle1",
+       "type": "circle",
+       "c": "p1",
+       "r": 13,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "center": [
+        0,
+        37.5
+       ],
+       "radius": 13
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": {
+      "face": {
+       "normal": [
+        -1,
+        0,
+        0
+       ]
+      }
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"f31yeb\",\"n\":[-1,0,0],\"p\":[-34.64101791381836,-6.666666666666666,25]}]"
+    }
+   }
+  },
+  {
+   "id": "fdjso6",
+   "type": "sketch",
+   "name": "Moon 5",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "f31yeb",
+      "n": [
+       -0.4999999843788445,
+       -0.8660254128033169,
+       0
+      ],
+      "p": [
+       -11.54700597127279,
+       -33.33333333333333,
+       25
+      ]
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 0,
+       "y": 37.5
+      },
+      {
+       "id": "p2",
+       "x": 0,
+       "y": 24.5
+      },
+      {
+       "id": "p3",
+       "x": 0,
+       "y": 50.5
+      },
+      {
+       "id": "p4",
+       "x": 8.571428571428571,
+       "y": 37.5
+      }
+     ],
+     "ents": [
+      {
+       "id": "arc1",
+       "type": "arc",
+       "c": "p1",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "arc2",
+       "type": "arc",
+       "c": "p4",
+       "p1": "p3",
+       "p2": "p2",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "arc",
+       "start": [
+        0,
+        50.5
+       ],
+       "end": [
+        0,
+        24.5
+       ],
+       "mid": [
+        13,
+        37.5
+       ]
+      },
+      {
+       "type": "arc",
+       "start": [
+        0,
+        24.5
+       ],
+       "end": [
+        0,
+        50.5
+       ],
+       "mid": [
+        -7,
+        37.5
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": {
+      "face": {
+       "normal": [
+        -0.5,
+        -0.866,
+        0
+       ]
+      }
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"f31yeb\",\"n\":[-0.4999999843788445,-0.8660254128033169,0],\"p\":[-11.54700597127279,-33.33333333333333,25]}]"
+    }
+   }
+  },
+  {
+   "id": "fernrx",
+   "type": "sketch",
+   "name": "Moon 6",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "f31yeb",
+      "n": [
+       0.4999999843788445,
+       -0.8660254128033169,
+       0
+      ],
+      "p": [
+       23.09401194254557,
+       -26.666666666666664,
+       25
+      ]
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 0,
+       "y": 37.5
+      },
+      {
+       "id": "p2",
+       "x": 0,
+       "y": 24.5
+      },
+      {
+       "id": "p3",
+       "x": 0,
+       "y": 50.5
+      }
+     ],
+     "ents": [
+      {
+       "id": "arc1",
+       "type": "arc",
+       "c": "p1",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "line2",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0jf9",
+       "type": "vertical",
+       "e1": "line2"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "arc",
+       "start": [
+        0,
+        50.5
+       ],
+       "end": [
+        0,
+        24.5
+       ],
+       "mid": [
+        13,
+        37.5
+       ]
+      },
+      {
+       "type": "line",
+       "from": [
+        0,
+        24.5
+       ],
+       "to": [
+        0,
+        50.5
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": {
+      "face": {
+       "normal": [
+        0.5,
+        -0.866,
+        0
+       ]
+      }
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"f31yeb\",\"n\":[0.4999999843788445,-0.8660254128033169,0],\"p\":[23.09401194254557,-26.666666666666664,25]}]"
+    }
+   }
+  },
+  {
+   "id": "ff9um2",
+   "type": "extrude",
+   "name": "Moon 3 cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fb73xj",
+      "pt": [
+       -2.260394883867819,
+       34.44530877203092
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "1.2",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Moon 3"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fb73xj\",\"pt\":[-2.260394883867819,34.44530877203092]}]"
+    }
+   }
+  },
+  {
+   "id": "fg1mgx",
+   "type": "extrude",
+   "name": "Moon 4 cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fclsc7",
+      "pt": [
+       0.1475009922245795,
+       33.57975406811729
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "1.2",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Moon 4"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fclsc7\",\"pt\":[0.1475009922245795,33.57975406811729]}]"
+    }
+   }
+  },
+  {
+   "id": "fh6zma",
+   "type": "extrude",
+   "name": "Moon 5 cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fdjso6",
+      "pt": [
+       2.260394883867819,
+       40.55469122796908
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "1.2",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Moon 5"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fdjso6\",\"pt\":[2.260394883867819,40.55469122796908]}]"
+    }
+   }
+  },
+  {
+   "id": "fiw51w",
+   "type": "extrude",
+   "name": "Moon 6 cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fernrx",
+      "pt": [
+       8.01449771302842,
+       38.32943421772181
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "1.2",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Moon 6"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fernrx\",\"pt\":[8.01449771302842,38.32943421772181]}]"
+    }
+   }
+  },
+  {
+   "id": "fj9lra",
+   "type": "sketch",
+   "name": "Drain",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "f31yeb",
+      "n": [
+       0,
+       0,
+       -1
+      ],
+      "p": [
+       8.16431199763739e-16,
+       0,
+       0
+      ]
+     }
+    ],
+    "data": {
+     "pts": [],
+     "ents": [
+      {
+       "id": "circle1",
+       "type": "circle",
+       "c": "O",
+       "r": 3,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "center": [
+        0,
+        0
+       ],
+       "diameter": 6
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": {
+      "face": "bottom"
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"f31yeb\",\"n\":[0,0,-1],\"p\":[8.16431199763739e-16,0,0]}]"
+    }
+   }
+  },
+  {
+   "id": "fkghzz",
+   "type": "extrude",
+   "name": "Drain cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fj9lra",
+      "pt": [
+       0.3826834323650896,
+       0.9238795325112862
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "#wall + 0.5",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Drain"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fj9lra\",\"pt\":[0.3826834323650896,0.9238795325112862]}]"
+    }
+   }
+  },
+  {
+   "id": "flbzyp",
+   "type": "sketch",
+   "name": "Saucer outline",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 0,
+       "y": -95
+      },
+      {
+       "id": "p2",
+       "x": 2.8166876380389124e-15,
+       "y": -49
+      },
+      {
+       "id": "p3",
+       "x": -39.83716857408417,
+       "y": -71.99999999999999
+      },
+      {
+       "id": "p4",
+       "x": -39.83716857408419,
+       "y": -117.99999999999999
+      },
+      {
+       "id": "p5",
+       "x": -8.450062914116736e-15,
+       "y": -141
+      },
+      {
+       "id": "p6",
+       "x": 39.83716857408417,
+       "y": -118.00000000000003
+      },
+      {
+       "id": "p7",
+       "x": 39.837168574084174,
+       "y": -72
+      }
+     ],
+     "ents": [
+      {
+       "id": "polygon1.circle",
+       "type": "circle",
+       "c": "p1",
+       "r": 46,
+       "construction": true
+      },
+      {
+       "id": "polygon1.0",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polygon1.1",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polygon1.2",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polygon1.3",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polygon1.4",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "polygon1.5",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p2",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0lvp",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c1uq9",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c2mrn",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c3sfx",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c42bk",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c5ehw",
+       "type": "onEntity",
+       "a": "p7",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c6sm3",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.1"
+      },
+      {
+       "id": "c7oqy",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.2"
+      },
+      {
+       "id": "c8ilh",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.3"
+      },
+      {
+       "id": "c917f",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.4"
+      },
+      {
+       "id": "c10b1l",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "center": [
+        0,
+        -95
+       ],
+       "radius": 46,
+       "sides": 6,
+       "angle": 0
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "fmvmp8",
+   "type": "extrude",
+   "name": "Saucer body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "flbzyp",
+      "pt": [
+       -7.105427357601002e-15,
+       -95
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "10",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Saucer outline"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"flbzyp\",\"pt\":[-7.105427357601002e-15,-95]}]"
+    }
+   }
+  },
+  {
+   "id": "foabtr",
+   "type": "shell",
+   "name": "Saucer hollow",
+   "params": {
+    "faces": [
+     {
+      "kind": "face",
+      "part": "fmvmp8",
+      "n": [
+       0,
+       0,
+       1
+      ],
+      "p": [
+       0,
+       -95,
+       10
+      ]
+     }
+    ],
+    "part": [],
+    "thickness": "#wall",
+    "__sel": {
+     "faces": {
+      "face": {
+       "point": [
+        0,
+        -95,
+        10
+       ]
+      }
+     }
+    },
+    "__selres": {
+     "faces": "[{\"kind\":\"face\",\"part\":\"fmvmp8\",\"n\":[0,0,1],\"p\":[0,-95,10]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f31yeb": {
+   "name": "Moon Phase Planter",
+   "color": "#2b3a55",
+   "material": "pla",
+   "hidden": false
+  },
+  "fmvmp8": {
+   "name": "Drip Saucer",
+   "color": "#e8dcc0",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "variable": 1,
+  "sketch": 10,
+  "extrude": 10,
+  "shell": 2
+ }
+}
