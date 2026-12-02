@@ -1,0 +1,227 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Scalloped Succulent Planter Set",
+ "features": [
+  {
+   "id": "f6nn82",
+   "type": "primitive",
+   "name": "Pot Body",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "70",
+    "r": "40",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "0",
+    "y": "0",
+    "z": "0",
+    "op": "new",
+    "targets": []
+   }
+  },
+  {
+   "id": "f7zto3",
+   "type": "primitive",
+   "name": "Soil Cavity",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "67.6",
+    "r": "37.9",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "0",
+    "y": "0",
+    "z": "2.4",
+    "op": "remove",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f6nn82"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"f6nn82\"}]"
+    }
+   }
+  },
+  {
+   "id": "f836px",
+   "type": "primitive",
+   "name": "Scallop Rib",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "70",
+    "r": "3.5",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "41.5",
+    "y": "0",
+    "z": "0",
+    "op": "add",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f6nn82"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"f6nn82\"}]"
+    }
+   }
+  },
+  {
+   "id": "f9t5w2",
+   "type": "cpattern",
+   "name": "Rib Pattern",
+   "params": {
+    "mode": "feature",
+    "parts": [],
+    "features": [
+     {
+      "kind": "feature",
+      "id": "f836px"
+     }
+    ],
+    "axisSel": "Z",
+    "axis": [],
+    "angle": "360",
+    "count": "36",
+    "equal": true,
+    "flip": false,
+    "merge": false,
+    "__sel": {
+     "features": "Scallop Rib"
+    },
+    "__selres": {
+     "features": "[{\"kind\":\"feature\",\"id\":\"f836px\"}]"
+    }
+   }
+  },
+  {
+   "id": "fayc4y",
+   "type": "primitive",
+   "name": "Drain Hole",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "2.4",
+    "r": "4",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "0",
+    "y": "0",
+    "z": "0",
+    "op": "remove",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f6nn82"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"f6nn82\"}]"
+    }
+   }
+  },
+  {
+   "id": "fblt3e",
+   "type": "primitive",
+   "name": "Saucer Body",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "9",
+    "r": "48.5",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "110",
+    "y": "0",
+    "z": "0",
+    "op": "new",
+    "targets": []
+   }
+  },
+  {
+   "id": "fcqrpf",
+   "type": "primitive",
+   "name": "Saucer Cavity",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "6.6",
+    "r": "46.4",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "110",
+    "y": "0",
+    "z": "2.4",
+    "op": "remove",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "fblt3e"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 2"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"fblt3e\"}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f6nn82": {
+   "name": "Scalloped Planter",
+   "color": "#8fae9a",
+   "material": "pla",
+   "hidden": false
+  },
+  "fblt3e": {
+   "name": "Planter Saucer",
+   "color": "#e8e0d0",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "primitive": 6,
+  "cpattern": 1
+ }
+}
