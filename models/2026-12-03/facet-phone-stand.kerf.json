@@ -1,0 +1,633 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Facet Phone Stand",
+ "features": [
+  {
+   "id": "f1f5m7",
+   "type": "variable",
+   "name": "Variable 1",
+   "params": {
+    "vname": "width",
+    "value": "80"
+   }
+  },
+  {
+   "id": "f29waq",
+   "type": "sketch",
+   "name": "Profile",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "front"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 100,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 100,
+       "y": 22
+      },
+      {
+       "id": "p3",
+       "x": 88,
+       "y": 22
+      },
+      {
+       "id": "p4",
+       "x": 88,
+       "y": 10
+      },
+      {
+       "id": "p5",
+       "x": 74,
+       "y": 10
+      },
+      {
+       "id": "p6",
+       "x": 43,
+       "y": 95
+      },
+      {
+       "id": "p7",
+       "x": 31,
+       "y": 95
+      },
+      {
+       "id": "p8",
+       "x": 13,
+       "y": 16
+      },
+      {
+       "id": "p9",
+       "x": 60,
+       "y": 16
+      },
+      {
+       "id": "p10",
+       "x": 37,
+       "y": 62
+      }
+     ],
+     "ents": [
+      {
+       "id": "outer.0",
+       "type": "line",
+       "p1": "O",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "outer.1",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "outer.2",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "outer.3",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "outer.4",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "outer.5",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "outer.6",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "outer.7",
+       "type": "line",
+       "p1": "p7",
+       "p2": "O",
+       "construction": false
+      },
+      {
+       "id": "window.0",
+       "type": "line",
+       "p1": "p8",
+       "p2": "p9",
+       "construction": false
+      },
+      {
+       "id": "window.1",
+       "type": "line",
+       "p1": "p9",
+       "p2": "p10",
+       "construction": false
+      },
+      {
+       "id": "window.2",
+       "type": "line",
+       "p1": "p10",
+       "p2": "p8",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c09t7",
+       "type": "horizontal",
+       "e1": "outer.0"
+      },
+      {
+       "id": "c16nq",
+       "type": "vertical",
+       "e1": "outer.1"
+      },
+      {
+       "id": "c233e",
+       "type": "horizontal",
+       "e1": "outer.2"
+      },
+      {
+       "id": "c3ynx",
+       "type": "vertical",
+       "e1": "outer.3"
+      },
+      {
+       "id": "c46lc",
+       "type": "horizontal",
+       "e1": "outer.4"
+      },
+      {
+       "id": "c5yhd",
+       "type": "horizontal",
+       "e1": "outer.6"
+      },
+      {
+       "id": "c6i9f",
+       "type": "horizontal",
+       "e1": "window.0"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "id": "outer",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         100,
+         0
+        ],
+        [
+         100,
+         22
+        ],
+        [
+         88,
+         22
+        ],
+        [
+         88,
+         10
+        ],
+        [
+         74,
+         10
+        ],
+        [
+         43,
+         95
+        ],
+        [
+         31,
+         95
+        ]
+       ],
+       "closed": true
+      },
+      {
+       "type": "polyline",
+       "id": "window",
+       "points": [
+        [
+         13,
+         16
+        ],
+        [
+         60,
+         16
+        ],
+        [
+         37,
+         62
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "front"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"front\"}]"
+    }
+   }
+  },
+  {
+   "id": "f3pevs",
+   "type": "extrude",
+   "name": "Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f29waq",
+      "pt": [
+       22.666666666666668,
+       52.333333333333336
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "symmetric",
+    "depth": "#width",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Profile",
+      "region": 0
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f29waq\",\"pt\":[22.666666666666668,52.333333333333336]}]"
+    }
+   }
+  },
+  {
+   "id": "f4uu92",
+   "type": "sketch",
+   "name": "Cable Notch",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "front"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 86,
+       "y": 10
+      },
+      {
+       "id": "p2",
+       "x": 102,
+       "y": 10
+      },
+      {
+       "id": "p3",
+       "x": 102,
+       "y": 30
+      },
+      {
+       "id": "p4",
+       "x": 86,
+       "y": 30
+      }
+     ],
+     "ents": [
+      {
+       "id": "n.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "n.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "n.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "n.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c091o",
+       "type": "horizontal",
+       "e1": "n.bottom"
+      },
+      {
+       "id": "c0l80",
+       "type": "vertical",
+       "e1": "n.right"
+      },
+      {
+       "id": "c029z",
+       "type": "horizontal",
+       "e1": "n.top"
+      },
+      {
+       "id": "c0bcn",
+       "type": "vertical",
+       "e1": "n.left"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "id": "n",
+       "corner1": [
+        86,
+        10
+       ],
+       "corner2": [
+        102,
+        30
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "front"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"front\"}]"
+    }
+   }
+  },
+  {
+   "id": "f5gy3l",
+   "type": "fillet",
+   "name": "Round Edges",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "part": "f3pevs",
+      "a": [
+       100,
+       40,
+       0
+      ],
+      "b": [
+       100,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3pevs",
+      "a": [
+       0,
+       40,
+       0
+      ],
+      "b": [
+       0,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3pevs",
+      "a": [
+       100,
+       40,
+       22
+      ],
+      "b": [
+       100,
+       -40,
+       22
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3pevs",
+      "a": [
+       88,
+       40,
+       22
+      ],
+      "b": [
+       88,
+       -40,
+       22
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3pevs",
+      "a": [
+       88,
+       40,
+       10
+      ],
+      "b": [
+       88,
+       -40,
+       10
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3pevs",
+      "a": [
+       74,
+       40,
+       10
+      ],
+      "b": [
+       74,
+       -40,
+       10
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3pevs",
+      "a": [
+       43,
+       40,
+       95
+      ],
+      "b": [
+       43,
+       -40,
+       95
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3pevs",
+      "a": [
+       31,
+       40,
+       95
+      ],
+      "b": [
+       31,
+       -40,
+       95
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3pevs",
+      "a": [
+       13,
+       40,
+       16
+      ],
+      "b": [
+       13,
+       -40,
+       16
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3pevs",
+      "a": [
+       60,
+       40,
+       16
+      ],
+      "b": [
+       60,
+       -40,
+       16
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3pevs",
+      "a": [
+       37,
+       40,
+       62
+      ],
+      "b": [
+       37,
+       -40,
+       62
+      ]
+     }
+    ],
+    "radius": "1.5",
+    "__sel": {
+     "edges": {
+      "parallel_to": "y"
+     }
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"part\":\"f3pevs\",\"a\":[100,40,0],\"b\":[100,-40,0]},{\"kind\":\"edge\",\"part\":\"f3pevs\",\"a\":[0,40,0],\"b\":[0,-40,0]},{\"kind\":\"edge\",\"part\":\"f3pevs\",\"a\":[100,40,22],\"b\":[100,-40,22]},{\"kind\":\"edge\",\"part\":\"f3pevs\",\"a\":[88,40,22],\"b\":[88,-40,22]},{\"kind\":\"edge\",\"part\":\"f3pevs\",\"a\":[88,40,10],\"b\":[88,-40,10]},{\"kind\":\"edge\",\"part\":\"f3pevs\",\"a\":[74,40,10],\"b\":[74,-40,10]},{\"kind\":\"edge\",\"part\":\"f3pevs\",\"a\":[43,40,95],\"b\":[43,-40,95]},{\"kind\":\"edge\",\"part\":\"f3pevs\",\"a\":[31,40,95],\"b\":[31,-40,95]},{\"kind\":\"edge\",\"part\":\"f3pevs\",\"a\":[13,40,16],\"b\":[13,-40,16]},{\"kind\":\"edge\",\"part\":\"f3pevs\",\"a\":[60,40,16],\"b\":[60,-40,16]},{\"kind\":\"edge\",\"part\":\"f3pevs\",\"a\":[37,40,62],\"b\":[37,-40,62]}]"
+    }
+   }
+  },
+  {
+   "id": "f6d7a6",
+   "type": "extrude",
+   "name": "Cable Notch Cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f4uu92",
+      "pt": [
+       91.33333333333333,
+       23.333333333333332
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "symmetric",
+    "depth": "24",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Cable Notch"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f4uu92\",\"pt\":[91.33333333333333,23.333333333333332]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f3pevs": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "variable": 1,
+  "sketch": 2,
+  "extrude": 2,
+  "fillet": 1
+ }
+}
