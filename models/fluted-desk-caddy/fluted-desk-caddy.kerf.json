@@ -1,0 +1,2790 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "fluted-desk-caddy",
+ "features": [
+  {
+   "id": "f1glqc",
+   "type": "sketch",
+   "name": "Outline",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -60,
+       "y": -40
+      },
+      {
+       "id": "p2",
+       "x": 60,
+       "y": -40
+      },
+      {
+       "id": "p3",
+       "x": 60,
+       "y": 40
+      },
+      {
+       "id": "p4",
+       "x": -60,
+       "y": 40
+      }
+     ],
+     "ents": [
+      {
+       "id": "r.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "r.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "r.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "r.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "r.diag",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p3",
+       "construction": true
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0ldz",
+       "type": "horizontal",
+       "e1": "r.bottom"
+      },
+      {
+       "id": "c06o6",
+       "type": "vertical",
+       "e1": "r.right"
+      },
+      {
+       "id": "c0o5x",
+       "type": "horizontal",
+       "e1": "r.top"
+      },
+      {
+       "id": "c0vpo",
+       "type": "vertical",
+       "e1": "r.left"
+      },
+      {
+       "id": "c4xu6",
+       "type": "midpoint",
+       "a": "O",
+       "e1": "r.diag"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "id": "r",
+       "center": [
+        0,
+        0
+       ],
+       "width": 120,
+       "height": 80
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f25bff",
+   "type": "extrude",
+   "name": "Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f1glqc",
+      "pt": [
+       -20,
+       13.333333333333334
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "90",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Outline"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f1glqc\",\"pt\":[-20,13.333333333333334]}]"
+    }
+   }
+  },
+  {
+   "id": "f3hxdo",
+   "type": "fillet",
+   "name": "Corner Round",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       60,
+       -40,
+       0
+      ],
+      "b": [
+       60,
+       -40,
+       90
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       -40,
+       0
+      ],
+      "b": [
+       -60,
+       -40,
+       90
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       60,
+       40,
+       0
+      ],
+      "b": [
+       60,
+       40,
+       90
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       40,
+       0
+      ],
+      "b": [
+       -60,
+       40,
+       90
+      ]
+     }
+    ],
+    "radius": "4",
+    "__sel": {
+     "edges": {
+      "parallel_to": "z"
+     }
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[60,-40,0],\"b\":[60,-40,90]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,-40,0],\"b\":[-60,-40,90]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[60,40,0],\"b\":[60,40,90]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,40,0],\"b\":[-60,40,90]}]"
+    }
+   }
+  },
+  {
+   "id": "f49lyn",
+   "type": "sketch",
+   "name": "Wells",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "f25bff",
+      "n": [
+       0,
+       0,
+       1
+      ],
+      "p": [
+       19.530966440836586,
+       -13.65680440266927,
+       90
+      ]
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -57.6,
+       "y": -37.6
+      },
+      {
+       "id": "p2",
+       "x": -17.6,
+       "y": -37.6
+      },
+      {
+       "id": "p3",
+       "x": -17.6,
+       "y": 37.6
+      },
+      {
+       "id": "p4",
+       "x": -57.6,
+       "y": 37.6
+      },
+      {
+       "id": "p5",
+       "x": -15.2,
+       "y": -37.6
+      },
+      {
+       "id": "p6",
+       "x": 24.8,
+       "y": -37.6
+      },
+      {
+       "id": "p7",
+       "x": 24.8,
+       "y": 37.6
+      },
+      {
+       "id": "p8",
+       "x": -15.2,
+       "y": 37.6
+      },
+      {
+       "id": "p9",
+       "x": 27.2,
+       "y": -37.6
+      },
+      {
+       "id": "p10",
+       "x": 57.6,
+       "y": -37.6
+      },
+      {
+       "id": "p11",
+       "x": 57.6,
+       "y": 37.6
+      },
+      {
+       "id": "p12",
+       "x": 27.2,
+       "y": 37.6
+      }
+     ],
+     "ents": [
+      {
+       "id": "a.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "a.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "a.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "a.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "b.bottom",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "b.right",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "b.top",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p8",
+       "construction": false
+      },
+      {
+       "id": "b.left",
+       "type": "line",
+       "p1": "p8",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "c.bottom",
+       "type": "line",
+       "p1": "p9",
+       "p2": "p10",
+       "construction": false
+      },
+      {
+       "id": "c.right",
+       "type": "line",
+       "p1": "p10",
+       "p2": "p11",
+       "construction": false
+      },
+      {
+       "id": "c.top",
+       "type": "line",
+       "p1": "p11",
+       "p2": "p12",
+       "construction": false
+      },
+      {
+       "id": "c.left",
+       "type": "line",
+       "p1": "p12",
+       "p2": "p9",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0mty",
+       "type": "horizontal",
+       "e1": "a.bottom"
+      },
+      {
+       "id": "c0c8v",
+       "type": "vertical",
+       "e1": "a.right"
+      },
+      {
+       "id": "c0d3k",
+       "type": "horizontal",
+       "e1": "a.top"
+      },
+      {
+       "id": "c0woc",
+       "type": "vertical",
+       "e1": "a.left"
+      },
+      {
+       "id": "c4w50",
+       "type": "horizontal",
+       "e1": "b.bottom"
+      },
+      {
+       "id": "c4xq9",
+       "type": "vertical",
+       "e1": "b.right"
+      },
+      {
+       "id": "c4eye",
+       "type": "horizontal",
+       "e1": "b.top"
+      },
+      {
+       "id": "c4lv8",
+       "type": "vertical",
+       "e1": "b.left"
+      },
+      {
+       "id": "c86od",
+       "type": "horizontal",
+       "e1": "c.bottom"
+      },
+      {
+       "id": "c8ifu",
+       "type": "vertical",
+       "e1": "c.right"
+      },
+      {
+       "id": "c8010",
+       "type": "horizontal",
+       "e1": "c.top"
+      },
+      {
+       "id": "c835f",
+       "type": "vertical",
+       "e1": "c.left"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "id": "a",
+       "corner1": [
+        -57.6,
+        -37.6
+       ],
+       "corner2": [
+        -17.6,
+        37.6
+       ]
+      },
+      {
+       "type": "rectangle",
+       "id": "b",
+       "corner1": [
+        -15.2,
+        -37.6
+       ],
+       "corner2": [
+        24.8,
+        37.6
+       ]
+      },
+      {
+       "type": "rectangle",
+       "id": "c",
+       "corner1": [
+        27.2,
+        -37.6
+       ],
+       "corner2": [
+        57.6,
+        37.6
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": {
+      "face": "top"
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"f25bff\",\"n\":[0,0,1],\"p\":[19.530966440836586,-13.65680440266927,90]}]"
+    }
+   }
+  },
+  {
+   "id": "f58sco",
+   "type": "extrude",
+   "name": "Cut Wells",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f49lyn",
+      "pt": [
+       -44.26666666666667,
+       12.533333333333333
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f49lyn",
+      "pt": [
+       -1.866666666666666,
+       12.533333333333333
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f49lyn",
+      "pt": [
+       37.333333333333336,
+       12.533333333333333
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "86.4",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Wells",
+      "region": "all"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f49lyn\",\"pt\":[-44.26666666666667,12.533333333333333]},{\"kind\":\"region\",\"sketch\":\"f49lyn\",\"pt\":[-1.866666666666666,12.533333333333333]},{\"kind\":\"region\",\"sketch\":\"f49lyn\",\"pt\":[37.333333333333336,12.533333333333333]}]"
+    }
+   }
+  },
+  {
+   "id": "f6zp8n",
+   "type": "sketch",
+   "name": "Flutes",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -50,
+       "y": -41.8
+      },
+      {
+       "id": "p2",
+       "x": -50,
+       "y": 41.8
+      },
+      {
+       "id": "p3",
+       "x": -40,
+       "y": -41.8
+      },
+      {
+       "id": "p4",
+       "x": -40,
+       "y": 41.8
+      },
+      {
+       "id": "p5",
+       "x": -30,
+       "y": -41.8
+      },
+      {
+       "id": "p6",
+       "x": -30,
+       "y": 41.8
+      },
+      {
+       "id": "p7",
+       "x": -20,
+       "y": -41.8
+      },
+      {
+       "id": "p8",
+       "x": -20,
+       "y": 41.8
+      },
+      {
+       "id": "p9",
+       "x": -10,
+       "y": -41.8
+      },
+      {
+       "id": "p10",
+       "x": -10,
+       "y": 41.8
+      },
+      {
+       "id": "p11",
+       "x": 0,
+       "y": -41.8
+      },
+      {
+       "id": "p12",
+       "x": 0,
+       "y": 41.8
+      },
+      {
+       "id": "p13",
+       "x": 10,
+       "y": -41.8
+      },
+      {
+       "id": "p14",
+       "x": 10,
+       "y": 41.8
+      },
+      {
+       "id": "p15",
+       "x": 20,
+       "y": -41.8
+      },
+      {
+       "id": "p16",
+       "x": 20,
+       "y": 41.8
+      },
+      {
+       "id": "p17",
+       "x": 30,
+       "y": -41.8
+      },
+      {
+       "id": "p18",
+       "x": 30,
+       "y": 41.8
+      },
+      {
+       "id": "p19",
+       "x": 40,
+       "y": -41.8
+      },
+      {
+       "id": "p20",
+       "x": 40,
+       "y": 41.8
+      },
+      {
+       "id": "p21",
+       "x": 50,
+       "y": -41.8
+      },
+      {
+       "id": "p22",
+       "x": 50,
+       "y": 41.8
+      },
+      {
+       "id": "p23",
+       "x": -61.8,
+       "y": -30
+      },
+      {
+       "id": "p24",
+       "x": 61.8,
+       "y": -30
+      },
+      {
+       "id": "p25",
+       "x": -61.8,
+       "y": -20
+      },
+      {
+       "id": "p26",
+       "x": 61.8,
+       "y": -20
+      },
+      {
+       "id": "p27",
+       "x": -61.8,
+       "y": -10
+      },
+      {
+       "id": "p28",
+       "x": 61.8,
+       "y": -10
+      },
+      {
+       "id": "p29",
+       "x": -61.8,
+       "y": 0
+      },
+      {
+       "id": "p30",
+       "x": 61.8,
+       "y": 0
+      },
+      {
+       "id": "p31",
+       "x": -61.8,
+       "y": 10
+      },
+      {
+       "id": "p32",
+       "x": 61.8,
+       "y": 10
+      },
+      {
+       "id": "p33",
+       "x": -61.8,
+       "y": 20
+      },
+      {
+       "id": "p34",
+       "x": 61.8,
+       "y": 20
+      },
+      {
+       "id": "p35",
+       "x": -61.8,
+       "y": 30
+      },
+      {
+       "id": "p36",
+       "x": 61.8,
+       "y": 30
+      }
+     ],
+     "ents": [
+      {
+       "id": "circle1",
+       "type": "circle",
+       "c": "p1",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle2",
+       "type": "circle",
+       "c": "p2",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle3",
+       "type": "circle",
+       "c": "p3",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle4",
+       "type": "circle",
+       "c": "p4",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle5",
+       "type": "circle",
+       "c": "p5",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle6",
+       "type": "circle",
+       "c": "p6",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle7",
+       "type": "circle",
+       "c": "p7",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle8",
+       "type": "circle",
+       "c": "p8",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle9",
+       "type": "circle",
+       "c": "p9",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle10",
+       "type": "circle",
+       "c": "p10",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle11",
+       "type": "circle",
+       "c": "p11",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle12",
+       "type": "circle",
+       "c": "p12",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle13",
+       "type": "circle",
+       "c": "p13",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle14",
+       "type": "circle",
+       "c": "p14",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle15",
+       "type": "circle",
+       "c": "p15",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle16",
+       "type": "circle",
+       "c": "p16",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle17",
+       "type": "circle",
+       "c": "p17",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle18",
+       "type": "circle",
+       "c": "p18",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle19",
+       "type": "circle",
+       "c": "p19",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle20",
+       "type": "circle",
+       "c": "p20",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle21",
+       "type": "circle",
+       "c": "p21",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle22",
+       "type": "circle",
+       "c": "p22",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle23",
+       "type": "circle",
+       "c": "p23",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle24",
+       "type": "circle",
+       "c": "p24",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle25",
+       "type": "circle",
+       "c": "p25",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle26",
+       "type": "circle",
+       "c": "p26",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle27",
+       "type": "circle",
+       "c": "p27",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle28",
+       "type": "circle",
+       "c": "p28",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle29",
+       "type": "circle",
+       "c": "p29",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle30",
+       "type": "circle",
+       "c": "p30",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle31",
+       "type": "circle",
+       "c": "p31",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle32",
+       "type": "circle",
+       "c": "p32",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle33",
+       "type": "circle",
+       "c": "p33",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle34",
+       "type": "circle",
+       "c": "p34",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle35",
+       "type": "circle",
+       "c": "p35",
+       "r": 3,
+       "construction": false
+      },
+      {
+       "id": "circle36",
+       "type": "circle",
+       "c": "p36",
+       "r": 3,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "center": [
+        -50,
+        -41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        -50,
+        41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        -40,
+        -41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        -40,
+        41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        -30,
+        -41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        -30,
+        41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        -20,
+        -41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        -20,
+        41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        -10,
+        -41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        -10,
+        41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        0,
+        -41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        0,
+        41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        10,
+        -41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        10,
+        41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        20,
+        -41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        20,
+        41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        30,
+        -41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        30,
+        41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        40,
+        -41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        40,
+        41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        50,
+        -41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        50,
+        41.8
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        -61.8,
+        -30
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        61.8,
+        -30
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        -61.8,
+        -20
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        61.8,
+        -20
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        -61.8,
+        -10
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        61.8,
+        -10
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        -61.8,
+        0
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        61.8,
+        0
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        -61.8,
+        10
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        61.8,
+        10
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        -61.8,
+        20
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        61.8,
+        20
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        -61.8,
+        30
+       ],
+       "radius": 3
+      },
+      {
+       "type": "circle",
+       "center": [
+        61.8,
+        30
+       ],
+       "radius": 3
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f72cby",
+   "type": "extrude",
+   "name": "Cut Flutes",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       -49.61731656763491,
+       -40.87612046748871
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       -49.61731656763491,
+       42.72387953251128
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       -39.61731656763491,
+       -40.87612046748871
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       -39.61731656763491,
+       42.72387953251128
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       -29.617316567634912,
+       -40.87612046748871
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       -29.617316567634912,
+       42.72387953251128
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       -19.61731656763491,
+       -40.87612046748871
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       -19.61731656763491,
+       42.72387953251128
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       -9.61731656763491,
+       -40.87612046748871
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       -9.61731656763491,
+       42.72387953251128
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       0.3826834323650896,
+       -40.87612046748871
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       0.3826834323650896,
+       42.72387953251128
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       10.38268343236509,
+       -40.87612046748871
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       10.38268343236509,
+       42.72387953251128
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       20.38268343236509,
+       -40.87612046748871
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       20.38268343236509,
+       42.72387953251128
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       30.382683432365088,
+       -40.87612046748871
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       30.382683432365088,
+       42.72387953251128
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       40.38268343236509,
+       -40.87612046748871
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       40.38268343236509,
+       42.72387953251128
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       50.38268343236509,
+       -40.87612046748871
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       50.38268343236509,
+       42.72387953251128
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       -61.417316567634906,
+       -29.076120467488717
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       61.417316567634906,
+       -30.923879532511283
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       -61.417316567634906,
+       -19.076120467488717
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       61.417316567634906,
+       -20.923879532511283
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       -61.417316567634906,
+       -9.076120467488712
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       61.417316567634906,
+       -10.923879532511288
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       -61.417316567634906,
+       0.9238795325112862
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       61.417316567634906,
+       -0.923879532511287
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       -61.417316567634906,
+       10.923879532511288
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       61.417316567634906,
+       9.076120467488712
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       -61.417316567634906,
+       20.923879532511283
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       61.417316567634906,
+       19.076120467488717
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       -61.417316567634906,
+       30.923879532511283
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6zp8n",
+      "pt": [
+       61.417316567634906,
+       29.076120467488717
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "through",
+    "depth": "20",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Flutes",
+      "region": "all"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[-49.61731656763491,-40.87612046748871]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[-49.61731656763491,42.72387953251128]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[-39.61731656763491,-40.87612046748871]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[-39.61731656763491,42.72387953251128]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[-29.617316567634912,-40.87612046748871]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[-29.617316567634912,42.72387953251128]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[-19.61731656763491,-40.87612046748871]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[-19.61731656763491,42.72387953251128]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[-9.61731656763491,-40.87612046748871]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[-9.61731656763491,42.72387953251128]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[0.3826834323650896,-40.87612046748871]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[0.3826834323650896,42.72387953251128]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[10.38268343236509,-40.87612046748871]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[10.38268343236509,42.72387953251128]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[20.38268343236509,-40.87612046748871]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[20.38268343236509,42.72387953251128]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[30.382683432365088,-40.87612046748871]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[30.382683432365088,42.72387953251128]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[40.38268343236509,-40.87612046748871]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[40.38268343236509,42.72387953251128]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[50.38268343236509,-40.87612046748871]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[50.38268343236509,42.72387953251128]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[-61.417316567634906,-29.076120467488717]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[61.417316567634906,-30.923879532511283]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[-61.417316567634906,-19.076120467488717]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[61.417316567634906,-20.923879532511283]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[-61.417316567634906,-9.076120467488712]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[61.417316567634906,-10.923879532511288]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[-61.417316567634906,0.9238795325112862]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[61.417316567634906,-0.923879532511287]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[-61.417316567634906,10.923879532511288]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[61.417316567634906,9.076120467488712]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[-61.417316567634906,20.923879532511283]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[61.417316567634906,19.076120467488717]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[-61.417316567634906,30.923879532511283]},{\"kind\":\"region\",\"sketch\":\"f6zp8n\",\"pt\":[61.417316567634906,29.076120467488717]}]"
+    }
+   }
+  },
+  {
+   "id": "f941z5",
+   "type": "chamfer",
+   "name": "First-Layer Chamfer",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       56,
+       -40,
+       0
+      ],
+      "b": [
+       60,
+       -36,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       56,
+       40,
+       0
+      ],
+      "b": [
+       60,
+       36,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -56,
+       -40,
+       0
+      ],
+      "b": [
+       -60,
+       -36,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       36,
+       0
+      ],
+      "b": [
+       -56,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       56,
+       -40,
+       0
+      ],
+      "b": [
+       52.3850212097168,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -56,
+       -40,
+       0
+      ],
+      "b": [
+       -52.3850212097168,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -47.6149787902832,
+       -40,
+       0
+      ],
+      "b": [
+       -42.3850212097168,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -37.6149787902832,
+       -40,
+       0
+      ],
+      "b": [
+       -32.3850212097168,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -27.614978790283203,
+       -40,
+       0
+      ],
+      "b": [
+       -22.385021209716797,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -17.614978790283203,
+       -40,
+       0
+      ],
+      "b": [
+       -12.385021209716797,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -7.614979267120361,
+       -40,
+       0
+      ],
+      "b": [
+       -2.3850209712982178,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       2.3850209712982178,
+       -40,
+       0
+      ],
+      "b": [
+       7.614979267120361,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       12.385021209716797,
+       -40,
+       0
+      ],
+      "b": [
+       17.614978790283203,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       22.385021209716797,
+       -40,
+       0
+      ],
+      "b": [
+       27.614978790283203,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       32.3850212097168,
+       -40,
+       0
+      ],
+      "b": [
+       37.6149787902832,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       42.3850212097168,
+       -40,
+       0
+      ],
+      "b": [
+       47.6149787902832,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       52.3850212097168,
+       -40,
+       0
+      ],
+      "b": [
+       47.6149787902832,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -52.3850212097168,
+       -40,
+       0
+      ],
+      "b": [
+       -47.6149787902832,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       17.614978790283203,
+       -40,
+       0
+      ],
+      "b": [
+       22.385021209716797,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       27.614978790283203,
+       -40,
+       0
+      ],
+      "b": [
+       32.3850212097168,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       37.6149787902832,
+       -40,
+       0
+      ],
+      "b": [
+       42.3850212097168,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -42.3850212097168,
+       -40,
+       0
+      ],
+      "b": [
+       -37.6149787902832,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -32.3850212097168,
+       -40,
+       0
+      ],
+      "b": [
+       -27.614978790283203,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -22.385021209716797,
+       -40,
+       0
+      ],
+      "b": [
+       -17.614978790283203,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -12.385021209716797,
+       -40,
+       0
+      ],
+      "b": [
+       -7.614979267120361,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -2.3850209712982178,
+       -40,
+       0
+      ],
+      "b": [
+       2.3850209712982178,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       7.614979267120361,
+       -40,
+       0
+      ],
+      "b": [
+       12.385021209716797,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       -36,
+       0
+      ],
+      "b": [
+       -60,
+       -32.3850212097168,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       36,
+       0
+      ],
+      "b": [
+       -60,
+       32.3850212097168,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       -27.614978790283203,
+       0
+      ],
+      "b": [
+       -60,
+       -22.385021209716797,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       -17.614978790283203,
+       0
+      ],
+      "b": [
+       -60,
+       -12.385021209716797,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       -7.614979267120361,
+       0
+      ],
+      "b": [
+       -60,
+       -2.3850209712982178,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       2.3850209712982178,
+       0
+      ],
+      "b": [
+       -60,
+       7.614979267120361,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       12.385021209716797,
+       0
+      ],
+      "b": [
+       -60,
+       17.614978790283203,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       22.385021209716797,
+       0
+      ],
+      "b": [
+       -60,
+       27.614978790283203,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       -32.3850212097168,
+       0
+      ],
+      "b": [
+       -60,
+       -27.614978790283203,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       32.3850212097168,
+       0
+      ],
+      "b": [
+       -60,
+       27.614978790283203,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       17.614978790283203,
+       0
+      ],
+      "b": [
+       -60,
+       22.385021209716797,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       -22.385021209716797,
+       0
+      ],
+      "b": [
+       -60,
+       -17.614978790283203,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       -12.385021209716797,
+       0
+      ],
+      "b": [
+       -60,
+       -7.614979267120361,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       -2.3850209712982178,
+       0
+      ],
+      "b": [
+       -60,
+       2.3850209712982178,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -60,
+       7.614979267120361,
+       0
+      ],
+      "b": [
+       -60,
+       12.385021209716797,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       52.3850212097168,
+       40,
+       0
+      ],
+      "b": [
+       47.6149787902832,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -52.3850212097168,
+       40,
+       0
+      ],
+      "b": [
+       -47.6149787902832,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -56,
+       40,
+       0
+      ],
+      "b": [
+       -52.3850212097168,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       56,
+       40,
+       0
+      ],
+      "b": [
+       52.3850212097168,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -47.6149787902832,
+       40,
+       0
+      ],
+      "b": [
+       -42.3850212097168,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -37.6149787902832,
+       40,
+       0
+      ],
+      "b": [
+       -32.3850212097168,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -27.614978790283203,
+       40,
+       0
+      ],
+      "b": [
+       -22.385021209716797,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -17.614978790283203,
+       40,
+       0
+      ],
+      "b": [
+       -12.385021209716797,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -7.614979267120361,
+       40,
+       0
+      ],
+      "b": [
+       -2.3850209712982178,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       2.3850209712982178,
+       40,
+       0
+      ],
+      "b": [
+       7.614979267120361,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       12.385021209716797,
+       40,
+       0
+      ],
+      "b": [
+       17.614978790283203,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       22.385021209716797,
+       40,
+       0
+      ],
+      "b": [
+       27.614978790283203,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       32.3850212097168,
+       40,
+       0
+      ],
+      "b": [
+       37.6149787902832,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       42.3850212097168,
+       40,
+       0
+      ],
+      "b": [
+       47.6149787902832,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -22.385021209716797,
+       40,
+       0
+      ],
+      "b": [
+       -17.614978790283203,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -12.385021209716797,
+       40,
+       0
+      ],
+      "b": [
+       -7.614979267120361,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -42.3850212097168,
+       40,
+       0
+      ],
+      "b": [
+       -37.6149787902832,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -32.3850212097168,
+       40,
+       0
+      ],
+      "b": [
+       -27.614978790283203,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       -2.3850209712982178,
+       40,
+       0
+      ],
+      "b": [
+       2.3850209712982178,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       7.614979267120361,
+       40,
+       0
+      ],
+      "b": [
+       12.385021209716797,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       17.614978790283203,
+       40,
+       0
+      ],
+      "b": [
+       22.385021209716797,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       27.614978790283203,
+       40,
+       0
+      ],
+      "b": [
+       32.3850212097168,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       37.6149787902832,
+       40,
+       0
+      ],
+      "b": [
+       42.3850212097168,
+       40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       60,
+       -32.3850212097168,
+       0
+      ],
+      "b": [
+       60,
+       -27.614978790283203,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       60,
+       -36,
+       0
+      ],
+      "b": [
+       60,
+       -32.3850212097168,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       60,
+       36,
+       0
+      ],
+      "b": [
+       60,
+       32.3850212097168,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       60,
+       -22.385021209716797,
+       0
+      ],
+      "b": [
+       60,
+       -27.614978790283203,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       60,
+       -17.614978790283203,
+       0
+      ],
+      "b": [
+       60,
+       -12.385021209716797,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       60,
+       -2.3850209712982178,
+       0
+      ],
+      "b": [
+       60,
+       -7.614979267120361,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       60,
+       2.3850209712982178,
+       0
+      ],
+      "b": [
+       60,
+       7.614979267120361,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       60,
+       17.614978790283203,
+       0
+      ],
+      "b": [
+       60,
+       12.385021209716797,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       60,
+       22.385021209716797,
+       0
+      ],
+      "b": [
+       60,
+       27.614978790283203,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       60,
+       -22.385021209716797,
+       0
+      ],
+      "b": [
+       60,
+       -17.614978790283203,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       60,
+       32.3850212097168,
+       0
+      ],
+      "b": [
+       60,
+       27.614978790283203,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       60,
+       -12.385021209716797,
+       0
+      ],
+      "b": [
+       60,
+       -7.614979267120361,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       60,
+       -2.3850209712982178,
+       0
+      ],
+      "b": [
+       60,
+       2.3850209712982178,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       60,
+       7.614979267120361,
+       0
+      ],
+      "b": [
+       60,
+       12.385021209716797,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f25bff",
+      "a": [
+       60,
+       17.614978790283203,
+       0
+      ],
+      "b": [
+       60,
+       22.385021209716797,
+       0
+      ]
+     }
+    ],
+    "distance": "0.6",
+    "asym": false,
+    "distance2": "4",
+    "__sel": {
+     "edges": {
+      "edges_of": "bottom"
+     }
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[56,-40,0],\"b\":[60,-36,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[56,40,0],\"b\":[60,36,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-56,-40,0],\"b\":[-60,-36,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,36,0],\"b\":[-56,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[56,-40,0],\"b\":[52.3850212097168,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-56,-40,0],\"b\":[-52.3850212097168,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-47.6149787902832,-40,0],\"b\":[-42.3850212097168,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-37.6149787902832,-40,0],\"b\":[-32.3850212097168,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-27.614978790283203,-40,0],\"b\":[-22.385021209716797,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-17.614978790283203,-40,0],\"b\":[-12.385021209716797,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-7.614979267120361,-40,0],\"b\":[-2.3850209712982178,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[2.3850209712982178,-40,0],\"b\":[7.614979267120361,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[12.385021209716797,-40,0],\"b\":[17.614978790283203,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[22.385021209716797,-40,0],\"b\":[27.614978790283203,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[32.3850212097168,-40,0],\"b\":[37.6149787902832,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[42.3850212097168,-40,0],\"b\":[47.6149787902832,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[52.3850212097168,-40,0],\"b\":[47.6149787902832,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-52.3850212097168,-40,0],\"b\":[-47.6149787902832,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[17.614978790283203,-40,0],\"b\":[22.385021209716797,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[27.614978790283203,-40,0],\"b\":[32.3850212097168,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[37.6149787902832,-40,0],\"b\":[42.3850212097168,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-42.3850212097168,-40,0],\"b\":[-37.6149787902832,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-32.3850212097168,-40,0],\"b\":[-27.614978790283203,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-22.385021209716797,-40,0],\"b\":[-17.614978790283203,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-12.385021209716797,-40,0],\"b\":[-7.614979267120361,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-2.3850209712982178,-40,0],\"b\":[2.3850209712982178,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[7.614979267120361,-40,0],\"b\":[12.385021209716797,-40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,-36,0],\"b\":[-60,-32.3850212097168,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,36,0],\"b\":[-60,32.3850212097168,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,-27.614978790283203,0],\"b\":[-60,-22.385021209716797,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,-17.614978790283203,0],\"b\":[-60,-12.385021209716797,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,-7.614979267120361,0],\"b\":[-60,-2.3850209712982178,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,2.3850209712982178,0],\"b\":[-60,7.614979267120361,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,12.385021209716797,0],\"b\":[-60,17.614978790283203,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,22.385021209716797,0],\"b\":[-60,27.614978790283203,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,-32.3850212097168,0],\"b\":[-60,-27.614978790283203,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,32.3850212097168,0],\"b\":[-60,27.614978790283203,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,17.614978790283203,0],\"b\":[-60,22.385021209716797,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,-22.385021209716797,0],\"b\":[-60,-17.614978790283203,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,-12.385021209716797,0],\"b\":[-60,-7.614979267120361,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,-2.3850209712982178,0],\"b\":[-60,2.3850209712982178,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-60,7.614979267120361,0],\"b\":[-60,12.385021209716797,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[52.3850212097168,40,0],\"b\":[47.6149787902832,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-52.3850212097168,40,0],\"b\":[-47.6149787902832,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-56,40,0],\"b\":[-52.3850212097168,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[56,40,0],\"b\":[52.3850212097168,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-47.6149787902832,40,0],\"b\":[-42.3850212097168,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-37.6149787902832,40,0],\"b\":[-32.3850212097168,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-27.614978790283203,40,0],\"b\":[-22.385021209716797,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-17.614978790283203,40,0],\"b\":[-12.385021209716797,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-7.614979267120361,40,0],\"b\":[-2.3850209712982178,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[2.3850209712982178,40,0],\"b\":[7.614979267120361,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[12.385021209716797,40,0],\"b\":[17.614978790283203,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[22.385021209716797,40,0],\"b\":[27.614978790283203,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[32.3850212097168,40,0],\"b\":[37.6149787902832,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[42.3850212097168,40,0],\"b\":[47.6149787902832,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-22.385021209716797,40,0],\"b\":[-17.614978790283203,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-12.385021209716797,40,0],\"b\":[-7.614979267120361,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-42.3850212097168,40,0],\"b\":[-37.6149787902832,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-32.3850212097168,40,0],\"b\":[-27.614978790283203,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[-2.3850209712982178,40,0],\"b\":[2.3850209712982178,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[7.614979267120361,40,0],\"b\":[12.385021209716797,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[17.614978790283203,40,0],\"b\":[22.385021209716797,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[27.614978790283203,40,0],\"b\":[32.3850212097168,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[37.6149787902832,40,0],\"b\":[42.3850212097168,40,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[60,-32.3850212097168,0],\"b\":[60,-27.614978790283203,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[60,-36,0],\"b\":[60,-32.3850212097168,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[60,36,0],\"b\":[60,32.3850212097168,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[60,-22.385021209716797,0],\"b\":[60,-27.614978790283203,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[60,-17.614978790283203,0],\"b\":[60,-12.385021209716797,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[60,-2.3850209712982178,0],\"b\":[60,-7.614979267120361,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[60,2.3850209712982178,0],\"b\":[60,7.614979267120361,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[60,17.614978790283203,0],\"b\":[60,12.385021209716797,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[60,22.385021209716797,0],\"b\":[60,27.614978790283203,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[60,-22.385021209716797,0],\"b\":[60,-17.614978790283203,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[60,32.3850212097168,0],\"b\":[60,27.614978790283203,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[60,-12.385021209716797,0],\"b\":[60,-7.614979267120361,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[60,-2.3850209712982178,0],\"b\":[60,2.3850209712982178,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[60,7.614979267120361,0],\"b\":[60,12.385021209716797,0]},{\"kind\":\"edge\",\"part\":\"f25bff\",\"a\":[60,17.614978790283203,0],\"b\":[60,22.385021209716797,0]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f25bff": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 3,
+  "extrude": 3,
+  "fillet": 1,
+  "chamfer": 1
+ }
+}
