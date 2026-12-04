@@ -1,0 +1,630 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Facet Phone Stand",
+ "features": [
+  {
+   "id": "f1kg8t",
+   "type": "sketch",
+   "name": "Side Profile",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "front"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 100,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 100,
+       "y": 14
+      },
+      {
+       "id": "p3",
+       "x": 86,
+       "y": 14
+      },
+      {
+       "id": "p4",
+       "x": 86,
+       "y": 6
+      },
+      {
+       "id": "p5",
+       "x": 64,
+       "y": 6
+      },
+      {
+       "id": "p6",
+       "x": 28,
+       "y": 105
+      },
+      {
+       "id": "p7",
+       "x": 21.6,
+       "y": 105
+      },
+      {
+       "id": "p8",
+       "x": 57.6,
+       "y": 6
+      },
+      {
+       "id": "p9",
+       "x": 0,
+       "y": 6
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "O",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline1.6",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "polyline1.7",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p8",
+       "construction": false
+      },
+      {
+       "id": "polyline1.8",
+       "type": "line",
+       "p1": "p8",
+       "p2": "p9",
+       "construction": false
+      },
+      {
+       "id": "polyline1.9",
+       "type": "line",
+       "p1": "p9",
+       "p2": "O",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c09pp",
+       "type": "horizontal",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c1oga",
+       "type": "vertical",
+       "e1": "polyline1.1"
+      },
+      {
+       "id": "c2t4r",
+       "type": "horizontal",
+       "e1": "polyline1.2"
+      },
+      {
+       "id": "c3czl",
+       "type": "vertical",
+       "e1": "polyline1.3"
+      },
+      {
+       "id": "c4lf4",
+       "type": "horizontal",
+       "e1": "polyline1.4"
+      },
+      {
+       "id": "c5hna",
+       "type": "horizontal",
+       "e1": "polyline1.6"
+      },
+      {
+       "id": "c6gwm",
+       "type": "horizontal",
+       "e1": "polyline1.8"
+      },
+      {
+       "id": "c7cgv",
+       "type": "vertical",
+       "e1": "polyline1.9"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         100,
+         0
+        ],
+        [
+         100,
+         14
+        ],
+        [
+         86,
+         14
+        ],
+        [
+         86,
+         6
+        ],
+        [
+         64,
+         6
+        ],
+        [
+         28,
+         105
+        ],
+        [
+         21.6,
+         105
+        ],
+        [
+         57.6,
+         6
+        ],
+        [
+         0,
+         6
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "front"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"front\"}]"
+    }
+   }
+  },
+  {
+   "id": "f2x4wy",
+   "type": "extrude",
+   "name": "Stand Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f1kg8t",
+      "pt": [
+       47.73333333333333,
+       39
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "symmetric",
+    "depth": "76",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Side Profile"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f1kg8t\",\"pt\":[47.73333333333333,39]}]"
+    }
+   }
+  },
+  {
+   "id": "f3096c",
+   "type": "sketch",
+   "name": "Rib Profile",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "front"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 0,
+       "y": 5
+      },
+      {
+       "id": "p2",
+       "x": 58.5,
+       "y": 5
+      },
+      {
+       "id": "p3",
+       "x": 58.5,
+       "y": 7
+      },
+      {
+       "id": "p4",
+       "x": 21.8,
+       "y": 104
+      },
+      {
+       "id": "p5",
+       "x": 21.6,
+       "y": 104
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0hmj",
+       "type": "horizontal",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c10hu",
+       "type": "vertical",
+       "e1": "polyline1.1"
+      },
+      {
+       "id": "c2tet",
+       "type": "horizontal",
+       "e1": "polyline1.3"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         0,
+         5
+        ],
+        [
+         58.5,
+         5
+        ],
+        [
+         58.5,
+         7
+        ],
+        [
+         21.8,
+         104
+        ],
+        [
+         21.6,
+         104
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "front"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"front\"}]"
+    }
+   }
+  },
+  {
+   "id": "f4qt54",
+   "type": "sketch",
+   "name": "Cable Slot",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 73,
+       "y": -12
+      },
+      {
+       "id": "p2",
+       "x": 73,
+       "y": 12
+      },
+      {
+       "id": "p3",
+       "x": 66,
+       "y": -12
+      },
+      {
+       "id": "p4",
+       "x": 66,
+       "y": 12
+      },
+      {
+       "id": "p5",
+       "x": 80,
+       "y": 12
+      },
+      {
+       "id": "p6",
+       "x": 80,
+       "y": -12
+      }
+     ],
+     "ents": [
+      {
+       "id": "slot1.line1",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "slot1.arc2",
+       "type": "arc",
+       "c": "p2",
+       "p1": "p5",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "slot1.line2",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "slot1.arc1",
+       "type": "arc",
+       "c": "p1",
+       "p1": "p3",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "slot1.axis",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": true
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0afe",
+       "type": "tangent",
+       "e1": "slot1.line1",
+       "e2": "slot1.arc1"
+      },
+      {
+       "id": "c1qug",
+       "type": "tangent",
+       "e1": "slot1.line1",
+       "e2": "slot1.arc2"
+      },
+      {
+       "id": "c213g",
+       "type": "tangent",
+       "e1": "slot1.line2",
+       "e2": "slot1.arc1"
+      },
+      {
+       "id": "c3630",
+       "type": "tangent",
+       "e1": "slot1.line2",
+       "e2": "slot1.arc2"
+      },
+      {
+       "id": "c4bwi",
+       "type": "equal",
+       "e1": "slot1.arc1",
+       "e2": "slot1.arc2"
+      },
+      {
+       "id": "c4qfg",
+       "type": "parallel",
+       "e1": "slot1.line1",
+       "e2": "slot1.axis"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "slot",
+       "radius": 7,
+       "center1": [
+        73,
+        -12
+       ],
+       "center2": [
+        73,
+        12
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f599hc",
+   "type": "extrude",
+   "name": "Center Rib",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f3096c",
+      "pt": [
+       26.766666666666666,
+       38.666666666666664
+      ]
+     }
+    ],
+    "op": "add",
+    "endType": "symmetric",
+    "depth": "10",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Rib Profile"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f3096c\",\"pt\":[26.766666666666666,38.666666666666664]}]"
+    }
+   }
+  },
+  {
+   "id": "f6ncc0",
+   "type": "extrude",
+   "name": "Cable Slot Cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f4qt54",
+      "pt": [
+       73.2737386578148,
+       -4.134992967029312
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "through",
+    "depth": "20",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Cable Slot"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f4qt54\",\"pt\":[73.2737386578148,-4.134992967029312]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f2x4wy": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 3,
+  "extrude": 3
+ }
+}
