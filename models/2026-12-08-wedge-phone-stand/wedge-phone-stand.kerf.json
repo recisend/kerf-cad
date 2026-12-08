@@ -1,0 +1,473 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Wedge Phone Stand",
+ "features": [
+  {
+   "id": "f6bub9",
+   "type": "sketch",
+   "name": "Profile",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "right"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 88,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 30,
+       "y": 0
+      },
+      {
+       "id": "p3",
+       "x": 78,
+       "y": 100
+      },
+      {
+       "id": "p4",
+       "x": 83.5,
+       "y": 100
+      },
+      {
+       "id": "p5",
+       "x": 41.26,
+       "y": 12
+      },
+      {
+       "id": "p6",
+       "x": 66,
+       "y": 12
+      },
+      {
+       "id": "p7",
+       "x": 66,
+       "y": 19
+      },
+      {
+       "id": "p8",
+       "x": 72,
+       "y": 19
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "polyline1.6",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p8",
+       "construction": false
+      },
+      {
+       "id": "polyline1.7",
+       "type": "line",
+       "p1": "p8",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         88,
+         0
+        ],
+        [
+         30,
+         0
+        ],
+        [
+         78,
+         100
+        ],
+        [
+         83.5,
+         100
+        ],
+        [
+         41.26,
+         12
+        ],
+        [
+         66,
+         12
+        ],
+        [
+         66,
+         19
+        ],
+        [
+         72,
+         19
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "right"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"right\"}]"
+    }
+   }
+  },
+  {
+   "id": "f72rjy",
+   "type": "extrude",
+   "name": "Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f6bub9",
+      "pt": [
+       61.333333333333336,
+       4
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "symmetric",
+    "depth": "80",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Profile"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f6bub9\",\"pt\":[61.333333333333336,4]}]"
+    }
+   }
+  },
+  {
+   "id": "f84gdy",
+   "type": "fillet",
+   "name": "Soften edges",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "part": "f72rjy",
+      "a": [
+       -40,
+       88,
+       0
+      ],
+      "b": [
+       40,
+       88,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f72rjy",
+      "a": [
+       -40,
+       30,
+       0
+      ],
+      "b": [
+       40,
+       30,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f72rjy",
+      "a": [
+       -40,
+       72,
+       19
+      ],
+      "b": [
+       40,
+       72,
+       19
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f72rjy",
+      "a": [
+       -40,
+       66,
+       19
+      ],
+      "b": [
+       40,
+       66,
+       19
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f72rjy",
+      "a": [
+       -40,
+       66,
+       12
+      ],
+      "b": [
+       40,
+       66,
+       12
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f72rjy",
+      "a": [
+       -40,
+       41.2599983215332,
+       12
+      ],
+      "b": [
+       40,
+       41.2599983215332,
+       12
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f72rjy",
+      "a": [
+       -40,
+       83.5,
+       100
+      ],
+      "b": [
+       40,
+       83.5,
+       100
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f72rjy",
+      "a": [
+       -40,
+       78,
+       100
+      ],
+      "b": [
+       40,
+       78,
+       100
+      ]
+     }
+    ],
+    "radius": "1.6",
+    "__sel": {
+     "edges": {
+      "parallel_to": "x"
+     }
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"part\":\"f72rjy\",\"a\":[-40,88,0],\"b\":[40,88,0]},{\"kind\":\"edge\",\"part\":\"f72rjy\",\"a\":[-40,30,0],\"b\":[40,30,0]},{\"kind\":\"edge\",\"part\":\"f72rjy\",\"a\":[-40,72,19],\"b\":[40,72,19]},{\"kind\":\"edge\",\"part\":\"f72rjy\",\"a\":[-40,66,19],\"b\":[40,66,19]},{\"kind\":\"edge\",\"part\":\"f72rjy\",\"a\":[-40,66,12],\"b\":[40,66,12]},{\"kind\":\"edge\",\"part\":\"f72rjy\",\"a\":[-40,41.2599983215332,12],\"b\":[40,41.2599983215332,12]},{\"kind\":\"edge\",\"part\":\"f72rjy\",\"a\":[-40,83.5,100],\"b\":[40,83.5,100]},{\"kind\":\"edge\",\"part\":\"f72rjy\",\"a\":[-40,78,100],\"b\":[40,78,100]}]"
+    }
+   }
+  },
+  {
+   "id": "f9rglc",
+   "type": "sketch",
+   "name": "Cable notch",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "right"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 56,
+       "y": 12
+      },
+      {
+       "id": "p2",
+       "x": 95,
+       "y": 12
+      },
+      {
+       "id": "p3",
+       "x": 95,
+       "y": 25
+      },
+      {
+       "id": "p4",
+       "x": 56,
+       "y": 25
+      }
+     ],
+     "ents": [
+      {
+       "id": "rectangle1.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "corner1": [
+        56,
+        12
+       ],
+       "corner2": [
+        95,
+        25
+       ]
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "right"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"right\"}]"
+    }
+   }
+  },
+  {
+   "id": "faulue",
+   "type": "extrude",
+   "name": "Cable notch cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f9rglc",
+      "pt": [
+       69,
+       20.666666666666668
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "symmetric",
+    "depth": "18",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Cable notch"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f9rglc\",\"pt\":[69,20.666666666666668]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f72rjy": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 2,
+  "extrude": 2,
+  "fillet": 1
+ }
+}
