@@ -1,0 +1,982 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Slate Desk Caddy",
+ "features": [
+  {
+   "id": "f1kqoo",
+   "type": "variable",
+   "name": "Variable 1",
+   "params": {
+    "vname": "wall",
+    "value": "2.4"
+   }
+  },
+  {
+   "id": "f2kvbz",
+   "type": "sketch",
+   "name": "Outline",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -88,
+       "y": -35
+      },
+      {
+       "id": "p2",
+       "x": 88,
+       "y": -35
+      },
+      {
+       "id": "p3",
+       "x": 88,
+       "y": 35
+      },
+      {
+       "id": "p4",
+       "x": -88,
+       "y": 35
+      }
+     ],
+     "ents": [
+      {
+       "id": "body.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "body.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "body.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "body.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c072f",
+       "type": "horizontal",
+       "e1": "body.bottom"
+      },
+      {
+       "id": "c07xr",
+       "type": "vertical",
+       "e1": "body.right"
+      },
+      {
+       "id": "c0gty",
+       "type": "horizontal",
+       "e1": "body.top"
+      },
+      {
+       "id": "c0wkg",
+       "type": "vertical",
+       "e1": "body.left"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "id": "body",
+       "corner1": [
+        -88,
+        -35
+       ],
+       "corner2": [
+        88,
+        35
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f3rou6",
+   "type": "extrude",
+   "name": "Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f2kvbz",
+      "pt": [
+       -29.333333333333332,
+       11.666666666666666
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "90",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Outline"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f2kvbz\",\"pt\":[-29.333333333333332,11.666666666666666]}]"
+    }
+   }
+  },
+  {
+   "id": "f4h4vt",
+   "type": "fillet",
+   "name": "Corner radius",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "part": "f3rou6",
+      "a": [
+       88,
+       -35,
+       0
+      ],
+      "b": [
+       88,
+       -35,
+       90
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3rou6",
+      "a": [
+       -88,
+       -35,
+       0
+      ],
+      "b": [
+       -88,
+       -35,
+       90
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3rou6",
+      "a": [
+       88,
+       35,
+       0
+      ],
+      "b": [
+       88,
+       35,
+       90
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3rou6",
+      "a": [
+       -88,
+       35,
+       0
+      ],
+      "b": [
+       -88,
+       35,
+       90
+      ]
+     }
+    ],
+    "radius": "8",
+    "__sel": {
+     "edges": {
+      "parallel_to": "z"
+     }
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"part\":\"f3rou6\",\"a\":[88,-35,0],\"b\":[88,-35,90]},{\"kind\":\"edge\",\"part\":\"f3rou6\",\"a\":[-88,-35,0],\"b\":[-88,-35,90]},{\"kind\":\"edge\",\"part\":\"f3rou6\",\"a\":[88,35,0],\"b\":[88,35,90]},{\"kind\":\"edge\",\"part\":\"f3rou6\",\"a\":[-88,35,0],\"b\":[-88,35,90]}]"
+    }
+   }
+  },
+  {
+   "id": "f5ybjy",
+   "type": "sketch",
+   "name": "Pockets",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "f3rou6",
+      "n": [
+       0,
+       0,
+       1
+      ],
+      "p": [
+       -28.16760762532552,
+       12.130307515462238,
+       90
+      ]
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -63.5,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 41.5,
+       "y": -28.5
+      },
+      {
+       "id": "p3",
+       "x": 85.5,
+       "y": -28.5
+      },
+      {
+       "id": "p4",
+       "x": 85.5,
+       "y": 28.5
+      },
+      {
+       "id": "p5",
+       "x": 41.5,
+       "y": 28.5
+      }
+     ],
+     "ents": [
+      {
+       "id": "cup",
+       "type": "circle",
+       "c": "p1",
+       "r": 22,
+       "construction": false
+      },
+      {
+       "id": "tray.bottom",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "tray.right",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "tray.top",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "tray.left",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p2",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0113",
+       "type": "horizontal",
+       "e1": "tray.bottom"
+      },
+      {
+       "id": "c0gou",
+       "type": "vertical",
+       "e1": "tray.right"
+      },
+      {
+       "id": "c0djd",
+       "type": "horizontal",
+       "e1": "tray.top"
+      },
+      {
+       "id": "c0rhg",
+       "type": "vertical",
+       "e1": "tray.left"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "id": "cup",
+       "center": [
+        -63.5,
+        0
+       ],
+       "diameter": 44
+      },
+      {
+       "type": "rectangle",
+       "id": "tray",
+       "corner1": [
+        41.5,
+        -28.5
+       ],
+       "corner2": [
+        85.5,
+        28.5
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": {
+      "face": "top"
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"f3rou6\",\"n\":[0,0,1],\"p\":[-28.16760762532552,12.130307515462238,90]}]"
+    }
+   }
+  },
+  {
+   "id": "f62hqi",
+   "type": "extrude",
+   "name": "Pen cup",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f5ybjy",
+      "pt": [
+       -60.99185228227842,
+       -4.344239279981682
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "87",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Pockets",
+      "region": 1
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f5ybjy\",\"pt\":[-60.99185228227842,-4.344239279981682]}]"
+    }
+   }
+  },
+  {
+   "id": "f7ebba",
+   "type": "extrude",
+   "name": "Accessory tray",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f5ybjy",
+      "pt": [
+       56.166666666666664,
+       9.5
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "57",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Pockets",
+      "region": 0
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f5ybjy\",\"pt\":[56.166666666666664,9.5]}]"
+    }
+   }
+  },
+  {
+   "id": "f81gjx",
+   "type": "sketch",
+   "name": "Phone slot profile",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "right"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -24,
+       "y": 12
+      },
+      {
+       "id": "p2",
+       "x": -13.81,
+       "y": 40
+      },
+      {
+       "id": "p3",
+       "x": -36,
+       "y": 40
+      },
+      {
+       "id": "p4",
+       "x": -36,
+       "y": 100
+      },
+      {
+       "id": "p5",
+       "x": 24.03,
+       "y": 100
+      },
+      {
+       "id": "p6",
+       "x": -8,
+       "y": 12
+      }
+     ],
+     "ents": [
+      {
+       "id": "slot.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "slot.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "slot.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "slot.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "slot.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "slot.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0pq5",
+       "type": "horizontal",
+       "e1": "slot.1"
+      },
+      {
+       "id": "c1yib",
+       "type": "vertical",
+       "e1": "slot.2"
+      },
+      {
+       "id": "c27kc",
+       "type": "horizontal",
+       "e1": "slot.3"
+      },
+      {
+       "id": "c3mqf",
+       "type": "horizontal",
+       "e1": "slot.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "id": "slot",
+       "points": [
+        [
+         -24,
+         12
+        ],
+        [
+         -13.81,
+         40
+        ],
+        [
+         -36,
+         40
+        ],
+        [
+         -36,
+         100
+        ],
+        [
+         24.03,
+         100
+        ],
+        [
+         -8,
+         12
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "right"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"right\"}]"
+    }
+   }
+  },
+  {
+   "id": "f9pe0b",
+   "type": "extrude",
+   "name": "Phone slot",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f81gjx",
+      "pt": [
+       -8.593333333333334,
+       80
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "symmetric",
+    "depth": "78",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Phone slot profile"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f81gjx\",\"pt\":[-8.593333333333334,80]}]"
+    }
+   }
+  },
+  {
+   "id": "fakcer",
+   "type": "sketch",
+   "name": "Cable notch profile",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "front"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -8,
+       "y": 12
+      },
+      {
+       "id": "p2",
+       "x": 8,
+       "y": 12
+      },
+      {
+       "id": "p3",
+       "x": 8,
+       "y": 24
+      },
+      {
+       "id": "p4",
+       "x": -8,
+       "y": 24
+      }
+     ],
+     "ents": [
+      {
+       "id": "n.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "n.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "n.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "n.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0gp5",
+       "type": "horizontal",
+       "e1": "n.bottom"
+      },
+      {
+       "id": "c0a7n",
+       "type": "vertical",
+       "e1": "n.right"
+      },
+      {
+       "id": "c0p8b",
+       "type": "horizontal",
+       "e1": "n.top"
+      },
+      {
+       "id": "c0z13",
+       "type": "vertical",
+       "e1": "n.left"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "id": "n",
+       "corner1": [
+        -8,
+        12
+       ],
+       "corner2": [
+        8,
+        24
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "front"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"front\"}]"
+    }
+   }
+  },
+  {
+   "id": "fdiijt",
+   "type": "extrude",
+   "name": "Cable notch",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fakcer",
+      "pt": [
+       -2.6666666666666665,
+       20
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "12",
+    "flip": false,
+    "depth2On": true,
+    "depth2": "40",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Cable notch profile"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fakcer\",\"pt\":[-2.6666666666666665,20]}]"
+    }
+   }
+  },
+  {
+   "id": "fg39z9",
+   "type": "sketch",
+   "name": "Flute profile",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "f3rou6",
+      "n": [
+       0,
+       -1,
+       0
+      ],
+      "p": [
+       -3.2592585881551104,
+       -35,
+       14.696969668070475
+      ]
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -34.2,
+       "y": 7
+      },
+      {
+       "id": "p2",
+       "x": -31.8,
+       "y": 7
+      },
+      {
+       "id": "p3",
+       "x": -31.8,
+       "y": 33
+      },
+      {
+       "id": "p4",
+       "x": -34.2,
+       "y": 33
+      }
+     ],
+     "ents": [
+      {
+       "id": "f1.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "f1.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "f1.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "f1.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0pqw",
+       "type": "horizontal",
+       "e1": "f1.bottom"
+      },
+      {
+       "id": "c097s",
+       "type": "vertical",
+       "e1": "f1.right"
+      },
+      {
+       "id": "c0wr8",
+       "type": "horizontal",
+       "e1": "f1.top"
+      },
+      {
+       "id": "c0u0n",
+       "type": "vertical",
+       "e1": "f1.left"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "id": "f1",
+       "corner1": [
+        -34.2,
+        7
+       ],
+       "corner2": [
+        -31.8,
+        33
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": {
+      "face": "-y"
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"f3rou6\",\"n\":[0,-1,0],\"p\":[-3.2592585881551104,-35,14.696969668070475]}]"
+    }
+   }
+  },
+  {
+   "id": "fh0820",
+   "type": "extrude",
+   "name": "Flute",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fg39z9",
+      "pt": [
+       -33.4,
+       24.333333333333332
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "1.2",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Flute profile"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fg39z9\",\"pt\":[-33.4,24.333333333333332]}]"
+    }
+   }
+  },
+  {
+   "id": "fidxhp",
+   "type": "lpattern",
+   "name": "Flute pattern",
+   "params": {
+    "mode": "feature",
+    "parts": [],
+    "features": [
+     {
+      "kind": "feature",
+      "id": "fh0820"
+     }
+    ],
+    "dirSel": "X",
+    "dir": [],
+    "distance": "6",
+    "count": "12",
+    "flip": false,
+    "dir2Sel": "none",
+    "dir2": [],
+    "distance2": "20",
+    "count2": "2",
+    "flip2": false,
+    "merge": false,
+    "__sel": {
+     "features": "Flute"
+    },
+    "__selres": {
+     "features": "[{\"kind\":\"feature\",\"id\":\"fh0820\"}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f3rou6": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "variable": 1,
+  "sketch": 5,
+  "extrude": 6,
+  "fillet": 2,
+  "chamfer": 2,
+  "lpattern": 1
+ }
+}
