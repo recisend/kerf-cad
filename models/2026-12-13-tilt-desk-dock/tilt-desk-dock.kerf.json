@@ -1,0 +1,885 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Tilt Desk Dock",
+ "features": [
+  {
+   "id": "f1rkdw",
+   "type": "sketch",
+   "name": "Dock footprint",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -59.5,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 59.5,
+       "y": 0
+      },
+      {
+       "id": "p3",
+       "x": 59.5,
+       "y": 90
+      },
+      {
+       "id": "p4",
+       "x": -59.5,
+       "y": 90
+      }
+     ],
+     "ents": [
+      {
+       "id": "rectangle1.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c046t",
+       "type": "horizontal",
+       "e1": "rectangle1.bottom"
+      },
+      {
+       "id": "c0ri6",
+       "type": "vertical",
+       "e1": "rectangle1.right"
+      },
+      {
+       "id": "c0qlk",
+       "type": "horizontal",
+       "e1": "rectangle1.top"
+      },
+      {
+       "id": "c0iy4",
+       "type": "vertical",
+       "e1": "rectangle1.left"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "corner1": [
+        -59.5,
+        0
+       ],
+       "corner2": [
+        59.5,
+        90
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f2uh0w",
+   "type": "sketch",
+   "name": "Caddy footprint",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -59.5,
+       "y": 50
+      },
+      {
+       "id": "p2",
+       "x": 59.5,
+       "y": 50
+      },
+      {
+       "id": "p3",
+       "x": 59.5,
+       "y": 90
+      },
+      {
+       "id": "p4",
+       "x": -59.5,
+       "y": 90
+      }
+     ],
+     "ents": [
+      {
+       "id": "rectangle1.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c02at",
+       "type": "horizontal",
+       "e1": "rectangle1.bottom"
+      },
+      {
+       "id": "c0ltk",
+       "type": "vertical",
+       "e1": "rectangle1.right"
+      },
+      {
+       "id": "c0nrk",
+       "type": "horizontal",
+       "e1": "rectangle1.top"
+      },
+      {
+       "id": "c01ge",
+       "type": "vertical",
+       "e1": "rectangle1.left"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "corner1": [
+        -59.5,
+        50
+       ],
+       "corner2": [
+        59.5,
+        90
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f34wes",
+   "type": "extrude",
+   "name": "Dock block",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f1rkdw",
+      "pt": [
+       -19.833333333333332,
+       60
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "80",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Dock footprint"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f1rkdw\",\"pt\":[-19.833333333333332,60]}]"
+    }
+   }
+  },
+  {
+   "id": "f5xbkz",
+   "type": "fillet",
+   "name": "Round corners",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "part": "f34wes",
+      "a": [
+       59.5,
+       0,
+       0
+      ],
+      "b": [
+       59.5,
+       0,
+       80
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f34wes",
+      "a": [
+       -59.5,
+       0,
+       0
+      ],
+      "b": [
+       -59.5,
+       0,
+       80
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f34wes",
+      "a": [
+       59.5,
+       90,
+       0
+      ],
+      "b": [
+       59.5,
+       90,
+       80
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f34wes",
+      "a": [
+       -59.5,
+       90,
+       0
+      ],
+      "b": [
+       -59.5,
+       90,
+       80
+      ]
+     }
+    ],
+    "radius": "3",
+    "__sel": {
+     "edges": {
+      "parallel_to": "z"
+     }
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"part\":\"f34wes\",\"a\":[59.5,0,0],\"b\":[59.5,0,80]},{\"kind\":\"edge\",\"part\":\"f34wes\",\"a\":[-59.5,0,0],\"b\":[-59.5,0,80]},{\"kind\":\"edge\",\"part\":\"f34wes\",\"a\":[59.5,90,0],\"b\":[59.5,90,80]},{\"kind\":\"edge\",\"part\":\"f34wes\",\"a\":[-59.5,90,0],\"b\":[-59.5,90,80]}]"
+    }
+   }
+  },
+  {
+   "id": "f656ma",
+   "type": "sketch",
+   "name": "Cup pockets",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "f34wes",
+      "n": [
+       0,
+       0,
+       1
+      ],
+      "p": [
+       19.807257334391274,
+       29.21770985921224,
+       80
+      ]
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -57.5,
+       "y": 52
+      },
+      {
+       "id": "p2",
+       "x": -20.5,
+       "y": 52
+      },
+      {
+       "id": "p3",
+       "x": -20.5,
+       "y": 88
+      },
+      {
+       "id": "p4",
+       "x": -57.5,
+       "y": 88
+      },
+      {
+       "id": "p5",
+       "x": -18.5,
+       "y": 52
+      },
+      {
+       "id": "p6",
+       "x": 18.5,
+       "y": 52
+      },
+      {
+       "id": "p7",
+       "x": 18.5,
+       "y": 88
+      },
+      {
+       "id": "p8",
+       "x": -18.5,
+       "y": 88
+      },
+      {
+       "id": "p9",
+       "x": 20.5,
+       "y": 52
+      },
+      {
+       "id": "p10",
+       "x": 57.5,
+       "y": 52
+      },
+      {
+       "id": "p11",
+       "x": 57.5,
+       "y": 88
+      },
+      {
+       "id": "p12",
+       "x": 20.5,
+       "y": 88
+      }
+     ],
+     "ents": [
+      {
+       "id": "rectangle1.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "rectangle2.bottom",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "rectangle2.right",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "rectangle2.top",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p8",
+       "construction": false
+      },
+      {
+       "id": "rectangle2.left",
+       "type": "line",
+       "p1": "p8",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "rectangle3.bottom",
+       "type": "line",
+       "p1": "p9",
+       "p2": "p10",
+       "construction": false
+      },
+      {
+       "id": "rectangle3.right",
+       "type": "line",
+       "p1": "p10",
+       "p2": "p11",
+       "construction": false
+      },
+      {
+       "id": "rectangle3.top",
+       "type": "line",
+       "p1": "p11",
+       "p2": "p12",
+       "construction": false
+      },
+      {
+       "id": "rectangle3.left",
+       "type": "line",
+       "p1": "p12",
+       "p2": "p9",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c07ge",
+       "type": "horizontal",
+       "e1": "rectangle1.bottom"
+      },
+      {
+       "id": "c0zrf",
+       "type": "vertical",
+       "e1": "rectangle1.right"
+      },
+      {
+       "id": "c016z",
+       "type": "horizontal",
+       "e1": "rectangle1.top"
+      },
+      {
+       "id": "c0s51",
+       "type": "vertical",
+       "e1": "rectangle1.left"
+      },
+      {
+       "id": "c4539",
+       "type": "horizontal",
+       "e1": "rectangle2.bottom"
+      },
+      {
+       "id": "c48n2",
+       "type": "vertical",
+       "e1": "rectangle2.right"
+      },
+      {
+       "id": "c42nk",
+       "type": "horizontal",
+       "e1": "rectangle2.top"
+      },
+      {
+       "id": "c4156",
+       "type": "vertical",
+       "e1": "rectangle2.left"
+      },
+      {
+       "id": "c8v7l",
+       "type": "horizontal",
+       "e1": "rectangle3.bottom"
+      },
+      {
+       "id": "c8cxp",
+       "type": "vertical",
+       "e1": "rectangle3.right"
+      },
+      {
+       "id": "c8jju",
+       "type": "horizontal",
+       "e1": "rectangle3.top"
+      },
+      {
+       "id": "c8hkk",
+       "type": "vertical",
+       "e1": "rectangle3.left"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "corner1": [
+        -57.5,
+        52
+       ],
+       "corner2": [
+        -20.5,
+        88
+       ]
+      },
+      {
+       "type": "rectangle",
+       "corner1": [
+        -18.5,
+        52
+       ],
+       "corner2": [
+        18.5,
+        88
+       ]
+      },
+      {
+       "type": "rectangle",
+       "corner1": [
+        20.5,
+        52
+       ],
+       "corner2": [
+        57.5,
+        88
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": {
+      "face": "top"
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"f34wes\",\"n\":[0,0,1],\"p\":[19.807257334391274,29.21770985921224,80]}]"
+    }
+   }
+  },
+  {
+   "id": "f7omey",
+   "type": "extrude",
+   "name": "Cut cup pockets",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f656ma",
+      "pt": [
+       -45.166666666666664,
+       76
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f656ma",
+      "pt": [
+       -6.166666666666667,
+       76
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f656ma",
+      "pt": [
+       32.833333333333336,
+       76
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "76",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Cup pockets",
+      "region": "all"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f656ma\",\"pt\":[-45.166666666666664,76]},{\"kind\":\"region\",\"sketch\":\"f656ma\",\"pt\":[-6.166666666666667,76]},{\"kind\":\"region\",\"sketch\":\"f656ma\",\"pt\":[32.833333333333336,76]}]"
+    }
+   }
+  },
+  {
+   "id": "f80igc",
+   "type": "sketch",
+   "name": "Phone slot",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "right"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 14,
+       "y": 6
+      },
+      {
+       "id": "p2",
+       "x": 28.9,
+       "y": 6
+      },
+      {
+       "id": "p3",
+       "x": 37.45,
+       "y": 29.49
+      },
+      {
+       "id": "p4",
+       "x": 22.55,
+       "y": 29.49
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0rxr",
+       "type": "horizontal",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c14d0",
+       "type": "horizontal",
+       "e1": "polyline1.2"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         14,
+         6
+        ],
+        [
+         28.9,
+         6
+        ],
+        [
+         37.45,
+         29.49
+        ],
+        [
+         22.55,
+         29.49
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "right"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"right\"}]"
+    }
+   }
+  },
+  {
+   "id": "f9e5tw",
+   "type": "extrude",
+   "name": "Cut phone slot",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f80igc",
+      "pt": [
+       24.666666666666668,
+       21.659999999999997
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "symmetric",
+    "depth": "70",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Phone slot"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f80igc\",\"pt\":[24.666666666666668,21.659999999999997]}]"
+    }
+   }
+  },
+  {
+   "id": "faj63m",
+   "type": "primitive",
+   "name": "Cable hole",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "8",
+    "r": "6",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "0",
+    "y": "21.5",
+    "z": "0",
+    "op": "remove",
+    "targets": []
+   }
+  },
+  {
+   "id": "fbsxdt",
+   "type": "primitive",
+   "name": "Cable groove",
+   "params": {
+    "shape": "box",
+    "w": "12",
+    "d": "21.5",
+    "h": "4",
+    "r": "15",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "0",
+    "y": "10.75",
+    "z": "0",
+    "op": "remove",
+    "targets": []
+   }
+  },
+  {
+   "id": "fcopuz",
+   "type": "primitive",
+   "name": "Cut dock step",
+   "params": {
+    "shape": "box",
+    "w": "140",
+    "d": "60",
+    "h": "70",
+    "r": "15",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "0",
+    "y": "20",
+    "z": "24",
+    "op": "remove",
+    "targets": []
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f34wes": {
+   "name": "Tilt Desk Dock",
+   "color": "#2f6f73",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 4,
+  "extrude": 4,
+  "fillet": 1,
+  "primitive": 3
+ }
+}
