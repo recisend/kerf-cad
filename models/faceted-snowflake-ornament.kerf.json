@@ -1,0 +1,1066 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Faceted Snowflake Ornament",
+ "features": [
+  {
+   "id": "f18naz",
+   "type": "variable",
+   "name": "Variable 1",
+   "params": {
+    "vname": "thick",
+    "value": "3"
+   }
+  },
+  {
+   "id": "f21aln",
+   "type": "sketch",
+   "name": "Hub",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 6.123233995736766e-16,
+       "y": 10
+      },
+      {
+       "id": "p2",
+       "x": -8.660254037844386,
+       "y": 5.0000000000000036
+      },
+      {
+       "id": "p3",
+       "x": -8.660254037844389,
+       "y": -4.999999999999997
+      },
+      {
+       "id": "p4",
+       "x": -1.8369701987210296e-15,
+       "y": -10
+      },
+      {
+       "id": "p5",
+       "x": 8.660254037844384,
+       "y": -5.000000000000004
+      },
+      {
+       "id": "p6",
+       "x": 8.660254037844386,
+       "y": 5
+      }
+     ],
+     "ents": [
+      {
+       "id": "polygon1.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 10,
+       "construction": true
+      },
+      {
+       "id": "polygon1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polygon1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polygon1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polygon1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polygon1.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polygon1.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0lth",
+       "type": "onEntity",
+       "a": "p1",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c1483",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c29hf",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c3e7j",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c4sdr",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c5c0n",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c67ad",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.1"
+      },
+      {
+       "id": "c79z7",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.2"
+      },
+      {
+       "id": "c8uur",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.3"
+      },
+      {
+       "id": "c9pj2",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.4"
+      },
+      {
+       "id": "c10f49",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 10,
+       "sides": 6,
+       "angle": 0
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f3mzoq",
+   "type": "extrude",
+   "name": "Hub Extrude",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f21aln",
+      "pt": [
+       -1.7763568394002505e-15,
+       -5.921189464667501e-16
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "#thick",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Hub"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f21aln\",\"pt\":[-1.7763568394002505e-15,-5.921189464667501e-16]}]"
+    }
+   }
+  },
+  {
+   "id": "f488sq",
+   "type": "sketch",
+   "name": "Arm",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -2.2,
+       "y": 5
+      },
+      {
+       "id": "p2",
+       "x": 2.2,
+       "y": 5
+      },
+      {
+       "id": "p3",
+       "x": 2.2,
+       "y": 42
+      },
+      {
+       "id": "p4",
+       "x": -2.2,
+       "y": 42
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0e7p",
+       "type": "horizontal",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c1oql",
+       "type": "vertical",
+       "e1": "polyline1.1"
+      },
+      {
+       "id": "c2ueq",
+       "type": "horizontal",
+       "e1": "polyline1.2"
+      },
+      {
+       "id": "c3mqn",
+       "type": "vertical",
+       "e1": "polyline1.3"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         -2.2,
+         5
+        ],
+        [
+         2.2,
+         5
+        ],
+        [
+         2.2,
+         42
+        ],
+        [
+         -2.2,
+         42
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f5umed",
+   "type": "sketch",
+   "name": "Branch Lower",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 1.5,
+       "y": 16
+      },
+      {
+       "id": "p2",
+       "x": 1.5,
+       "y": 20.5
+      },
+      {
+       "id": "p3",
+       "x": 11,
+       "y": 30
+      },
+      {
+       "id": "p4",
+       "x": 11,
+       "y": 25.5
+      },
+      {
+       "id": "p5",
+       "x": -1.5,
+       "y": 16
+      },
+      {
+       "id": "p6",
+       "x": -11,
+       "y": 25.5
+      },
+      {
+       "id": "p7",
+       "x": -11,
+       "y": 30
+      },
+      {
+       "id": "p8",
+       "x": -1.5,
+       "y": 20.5
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "polyline2.0",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline2.1",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "polyline2.2",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p8",
+       "construction": false
+      },
+      {
+       "id": "polyline2.3",
+       "type": "line",
+       "p1": "p8",
+       "p2": "p5",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0j5f",
+       "type": "vertical",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c123t",
+       "type": "vertical",
+       "e1": "polyline1.2"
+      },
+      {
+       "id": "c2sna",
+       "type": "vertical",
+       "e1": "polyline2.1"
+      },
+      {
+       "id": "c3t67",
+       "type": "vertical",
+       "e1": "polyline2.3"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         1.5,
+         16
+        ],
+        [
+         1.5,
+         20.5
+        ],
+        [
+         11,
+         30
+        ],
+        [
+         11,
+         25.5
+        ]
+       ],
+       "closed": true
+      },
+      {
+       "type": "polyline",
+       "points": [
+        [
+         -1.5,
+         16
+        ],
+        [
+         -11,
+         25.5
+        ],
+        [
+         -11,
+         30
+        ],
+        [
+         -1.5,
+         20.5
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f6wgc1",
+   "type": "sketch",
+   "name": "Branch Upper",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 1.5,
+       "y": 29
+      },
+      {
+       "id": "p2",
+       "x": 1.5,
+       "y": 33
+      },
+      {
+       "id": "p3",
+       "x": 8,
+       "y": 39.5
+      },
+      {
+       "id": "p4",
+       "x": 8,
+       "y": 35.5
+      },
+      {
+       "id": "p5",
+       "x": -1.5,
+       "y": 29
+      },
+      {
+       "id": "p6",
+       "x": -8,
+       "y": 35.5
+      },
+      {
+       "id": "p7",
+       "x": -8,
+       "y": 39.5
+      },
+      {
+       "id": "p8",
+       "x": -1.5,
+       "y": 33
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "polyline2.0",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline2.1",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "polyline2.2",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p8",
+       "construction": false
+      },
+      {
+       "id": "polyline2.3",
+       "type": "line",
+       "p1": "p8",
+       "p2": "p5",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0ffr",
+       "type": "vertical",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c1osv",
+       "type": "vertical",
+       "e1": "polyline1.2"
+      },
+      {
+       "id": "c2br7",
+       "type": "vertical",
+       "e1": "polyline2.1"
+      },
+      {
+       "id": "c3xjp",
+       "type": "vertical",
+       "e1": "polyline2.3"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         1.5,
+         29
+        ],
+        [
+         1.5,
+         33
+        ],
+        [
+         8,
+         39.5
+        ],
+        [
+         8,
+         35.5
+        ]
+       ],
+       "closed": true
+      },
+      {
+       "type": "polyline",
+       "points": [
+        [
+         -1.5,
+         29
+        ],
+        [
+         -8,
+         35.5
+        ],
+        [
+         -8,
+         39.5
+        ],
+        [
+         -1.5,
+         33
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f7zqt4",
+   "type": "sketch",
+   "name": "Tip",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 0,
+       "y": 42
+      }
+     ],
+     "ents": [
+      {
+       "id": "circle1",
+       "type": "circle",
+       "c": "p1",
+       "r": 3.2,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "center": [
+        0,
+        42
+       ],
+       "radius": 3.2
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f8f0ic",
+   "type": "extrude",
+   "name": "Arm Extrude",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f488sq",
+      "pt": [
+       -0.7333333333333334,
+       29.666666666666668
+      ]
+     }
+    ],
+    "op": "add",
+    "endType": "blind",
+    "depth": "#thick",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Arm"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f488sq\",\"pt\":[-0.7333333333333334,29.666666666666668]}]"
+    }
+   }
+  },
+  {
+   "id": "f91pdh",
+   "type": "extrude",
+   "name": "Branch Lower Extrude",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f5umed",
+      "pt": [
+       7.833333333333333,
+       25.333333333333332
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f5umed",
+      "pt": [
+       -7.833333333333333,
+       25.333333333333332
+      ]
+     }
+    ],
+    "op": "add",
+    "endType": "blind",
+    "depth": "#thick",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Branch Lower",
+      "region": "all"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f5umed\",\"pt\":[7.833333333333333,25.333333333333332]},{\"kind\":\"region\",\"sketch\":\"f5umed\",\"pt\":[-7.833333333333333,25.333333333333332]}]"
+    }
+   }
+  },
+  {
+   "id": "fa6xb4",
+   "type": "extrude",
+   "name": "Branch Upper Extrude",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f6wgc1",
+      "pt": [
+       5.833333333333333,
+       36
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6wgc1",
+      "pt": [
+       -5.833333333333333,
+       36
+      ]
+     }
+    ],
+    "op": "add",
+    "endType": "blind",
+    "depth": "#thick",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Branch Upper",
+      "region": "all"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f6wgc1\",\"pt\":[5.833333333333333,36]},{\"kind\":\"region\",\"sketch\":\"f6wgc1\",\"pt\":[-5.833333333333333,36]}]"
+    }
+   }
+  },
+  {
+   "id": "fbdu2h",
+   "type": "extrude",
+   "name": "Tip Extrude",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f7zqt4",
+      "pt": [
+       0.04455198846267253,
+       41.12720850354725
+      ]
+     }
+    ],
+    "op": "add",
+    "endType": "blind",
+    "depth": "#thick",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Tip"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f7zqt4\",\"pt\":[0.04455198846267253,41.12720850354725]}]"
+    }
+   }
+  },
+  {
+   "id": "fc0dsm",
+   "type": "cpattern",
+   "name": "Arm Pattern",
+   "params": {
+    "mode": "feature",
+    "parts": [],
+    "features": [
+     {
+      "kind": "feature",
+      "id": "f8f0ic"
+     },
+     {
+      "kind": "feature",
+      "id": "f91pdh"
+     },
+     {
+      "kind": "feature",
+      "id": "fa6xb4"
+     },
+     {
+      "kind": "feature",
+      "id": "fbdu2h"
+     }
+    ],
+    "axisSel": "Z",
+    "axis": [],
+    "angle": "360",
+    "count": "6",
+    "equal": true,
+    "flip": false,
+    "merge": false,
+    "__sel": {
+     "features": [
+      "Arm Extrude",
+      "Branch Lower Extrude",
+      "Branch Upper Extrude",
+      "Tip Extrude"
+     ]
+    },
+    "__selres": {
+     "features": "[{\"kind\":\"feature\",\"id\":\"f8f0ic\"},{\"kind\":\"feature\",\"id\":\"f91pdh\"},{\"kind\":\"feature\",\"id\":\"fa6xb4\"},{\"kind\":\"feature\",\"id\":\"fbdu2h\"}]"
+    }
+   }
+  },
+  {
+   "id": "fdcgqv",
+   "type": "primitive",
+   "name": "Loop",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "#thick",
+    "r": "5.2",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "0",
+    "y": "47",
+    "z": "0",
+    "op": "add",
+    "targets": []
+   }
+  },
+  {
+   "id": "fer12u",
+   "type": "primitive",
+   "name": "Loop Hole",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "#thick",
+    "r": "2.4",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "0",
+    "y": "47",
+    "z": "0",
+    "op": "remove",
+    "targets": []
+   }
+  },
+  {
+   "id": "ffppl0",
+   "type": "primitive",
+   "name": "Accent Medallion",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "0.6",
+    "r": "6.5",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "0",
+    "y": "0",
+    "z": "#thick",
+    "op": "new",
+    "targets": []
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f3mzoq": {
+   "name": "Snowflake Body",
+   "color": "#f2f6fa",
+   "material": "pla",
+   "hidden": false
+  },
+  "ffppl0": {
+   "name": "Accent Medallion",
+   "color": "#d4a73c",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "variable": 1,
+  "sketch": 5,
+  "extrude": 5,
+  "cpattern": 1,
+  "primitive": 3
+ }
+}
