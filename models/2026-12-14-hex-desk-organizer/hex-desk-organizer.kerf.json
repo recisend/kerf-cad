@@ -1,0 +1,796 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Hex Desk Organizer",
+ "features": [
+  {
+   "id": "f1mnf6",
+   "type": "sketch",
+   "name": "Base",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -60,
+       "y": -36
+      },
+      {
+       "id": "p2",
+       "x": 60,
+       "y": -36
+      },
+      {
+       "id": "p3",
+       "x": 60,
+       "y": 36
+      },
+      {
+       "id": "p4",
+       "x": -60,
+       "y": 36
+      }
+     ],
+     "ents": [
+      {
+       "id": "rectangle1.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0svn",
+       "type": "horizontal",
+       "e1": "rectangle1.bottom"
+      },
+      {
+       "id": "c0f82",
+       "type": "vertical",
+       "e1": "rectangle1.right"
+      },
+      {
+       "id": "c059u",
+       "type": "horizontal",
+       "e1": "rectangle1.top"
+      },
+      {
+       "id": "c0s69",
+       "type": "vertical",
+       "e1": "rectangle1.left"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "corner1": [
+        -60,
+        -36
+       ],
+       "corner2": [
+        60,
+        36
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f2dttk",
+   "type": "extrude",
+   "name": "Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f1mnf6",
+      "pt": [
+       -20,
+       12
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "72",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Base"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f1mnf6\",\"pt\":[-20,12]}]"
+    }
+   }
+  },
+  {
+   "id": "f306s1",
+   "type": "fillet",
+   "name": "Corner round",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "part": "f2dttk",
+      "a": [
+       60,
+       -36,
+       0
+      ],
+      "b": [
+       60,
+       -36,
+       72
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2dttk",
+      "a": [
+       -60,
+       -36,
+       0
+      ],
+      "b": [
+       -60,
+       -36,
+       72
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2dttk",
+      "a": [
+       60,
+       36,
+       0
+      ],
+      "b": [
+       60,
+       36,
+       72
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2dttk",
+      "a": [
+       -60,
+       36,
+       0
+      ],
+      "b": [
+       -60,
+       36,
+       72
+      ]
+     }
+    ],
+    "radius": "6",
+    "__sel": {
+     "edges": {
+      "parallel_to": "z"
+     }
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"part\":\"f2dttk\",\"a\":[60,-36,0],\"b\":[60,-36,72]},{\"kind\":\"edge\",\"part\":\"f2dttk\",\"a\":[-60,-36,0],\"b\":[-60,-36,72]},{\"kind\":\"edge\",\"part\":\"f2dttk\",\"a\":[60,36,0],\"b\":[60,36,72]},{\"kind\":\"edge\",\"part\":\"f2dttk\",\"a\":[-60,36,0],\"b\":[-60,36,72]}]"
+    }
+   }
+  },
+  {
+   "id": "f49r7u",
+   "type": "sketch",
+   "name": "Pockets",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "f2dttk",
+      "n": [
+       0,
+       0,
+       1
+      ],
+      "p": [
+       19.27115249633789,
+       -12.460324605305988,
+       72
+      ]
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -29,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": -3.01923788646684,
+       "y": 14.999999999999998
+      },
+      {
+       "id": "p3",
+       "x": -28.999999999999996,
+       "y": 30
+      },
+      {
+       "id": "p4",
+       "x": -54.98076211353315,
+       "y": 15.00000000000001
+      },
+      {
+       "id": "p5",
+       "x": -54.98076211353316,
+       "y": -14.999999999999991
+      },
+      {
+       "id": "p6",
+       "x": -29.000000000000007,
+       "y": -30
+      },
+      {
+       "id": "p7",
+       "x": -3.0192378864668363,
+       "y": -14.99999999999999
+      }
+     ],
+     "ents": [
+      {
+       "id": "polygon1.circle",
+       "type": "circle",
+       "c": "p1",
+       "r": 30,
+       "construction": true
+      },
+      {
+       "id": "polygon1.0",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polygon1.1",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polygon1.2",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polygon1.3",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polygon1.4",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "polygon1.5",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p2",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0n25",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c15nk",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c2isj",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c3nn9",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c42ks",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c5pf5",
+       "type": "onEntity",
+       "a": "p7",
+       "e1": "polygon1.circle"
+      },
+      {
+       "id": "c6n53",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.1"
+      },
+      {
+       "id": "c7ooa",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.2"
+      },
+      {
+       "id": "c8bvg",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.3"
+      },
+      {
+       "id": "c9pnl",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.4"
+      },
+      {
+       "id": "c102ug",
+       "type": "equal",
+       "e1": "polygon1.0",
+       "e2": "polygon1.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "center": [
+        -29,
+        0
+       ],
+       "radius": 30,
+       "sides": 6,
+       "angle": 30
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": {
+      "face": "top"
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"f2dttk\",\"n\":[0,0,1],\"p\":[19.27115249633789,-12.460324605305988,72]}]"
+    }
+   }
+  },
+  {
+   "id": "f549ir",
+   "type": "sketch",
+   "name": "Tray",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "f2dttk",
+      "n": [
+       0,
+       0,
+       1
+      ],
+      "p": [
+       19.27115249633789,
+       -12.460324605305988,
+       72
+      ]
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 5,
+       "y": -31
+      },
+      {
+       "id": "p2",
+       "x": 55,
+       "y": -31
+      },
+      {
+       "id": "p3",
+       "x": 55,
+       "y": 5
+      },
+      {
+       "id": "p4",
+       "x": 5,
+       "y": 5
+      }
+     ],
+     "ents": [
+      {
+       "id": "rectangle1.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c085h",
+       "type": "horizontal",
+       "e1": "rectangle1.bottom"
+      },
+      {
+       "id": "c0cqm",
+       "type": "vertical",
+       "e1": "rectangle1.right"
+      },
+      {
+       "id": "c0nhz",
+       "type": "horizontal",
+       "e1": "rectangle1.top"
+      },
+      {
+       "id": "c06h2",
+       "type": "vertical",
+       "e1": "rectangle1.left"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "corner1": [
+        5,
+        -31
+       ],
+       "corner2": [
+        55,
+        5
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": {
+      "face": "top"
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"f2dttk\",\"n\":[0,0,1],\"p\":[19.27115249633789,-12.460324605305988,72]}]"
+    }
+   }
+  },
+  {
+   "id": "f692x9",
+   "type": "extrude",
+   "name": "Pen cup",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f49r7u",
+      "pt": [
+       -29,
+       2.960594732333751e-15
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "70",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Pockets"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f49r7u\",\"pt\":[-29,2.960594732333751e-15]}]"
+    }
+   }
+  },
+  {
+   "id": "f7hirk",
+   "type": "extrude",
+   "name": "Clip tray",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f549ir",
+      "pt": [
+       21.666666666666668,
+       -7
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "55",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Tray"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f549ir\",\"pt\":[21.666666666666668,-7]}]"
+    }
+   }
+  },
+  {
+   "id": "f8iycs",
+   "type": "plane",
+   "name": "Slot plane",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "right"
+     }
+    ],
+    "offset": "30",
+    "flip": false,
+    "__sel": {
+     "ref": "right"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"right\"}]"
+    }
+   }
+  },
+  {
+   "id": "f9geaa",
+   "type": "sketch",
+   "name": "Slot",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f8iycs"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 10,
+       "y": 8
+      },
+      {
+       "id": "p2",
+       "x": 22,
+       "y": 8
+      },
+      {
+       "id": "p3",
+       "x": 34.7,
+       "y": 80
+      },
+      {
+       "id": "p4",
+       "x": 22.7,
+       "y": 80
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0ath",
+       "type": "horizontal",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c1bng",
+       "type": "horizontal",
+       "e1": "polyline1.2"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         10,
+         8
+        ],
+        [
+         22,
+         8
+        ],
+        [
+         34.7,
+         80
+        ],
+        [
+         22.7,
+         80
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "Slot plane"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f8iycs\"}]"
+    }
+   }
+  },
+  {
+   "id": "fa9smb",
+   "type": "extrude",
+   "name": "Phone slot",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f9geaa",
+      "pt": [
+       22.46666666666667,
+       56
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "symmetric",
+    "depth": "46",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Slot"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f9geaa\",\"pt\":[22.46666666666667,56]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f2dttk": {
+   "name": "Hex Desk Organizer",
+   "color": "#2f6f6a",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 4,
+  "extrude": 4,
+  "fillet": 1,
+  "plane": 1
+ }
+}
