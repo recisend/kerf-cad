@@ -1,0 +1,394 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "fluted-belly-planter",
+ "features": [
+  {
+   "id": "fe6x9w",
+   "type": "sketch",
+   "name": "Profile",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "front"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 33.5,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 34.1,
+       "y": 0.6
+      },
+      {
+       "id": "p3",
+       "x": -98.42872388227359,
+       "y": 52.85140417883618
+      },
+      {
+       "id": "p4",
+       "x": 36,
+       "y": 100
+      },
+      {
+       "id": "p5",
+       "x": 32.606,
+       "y": 100
+      },
+      {
+       "id": "p6",
+       "x": -99.43736194962923,
+       "y": 52.68931748369476
+      },
+      {
+       "id": "p7",
+       "x": 31.805,
+       "y": 3.2
+      },
+      {
+       "id": "p8",
+       "x": 0,
+       "y": 3.2
+      }
+     ],
+     "ents": [
+      {
+       "id": "line1",
+       "type": "line",
+       "p1": "O",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "line2",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "arc3",
+       "type": "arc",
+       "c": "p3",
+       "p1": "p2",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "line4",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "arc5",
+       "type": "arc",
+       "c": "p6",
+       "p1": "p7",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "line6",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p8",
+       "construction": false
+      },
+      {
+       "id": "line7",
+       "type": "line",
+       "p1": "p8",
+       "p2": "O",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0q3f",
+       "type": "horizontal",
+       "e1": "line1"
+      },
+      {
+       "id": "c1jmq",
+       "type": "horizontal",
+       "e1": "line4"
+      },
+      {
+       "id": "c2xmn",
+       "type": "horizontal",
+       "e1": "line6"
+      },
+      {
+       "id": "c3qp6",
+       "type": "vertical",
+       "e1": "line7"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "line",
+       "from": [
+        0,
+        0
+       ],
+       "to": [
+        33.5,
+        0
+       ]
+      },
+      {
+       "type": "line",
+       "from": [
+        33.5,
+        0
+       ],
+       "to": [
+        34.1,
+        0.6
+       ]
+      },
+      {
+       "type": "arc",
+       "start": [
+        34.1,
+        0.6
+       ],
+       "end": [
+        36,
+        100
+       ],
+       "mid": [
+        44,
+        50
+       ]
+      },
+      {
+       "type": "line",
+       "from": [
+        36,
+        100
+       ],
+       "to": [
+        32.606,
+        100
+       ]
+      },
+      {
+       "type": "arc",
+       "start": [
+        32.606,
+        100
+       ],
+       "end": [
+        31.805,
+        3.2
+       ],
+       "mid": [
+        40.8,
+        50
+       ]
+      },
+      {
+       "type": "line",
+       "from": [
+        31.805,
+        3.2
+       ],
+       "to": [
+        0,
+        3.2
+       ]
+      },
+      {
+       "type": "line",
+       "from": [
+        0,
+        3.2
+       ],
+       "to": [
+        0,
+        0
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "front"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"front\"}]"
+    }
+   }
+  },
+  {
+   "id": "ffikuf",
+   "type": "revolve",
+   "name": "Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fe6x9w",
+      "pt": [
+       10.601666666666667,
+       2.1333333333333333
+      ]
+     }
+    ],
+    "op": "new",
+    "axisSel": "Z",
+    "axis": [],
+    "revType": "full",
+    "angle": "180",
+    "flip": false,
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Profile"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fe6x9w\",\"pt\":[10.601666666666667,2.1333333333333333]}]"
+    }
+   }
+  },
+  {
+   "id": "fgefvh",
+   "type": "sketch",
+   "name": "Flute",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 46.7,
+       "y": 0
+      }
+     ],
+     "ents": [
+      {
+       "id": "circle1",
+       "type": "circle",
+       "c": "p1",
+       "r": 4.5,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "center": [
+        46.7,
+        0
+       ],
+       "radius": 4.5
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "fiymp1",
+   "type": "extrude",
+   "name": "FluteCut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fgefvh",
+      "pt": [
+       47.24490689600402,
+       -0.7500000000000001
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "through",
+    "depth": "20",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Flute"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fgefvh\",\"pt\":[47.24490689600402,-0.7500000000000001]}]"
+    }
+   }
+  },
+  {
+   "id": "fjvwdq",
+   "type": "cpattern",
+   "name": "FlutePattern",
+   "params": {
+    "mode": "feature",
+    "parts": [],
+    "features": [
+     {
+      "kind": "feature",
+      "id": "fiymp1"
+     }
+    ],
+    "axisSel": "Z",
+    "axis": [],
+    "angle": "360",
+    "count": "24",
+    "equal": true,
+    "flip": false,
+    "merge": false,
+    "__sel": {
+     "features": "FluteCut"
+    },
+    "__selres": {
+     "features": "[{\"kind\":\"feature\",\"id\":\"fiymp1\"}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "ffikuf": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 2,
+  "revolve": 1,
+  "extrude": 1,
+  "cpattern": 1
+ }
+}
