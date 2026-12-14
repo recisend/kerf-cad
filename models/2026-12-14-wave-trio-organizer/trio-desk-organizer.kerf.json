@@ -1,0 +1,640 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Wave Trio Desk Organizer",
+ "features": [
+  {
+   "id": "f1w6wm",
+   "type": "variable",
+   "name": "Variable 1",
+   "params": {
+    "vname": "wall",
+    "value": "1.6"
+   }
+  },
+  {
+   "id": "f2pxeh",
+   "type": "sketch",
+   "name": "Base",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -70,
+       "y": -42
+      },
+      {
+       "id": "p2",
+       "x": 70,
+       "y": -42
+      },
+      {
+       "id": "p3",
+       "x": 70,
+       "y": 42
+      },
+      {
+       "id": "p4",
+       "x": -70,
+       "y": 42
+      }
+     ],
+     "ents": [
+      {
+       "id": "rectangle1.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.diag",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p3",
+       "construction": true
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0i6q",
+       "type": "horizontal",
+       "e1": "rectangle1.bottom"
+      },
+      {
+       "id": "c0rt5",
+       "type": "vertical",
+       "e1": "rectangle1.right"
+      },
+      {
+       "id": "c0ute",
+       "type": "horizontal",
+       "e1": "rectangle1.top"
+      },
+      {
+       "id": "c0v4k",
+       "type": "vertical",
+       "e1": "rectangle1.left"
+      },
+      {
+       "id": "c41qf",
+       "type": "midpoint",
+       "a": "O",
+       "e1": "rectangle1.diag"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "center": [
+        0,
+        0
+       ],
+       "width": 140,
+       "height": 84
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f3vwzz",
+   "type": "sketch",
+   "name": "Tubes",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -45,
+       "y": 18
+      },
+      {
+       "id": "p2",
+       "x": 0,
+       "y": 18
+      },
+      {
+       "id": "p3",
+       "x": 45,
+       "y": 18
+      }
+     ],
+     "ents": [
+      {
+       "id": "circle1",
+       "type": "circle",
+       "c": "p1",
+       "r": 20,
+       "construction": false
+      },
+      {
+       "id": "circle2",
+       "type": "circle",
+       "c": "p1",
+       "r": 18.4,
+       "construction": false
+      },
+      {
+       "id": "circle3",
+       "type": "circle",
+       "c": "p2",
+       "r": 20,
+       "construction": false
+      },
+      {
+       "id": "circle4",
+       "type": "circle",
+       "c": "p2",
+       "r": 18.4,
+       "construction": false
+      },
+      {
+       "id": "circle5",
+       "type": "circle",
+       "c": "p3",
+       "r": 20,
+       "construction": false
+      },
+      {
+       "id": "circle6",
+       "type": "circle",
+       "c": "p3",
+       "r": 18.4,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "center": [
+        -45,
+        18
+       ],
+       "radius": 20
+      },
+      {
+       "type": "circle",
+       "center": [
+        -45,
+        18
+       ],
+       "radius": 18.4
+      },
+      {
+       "type": "circle",
+       "center": [
+        0,
+        18
+       ],
+       "radius": 20
+      },
+      {
+       "type": "circle",
+       "center": [
+        0,
+        18
+       ],
+       "radius": 18.4
+      },
+      {
+       "type": "circle",
+       "center": [
+        45,
+        18
+       ],
+       "radius": 20
+      },
+      {
+       "type": "circle",
+       "center": [
+        45,
+        18
+       ],
+       "radius": 18.4
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f4k10j",
+   "type": "sketch",
+   "name": "Tray",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -66,
+       "y": -39
+      },
+      {
+       "id": "p2",
+       "x": 66,
+       "y": -39
+      },
+      {
+       "id": "p3",
+       "x": 66,
+       "y": -2
+      },
+      {
+       "id": "p4",
+       "x": -66,
+       "y": -2
+      },
+      {
+       "id": "p5",
+       "x": -64.4,
+       "y": -37.4
+      },
+      {
+       "id": "p6",
+       "x": 64.4,
+       "y": -37.4
+      },
+      {
+       "id": "p7",
+       "x": 64.4,
+       "y": -3.6
+      },
+      {
+       "id": "p8",
+       "x": -64.4,
+       "y": -3.6
+      }
+     ],
+     "ents": [
+      {
+       "id": "rectangle1.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "rectangle2.bottom",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "rectangle2.right",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "rectangle2.top",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p8",
+       "construction": false
+      },
+      {
+       "id": "rectangle2.left",
+       "type": "line",
+       "p1": "p8",
+       "p2": "p5",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "corner1": [
+        -66,
+        -39
+       ],
+       "corner2": [
+        66,
+        -2
+       ]
+      },
+      {
+       "type": "rectangle",
+       "corner1": [
+        -64.4,
+        -37.4
+       ],
+       "corner2": [
+        64.4,
+        -3.6
+       ]
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f5anrd",
+   "type": "extrude",
+   "name": "Base plate",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f2pxeh",
+      "pt": [
+       -23.333333333333332,
+       14
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "3",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Base"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f2pxeh\",\"pt\":[-23.333333333333332,14]}]"
+    }
+   }
+  },
+  {
+   "id": "f6d1a9",
+   "type": "extrude",
+   "name": "Tube left (tall)",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f3vwzz",
+      "pt": [
+       -54.5979508052394,
+       1.3758615567787615
+      ]
+     }
+    ],
+    "op": "add",
+    "endType": "blind",
+    "depth": "110",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f5anrd"
+     }
+    ],
+    "__sel": {
+     "entities": {
+      "sketch": "Tubes",
+      "region": 0
+     },
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f3vwzz\",\"pt\":[-54.5979508052394,1.3758615567787615]}]",
+     "targets": "[{\"kind\":\"part\",\"id\":\"f5anrd\"}]"
+    }
+   }
+  },
+  {
+   "id": "f7gv9p",
+   "type": "extrude",
+   "name": "Tube middle",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f3vwzz",
+      "pt": [
+       -9.59795080523939,
+       1.3758615567787615
+      ]
+     }
+    ],
+    "op": "add",
+    "endType": "blind",
+    "depth": "90",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f5anrd"
+     }
+    ],
+    "__sel": {
+     "entities": {
+      "sketch": "Tubes",
+      "region": 2
+     },
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f3vwzz\",\"pt\":[-9.59795080523939,1.3758615567787615]}]",
+     "targets": "[{\"kind\":\"part\",\"id\":\"f5anrd\"}]"
+    }
+   }
+  },
+  {
+   "id": "f80pix",
+   "type": "extrude",
+   "name": "Tube right (short)",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f3vwzz",
+      "pt": [
+       35.40204919476061,
+       34.62413844322124
+      ]
+     }
+    ],
+    "op": "add",
+    "endType": "blind",
+    "depth": "70",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f5anrd"
+     }
+    ],
+    "__sel": {
+     "entities": {
+      "sketch": "Tubes",
+      "region": 4
+     },
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f3vwzz\",\"pt\":[35.40204919476061,34.62413844322124]}]",
+     "targets": "[{\"kind\":\"part\",\"id\":\"f5anrd\"}]"
+    }
+   }
+  },
+  {
+   "id": "f9dwis",
+   "type": "extrude",
+   "name": "Front tray",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f4k10j",
+      "pt": [
+       21.46666666666667,
+       -38.46666666666667
+      ]
+     }
+    ],
+    "op": "add",
+    "endType": "blind",
+    "depth": "26",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f5anrd"
+     }
+    ],
+    "__sel": {
+     "entities": {
+      "sketch": "Tray",
+      "region": 0
+     },
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f4k10j\",\"pt\":[21.46666666666667,-38.46666666666667]}]",
+     "targets": "[{\"kind\":\"part\",\"id\":\"f5anrd\"}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f5anrd": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "variable": 1,
+  "sketch": 3,
+  "extrude": 5
+ }
+}
