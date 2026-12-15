@@ -1,0 +1,1472 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "facet-hex-planter",
+ "features": [
+  {
+   "id": "f1ezlc",
+   "type": "sketch",
+   "name": "OuterBase",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 1.83697019872103e-15,
+       "y": 30
+      },
+      {
+       "id": "p2",
+       "x": -25.980762113533153,
+       "y": 15.00000000000001
+      },
+      {
+       "id": "p3",
+       "x": -25.980762113533164,
+       "y": -14.999999999999991
+      },
+      {
+       "id": "p4",
+       "x": -5.510910596163089e-15,
+       "y": -30
+      },
+      {
+       "id": "p5",
+       "x": 25.980762113533153,
+       "y": -15.000000000000014
+      },
+      {
+       "id": "p6",
+       "x": 25.980762113533157,
+       "y": 15
+      }
+     ],
+     "ents": [
+      {
+       "id": "hb.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 30,
+       "construction": true
+      },
+      {
+       "id": "hb.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "hb.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "hb.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "hb.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "hb.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "hb.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0f3e",
+       "type": "onEntity",
+       "a": "p1",
+       "e1": "hb.circle"
+      },
+      {
+       "id": "c1tj0",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "hb.circle"
+      },
+      {
+       "id": "c2ubt",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "hb.circle"
+      },
+      {
+       "id": "c36ci",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "hb.circle"
+      },
+      {
+       "id": "c48jg",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "hb.circle"
+      },
+      {
+       "id": "c5nje",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "hb.circle"
+      },
+      {
+       "id": "c6eke",
+       "type": "equal",
+       "e1": "hb.0",
+       "e2": "hb.1"
+      },
+      {
+       "id": "c7kc2",
+       "type": "equal",
+       "e1": "hb.0",
+       "e2": "hb.2"
+      },
+      {
+       "id": "c8y5j",
+       "type": "equal",
+       "e1": "hb.0",
+       "e2": "hb.3"
+      },
+      {
+       "id": "c9z5k",
+       "type": "equal",
+       "e1": "hb.0",
+       "e2": "hb.4"
+      },
+      {
+       "id": "c10746",
+       "type": "equal",
+       "e1": "hb.0",
+       "e2": "hb.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "hb",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 30,
+       "sides": 6
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f2g1fb",
+   "type": "plane",
+   "name": "PlaneTop",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "70",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f3j8rt",
+   "type": "sketch",
+   "name": "OuterTop",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f2g1fb"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 2.326828918379971e-15,
+       "y": 38
+      },
+      {
+       "id": "p2",
+       "x": -32.90896534380866,
+       "y": 19.000000000000014
+      },
+      {
+       "id": "p3",
+       "x": -32.908965343808674,
+       "y": -18.99999999999999
+      },
+      {
+       "id": "p4",
+       "x": -6.980486755139913e-15,
+       "y": -38
+      },
+      {
+       "id": "p5",
+       "x": 32.90896534380866,
+       "y": -19.000000000000018
+      },
+      {
+       "id": "p6",
+       "x": 32.90896534380867,
+       "y": 19
+      }
+     ],
+     "ents": [
+      {
+       "id": "ht.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 38,
+       "construction": true
+      },
+      {
+       "id": "ht.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "ht.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "ht.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "ht.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "ht.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "ht.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0935",
+       "type": "onEntity",
+       "a": "p1",
+       "e1": "ht.circle"
+      },
+      {
+       "id": "c1n5q",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "ht.circle"
+      },
+      {
+       "id": "c2u3b",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "ht.circle"
+      },
+      {
+       "id": "c3mne",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "ht.circle"
+      },
+      {
+       "id": "c43eo",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "ht.circle"
+      },
+      {
+       "id": "c5hmv",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "ht.circle"
+      },
+      {
+       "id": "c6cxb",
+       "type": "equal",
+       "e1": "ht.0",
+       "e2": "ht.1"
+      },
+      {
+       "id": "c7k4m",
+       "type": "equal",
+       "e1": "ht.0",
+       "e2": "ht.2"
+      },
+      {
+       "id": "c8o3w",
+       "type": "equal",
+       "e1": "ht.0",
+       "e2": "ht.3"
+      },
+      {
+       "id": "c98kh",
+       "type": "equal",
+       "e1": "ht.0",
+       "e2": "ht.4"
+      },
+      {
+       "id": "c10wop",
+       "type": "equal",
+       "e1": "ht.0",
+       "e2": "ht.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "ht",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 38,
+       "sides": 6
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "PlaneTop"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f2g1fb\"}]"
+    }
+   }
+  },
+  {
+   "id": "f4c18g",
+   "type": "plane",
+   "name": "PlaneIn0",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "2.4",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f5xkb2",
+   "type": "plane",
+   "name": "PlaneIn1",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "71",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f60lqe",
+   "type": "loft",
+   "name": "OuterLoft",
+   "params": {
+    "profiles": [
+     {
+      "kind": "region",
+      "sketch": "f1ezlc",
+      "pt": [
+       -2.3684757858670005e-15,
+       -1.7763568394002505e-15
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f3j8rt",
+      "pt": [
+       -4.736951571734001e-15,
+       -2.3684757858670005e-15
+      ]
+     }
+    ],
+    "op": "new",
+    "targets": [],
+    "__sel": {
+     "profiles": [
+      {
+       "sketch": "OuterBase"
+      },
+      {
+       "sketch": "OuterTop"
+      }
+     ]
+    },
+    "__selres": {
+     "profiles": "[{\"kind\":\"region\",\"sketch\":\"f1ezlc\",\"pt\":[-2.3684757858670005e-15,-1.7763568394002505e-15]},{\"kind\":\"region\",\"sketch\":\"f3j8rt\",\"pt\":[-4.736951571734001e-15,-2.3684757858670005e-15]}]"
+    }
+   }
+  },
+  {
+   "id": "f72t0j",
+   "type": "sketch",
+   "name": "InnerBase",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f4c18g"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 1.740223101588389e-15,
+       "y": 28.42
+      },
+      {
+       "id": "p2",
+       "x": -24.612441975553743,
+       "y": 14.21000000000001
+      },
+      {
+       "id": "p3",
+       "x": -24.612441975553754,
+       "y": -14.209999999999994
+      },
+      {
+       "id": "p4",
+       "x": -5.220669304765167e-15,
+       "y": -28.42
+      },
+      {
+       "id": "p5",
+       "x": 24.61244197555374,
+       "y": -14.210000000000013
+      },
+      {
+       "id": "p6",
+       "x": 24.612441975553747,
+       "y": 14.21
+      }
+     ],
+     "ents": [
+      {
+       "id": "ib.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 28.42,
+       "construction": true
+      },
+      {
+       "id": "ib.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "ib.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "ib.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "ib.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "ib.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "ib.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0aey",
+       "type": "onEntity",
+       "a": "p1",
+       "e1": "ib.circle"
+      },
+      {
+       "id": "c1zv0",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "ib.circle"
+      },
+      {
+       "id": "c2zi7",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "ib.circle"
+      },
+      {
+       "id": "c3wr5",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "ib.circle"
+      },
+      {
+       "id": "c4uc8",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "ib.circle"
+      },
+      {
+       "id": "c5h2s",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "ib.circle"
+      },
+      {
+       "id": "c6vop",
+       "type": "equal",
+       "e1": "ib.0",
+       "e2": "ib.1"
+      },
+      {
+       "id": "c72f6",
+       "type": "equal",
+       "e1": "ib.0",
+       "e2": "ib.2"
+      },
+      {
+       "id": "c84mx",
+       "type": "equal",
+       "e1": "ib.0",
+       "e2": "ib.3"
+      },
+      {
+       "id": "c9mgn",
+       "type": "equal",
+       "e1": "ib.0",
+       "e2": "ib.4"
+      },
+      {
+       "id": "c10b2d",
+       "type": "equal",
+       "e1": "ib.0",
+       "e2": "ib.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "ib",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 28.42,
+       "sides": 6
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "PlaneIn0"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f4c18g\"}]"
+    }
+   }
+  },
+  {
+   "id": "f8l28r",
+   "type": "sketch",
+   "name": "InnerTop",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f5xkb2"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 2.2190600000550043e-15,
+       "y": 36.24
+      },
+      {
+       "id": "p2",
+       "x": -31.38476063314805,
+       "y": 18.12000000000001
+      },
+      {
+       "id": "p3",
+       "x": -31.384760633148066,
+       "y": -18.11999999999999
+      },
+      {
+       "id": "p4",
+       "x": -6.657180000165012e-15,
+       "y": -36.24
+      },
+      {
+       "id": "p5",
+       "x": 31.384760633148048,
+       "y": -18.12000000000002
+      },
+      {
+       "id": "p6",
+       "x": 31.384760633148055,
+       "y": 18.12
+      }
+     ],
+     "ents": [
+      {
+       "id": "it.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 36.24,
+       "construction": true
+      },
+      {
+       "id": "it.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "it.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "it.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "it.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "it.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "it.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0on8",
+       "type": "onEntity",
+       "a": "p1",
+       "e1": "it.circle"
+      },
+      {
+       "id": "c1b5m",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "it.circle"
+      },
+      {
+       "id": "c2see",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "it.circle"
+      },
+      {
+       "id": "c3lkn",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "it.circle"
+      },
+      {
+       "id": "c45z4",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "it.circle"
+      },
+      {
+       "id": "c57jr",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "it.circle"
+      },
+      {
+       "id": "c6uo8",
+       "type": "equal",
+       "e1": "it.0",
+       "e2": "it.1"
+      },
+      {
+       "id": "c7tjp",
+       "type": "equal",
+       "e1": "it.0",
+       "e2": "it.2"
+      },
+      {
+       "id": "c8l59",
+       "type": "equal",
+       "e1": "it.0",
+       "e2": "it.3"
+      },
+      {
+       "id": "c907c",
+       "type": "equal",
+       "e1": "it.0",
+       "e2": "it.4"
+      },
+      {
+       "id": "c10vif",
+       "type": "equal",
+       "e1": "it.0",
+       "e2": "it.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "it",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 36.24,
+       "sides": 6
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "PlaneIn1"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f5xkb2\"}]"
+    }
+   }
+  },
+  {
+   "id": "f95ebq",
+   "type": "loft",
+   "name": "InnerCavity",
+   "params": {
+    "profiles": [
+     {
+      "kind": "region",
+      "sketch": "f72t0j",
+      "pt": [
+       -4.736951571734001e-15,
+       -1.7763568394002505e-15
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f8l28r",
+      "pt": [
+       -4.736951571734001e-15,
+       -2.3684757858670005e-15
+      ]
+     }
+    ],
+    "op": "remove",
+    "targets": [],
+    "__sel": {
+     "profiles": [
+      {
+       "sketch": "InnerBase"
+      },
+      {
+       "sketch": "InnerTop"
+      }
+     ]
+    },
+    "__selres": {
+     "profiles": "[{\"kind\":\"region\",\"sketch\":\"f72t0j\",\"pt\":[-4.736951571734001e-15,-1.7763568394002505e-15]},{\"kind\":\"region\",\"sketch\":\"f8l28r\",\"pt\":[-4.736951571734001e-15,-2.3684757858670005e-15]}]"
+    }
+   }
+  },
+  {
+   "id": "fak217",
+   "type": "sketch",
+   "name": "DrainPt",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [],
+     "ents": [
+      {
+       "id": "d",
+       "type": "point",
+       "p": "O"
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "point",
+       "id": "d",
+       "at": [
+        0,
+        0
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "fbwspu",
+   "type": "hole",
+   "name": "DrainHole",
+   "params": {
+    "sketch": [
+     {
+      "kind": "sketch",
+      "id": "fak217"
+     }
+    ],
+    "style": "simple",
+    "dia": "8",
+    "cboreDia": "11",
+    "cboreDepth": "6.4",
+    "csinkDia": "13",
+    "csinkAngle": "90",
+    "endType": "through",
+    "depth": "10",
+    "tipAngle": "118",
+    "flip": false,
+    "targets": [],
+    "__sel": {
+     "sketch": "DrainPt"
+    },
+    "__selres": {
+     "sketch": "[{\"kind\":\"sketch\",\"id\":\"fak217\"}]"
+    }
+   }
+  },
+  {
+   "id": "fc4fr7",
+   "type": "sketch",
+   "name": "SaucerOuter",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 95,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 95,
+       "y": 42
+      },
+      {
+       "id": "p3",
+       "x": 58.62693304105358,
+       "y": 21.000000000000014
+      },
+      {
+       "id": "p4",
+       "x": 58.62693304105357,
+       "y": -20.99999999999999
+      },
+      {
+       "id": "p5",
+       "x": 94.99999999999999,
+       "y": -42
+      },
+      {
+       "id": "p6",
+       "x": 131.37306695894642,
+       "y": -21.000000000000018
+      },
+      {
+       "id": "p7",
+       "x": 131.37306695894642,
+       "y": 21
+      }
+     ],
+     "ents": [
+      {
+       "id": "so.circle",
+       "type": "circle",
+       "c": "p1",
+       "r": 42,
+       "construction": true
+      },
+      {
+       "id": "so.0",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "so.1",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "so.2",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "so.3",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "so.4",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "so.5",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p2",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0zi7",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "so.circle"
+      },
+      {
+       "id": "c109f",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "so.circle"
+      },
+      {
+       "id": "c2hrn",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "so.circle"
+      },
+      {
+       "id": "c3qaw",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "so.circle"
+      },
+      {
+       "id": "c4v31",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "so.circle"
+      },
+      {
+       "id": "c5b51",
+       "type": "onEntity",
+       "a": "p7",
+       "e1": "so.circle"
+      },
+      {
+       "id": "c6wov",
+       "type": "equal",
+       "e1": "so.0",
+       "e2": "so.1"
+      },
+      {
+       "id": "c71ix",
+       "type": "equal",
+       "e1": "so.0",
+       "e2": "so.2"
+      },
+      {
+       "id": "c8d2z",
+       "type": "equal",
+       "e1": "so.0",
+       "e2": "so.3"
+      },
+      {
+       "id": "c9gqq",
+       "type": "equal",
+       "e1": "so.0",
+       "e2": "so.4"
+      },
+      {
+       "id": "c10898",
+       "type": "equal",
+       "e1": "so.0",
+       "e2": "so.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "so",
+       "center": [
+        95,
+        0
+       ],
+       "radius": 42,
+       "sides": 6
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "fddez1",
+   "type": "plane",
+   "name": "PlaneSaucerFloor",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "2",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "fegtju",
+   "type": "extrude",
+   "name": "SaucerBody",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fc4fr7",
+      "pt": [
+       95,
+       -2.3684757858670005e-15
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "10",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "SaucerOuter"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fc4fr7\",\"pt\":[95,-2.3684757858670005e-15]}]"
+    }
+   }
+  },
+  {
+   "id": "ffncfe",
+   "type": "sketch",
+   "name": "SaucerInner",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "fddez1"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 95,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 95,
+       "y": 40.15
+      },
+      {
+       "id": "p3",
+       "x": 60.229080038054796,
+       "y": 20.075000000000014
+      },
+      {
+       "id": "p4",
+       "x": 60.22908003805478,
+       "y": -20.07499999999999
+      },
+      {
+       "id": "p5",
+       "x": 94.99999999999999,
+       "y": -40.15
+      },
+      {
+       "id": "p6",
+       "x": 129.7709199619452,
+       "y": -20.075000000000017
+      },
+      {
+       "id": "p7",
+       "x": 129.7709199619452,
+       "y": 20.075
+      }
+     ],
+     "ents": [
+      {
+       "id": "si.circle",
+       "type": "circle",
+       "c": "p1",
+       "r": 40.15,
+       "construction": true
+      },
+      {
+       "id": "si.0",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "si.1",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "si.2",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "si.3",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "si.4",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "si.5",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p2",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0bud",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "si.circle"
+      },
+      {
+       "id": "c163r",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "si.circle"
+      },
+      {
+       "id": "c2bvx",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "si.circle"
+      },
+      {
+       "id": "c3gmv",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "si.circle"
+      },
+      {
+       "id": "c4i2d",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "si.circle"
+      },
+      {
+       "id": "c52p4",
+       "type": "onEntity",
+       "a": "p7",
+       "e1": "si.circle"
+      },
+      {
+       "id": "c6gts",
+       "type": "equal",
+       "e1": "si.0",
+       "e2": "si.1"
+      },
+      {
+       "id": "c7qfl",
+       "type": "equal",
+       "e1": "si.0",
+       "e2": "si.2"
+      },
+      {
+       "id": "c8r91",
+       "type": "equal",
+       "e1": "si.0",
+       "e2": "si.3"
+      },
+      {
+       "id": "c9yz0",
+       "type": "equal",
+       "e1": "si.0",
+       "e2": "si.4"
+      },
+      {
+       "id": "c108ee",
+       "type": "equal",
+       "e1": "si.0",
+       "e2": "si.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "si",
+       "center": [
+        95,
+        0
+       ],
+       "radius": 40.15,
+       "sides": 6
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "PlaneSaucerFloor"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"fddez1\"}]"
+    }
+   }
+  },
+  {
+   "id": "fg56ub",
+   "type": "extrude",
+   "name": "SaucerCavity",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "ffncfe",
+      "pt": [
+       95,
+       -2.3684757858670005e-15
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "9",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "fegtju"
+     }
+    ],
+    "__sel": {
+     "entities": {
+      "sketch": "SaucerInner"
+     },
+     "targets": [
+      "fegtju"
+     ]
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"ffncfe\",\"pt\":[95,-2.3684757858670005e-15]}]",
+     "targets": "[{\"kind\":\"part\",\"id\":\"fegtju\"}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f60lqe": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  },
+  "fegtju": {
+   "name": "Part 2",
+   "color": "#c7a76a",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 7,
+  "plane": 4,
+  "loft": 2,
+  "hole": 1,
+  "extrude": 2
+ }
+}
