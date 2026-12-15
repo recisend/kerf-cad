@@ -4,7 +4,7 @@ Original design, not based on any real-world product or licensed item.
 
 - Planter: hexagonal, tapered (60 mm base across corners to 76 mm at the rim), 70 mm tall, 8 mm drain hole
 - Saucer: hexagonal drip tray, 84 mm across corners, 10 mm tall
-- Plate: both parts on one build plate, 133 x 84 mm footprint (Snapmaker U1 bed is 270 x 270 x 270 mm)
+- Plate: both parts on one build plate, 164 x 84 mm footprint (Snapmaker U1 bed is 270 x 270 x 270 mm)
 
 ## Optimised for Snapmaker U1, 0.4 mm nozzle
 - Walls 1.6 mm (4 perimeters at 0.4 mm), floors 2.0 / 2.4 mm
