@@ -1,6 +1,6 @@
 # Frost Lattice Snowflake Ornament (2026-12-16)
 
-Original, design (no real-world product, brand, character or licensed IP).
+Original design (no real-world product, brand, character or licensed IP).
 Built in Kerf CAD, exported as 3MF. **Not published anywhere — listing draft below is for your review.**
 
 ## Why this one (trend rationale)
