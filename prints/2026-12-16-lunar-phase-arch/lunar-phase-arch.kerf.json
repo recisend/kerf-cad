@@ -1,0 +1,1493 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Lunar Phase Arch",
+ "features": [
+  {
+   "id": "f1s5x8",
+   "type": "sketch",
+   "name": "Base Sketch",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -85,
+       "y": -22
+      },
+      {
+       "id": "p2",
+       "x": 85,
+       "y": -22
+      },
+      {
+       "id": "p3",
+       "x": 85,
+       "y": 22
+      },
+      {
+       "id": "p4",
+       "x": -85,
+       "y": 22
+      }
+     ],
+     "ents": [
+      {
+       "id": "rectangle1.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.diag",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p3",
+       "construction": true
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0pzp",
+       "type": "horizontal",
+       "e1": "rectangle1.bottom"
+      },
+      {
+       "id": "c0jjg",
+       "type": "vertical",
+       "e1": "rectangle1.right"
+      },
+      {
+       "id": "c0cbz",
+       "type": "horizontal",
+       "e1": "rectangle1.top"
+      },
+      {
+       "id": "c0we7",
+       "type": "vertical",
+       "e1": "rectangle1.left"
+      },
+      {
+       "id": "c4hha",
+       "type": "midpoint",
+       "a": "O",
+       "e1": "rectangle1.diag"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "center": [
+        0,
+        0
+       ],
+       "width": 170,
+       "height": 44
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f2nis8",
+   "type": "extrude",
+   "name": "Base",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f1s5x8",
+      "pt": [
+       -28.333333333333332,
+       7.333333333333333
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "8",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Base Sketch"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f1s5x8\",\"pt\":[-28.333333333333332,7.333333333333333]}]"
+    }
+   }
+  },
+  {
+   "id": "f3dh34",
+   "type": "sketch",
+   "name": "Panel Sketch",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "front"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -80,
+       "y": 8
+      },
+      {
+       "id": "p2",
+       "x": 80,
+       "y": 8
+      },
+      {
+       "id": "p3",
+       "x": 80,
+       "y": 78
+      },
+      {
+       "id": "p4",
+       "x": -80,
+       "y": 78
+      }
+     ],
+     "ents": [
+      {
+       "id": "rectangle1.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0vq0",
+       "type": "horizontal",
+       "e1": "rectangle1.bottom"
+      },
+      {
+       "id": "c05me",
+       "type": "vertical",
+       "e1": "rectangle1.right"
+      },
+      {
+       "id": "c0vvz",
+       "type": "horizontal",
+       "e1": "rectangle1.top"
+      },
+      {
+       "id": "c063i",
+       "type": "vertical",
+       "e1": "rectangle1.left"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "corner1": [
+        -80,
+        8
+       ],
+       "corner2": [
+        80,
+        78
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "front"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"front\"}]"
+    }
+   }
+  },
+  {
+   "id": "f4nck6",
+   "type": "extrude",
+   "name": "Panel",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f3dh34",
+      "pt": [
+       -26.666666666666668,
+       54.666666666666664
+      ]
+     }
+    ],
+    "op": "add",
+    "endType": "symmetric",
+    "depth": "6",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Panel Sketch"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f3dh34\",\"pt\":[-26.666666666666668,54.666666666666664]}]"
+    }
+   }
+  },
+  {
+   "id": "f5wv5t",
+   "type": "fillet",
+   "name": "Panel top corners",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "a": [
+       -80,
+       -3,
+       78
+      ],
+      "b": [
+       -80,
+       3,
+       78
+      ]
+     },
+     {
+      "kind": "edge",
+      "a": [
+       80,
+       -3,
+       78
+      ],
+      "b": [
+       80,
+       3,
+       78
+      ]
+     }
+    ],
+    "radius": "14",
+    "__sel": {
+     "edges": [
+      {
+       "from": [
+        -80,
+        -3,
+        78
+       ],
+       "to": [
+        -80,
+        3,
+        78
+       ]
+      },
+      {
+       "from": [
+        80,
+        -3,
+        78
+       ],
+       "to": [
+        80,
+        3,
+        78
+       ]
+      }
+     ]
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"a\":[-80,-3,78],\"b\":[-80,3,78]},{\"kind\":\"edge\",\"a\":[80,-3,78],\"b\":[80,3,78]}]"
+    }
+   }
+  },
+  {
+   "id": "f7f0pj",
+   "type": "fillet",
+   "name": "Base corners",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "a": [
+       -85,
+       -22,
+       0
+      ],
+      "b": [
+       -85,
+       -22,
+       8
+      ]
+     },
+     {
+      "kind": "edge",
+      "a": [
+       85,
+       -22,
+       0
+      ],
+      "b": [
+       85,
+       -22,
+       8
+      ]
+     },
+     {
+      "kind": "edge",
+      "a": [
+       -85,
+       22,
+       0
+      ],
+      "b": [
+       -85,
+       22,
+       8
+      ]
+     },
+     {
+      "kind": "edge",
+      "a": [
+       85,
+       22,
+       0
+      ],
+      "b": [
+       85,
+       22,
+       8
+      ]
+     }
+    ],
+    "radius": "6",
+    "__sel": {
+     "edges": [
+      {
+       "from": [
+        -85,
+        -22,
+        0
+       ],
+       "to": [
+        -85,
+        -22,
+        8
+       ]
+      },
+      {
+       "from": [
+        85,
+        -22,
+        0
+       ],
+       "to": [
+        85,
+        -22,
+        8
+       ]
+      },
+      {
+       "from": [
+        -85,
+        22,
+        0
+       ],
+       "to": [
+        -85,
+        22,
+        8
+       ]
+      },
+      {
+       "from": [
+        85,
+        22,
+        0
+       ],
+       "to": [
+        85,
+        22,
+        8
+       ]
+      }
+     ]
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"a\":[-85,-22,0],\"b\":[-85,-22,8]},{\"kind\":\"edge\",\"a\":[85,-22,0],\"b\":[85,-22,8]},{\"kind\":\"edge\",\"a\":[-85,22,0],\"b\":[-85,22,8]},{\"kind\":\"edge\",\"a\":[85,22,0],\"b\":[85,22,8]}]"
+    }
+   }
+  },
+  {
+   "id": "f81a1h",
+   "type": "plane",
+   "name": "Panel Face Plane",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "front"
+     }
+    ],
+    "offset": "3",
+    "flip": false,
+    "__sel": {
+     "ref": "front"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"front\"}]"
+    }
+   }
+  },
+  {
+   "id": "f9zraa",
+   "type": "sketch",
+   "name": "Dark Discs Sketch",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f81a1h"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -64,
+       "y": 46
+      },
+      {
+       "id": "p2",
+       "x": -32,
+       "y": 46
+      },
+      {
+       "id": "p3",
+       "x": 0,
+       "y": 46
+      },
+      {
+       "id": "p4",
+       "x": 32,
+       "y": 46
+      },
+      {
+       "id": "p5",
+       "x": 64,
+       "y": 46
+      }
+     ],
+     "ents": [
+      {
+       "id": "circle1",
+       "type": "circle",
+       "c": "p1",
+       "r": 12,
+       "construction": false
+      },
+      {
+       "id": "circle2",
+       "type": "circle",
+       "c": "p2",
+       "r": 12,
+       "construction": false
+      },
+      {
+       "id": "circle3",
+       "type": "circle",
+       "c": "p3",
+       "r": 12,
+       "construction": false
+      },
+      {
+       "id": "circle4",
+       "type": "circle",
+       "c": "p4",
+       "r": 12,
+       "construction": false
+      },
+      {
+       "id": "circle5",
+       "type": "circle",
+       "c": "p5",
+       "r": 12,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "center": [
+        -64,
+        46
+       ],
+       "radius": 12
+      },
+      {
+       "type": "circle",
+       "center": [
+        -32,
+        46
+       ],
+       "radius": 12
+      },
+      {
+       "type": "circle",
+       "center": [
+        0,
+        46
+       ],
+       "radius": 12
+      },
+      {
+       "type": "circle",
+       "center": [
+        32,
+        46
+       ],
+       "radius": 12
+      },
+      {
+       "type": "circle",
+       "center": [
+        64,
+        46
+       ],
+       "radius": 12
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "Panel Face Plane"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f81a1h\"}]"
+    }
+   }
+  },
+  {
+   "id": "fapi98",
+   "type": "extrude",
+   "name": "Dark Discs",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f9zraa",
+      "pt": [
+       -64.78036128806451,
+       42.07685887838708
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f9zraa",
+      "pt": [
+       -31.219638711935488,
+       49.92314112161292
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f9zraa",
+      "pt": [
+       -0.7803612880645154,
+       42.07685887838708
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f9zraa",
+      "pt": [
+       32.78036128806451,
+       49.92314112161292
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f9zraa",
+      "pt": [
+       64.78036128806451,
+       49.92314112161292
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "1.2",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Dark Discs Sketch",
+      "region": "all"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f9zraa\",\"pt\":[-64.78036128806451,42.07685887838708]},{\"kind\":\"region\",\"sketch\":\"f9zraa\",\"pt\":[-31.219638711935488,49.92314112161292]},{\"kind\":\"region\",\"sketch\":\"f9zraa\",\"pt\":[-0.7803612880645154,42.07685887838708]},{\"kind\":\"region\",\"sketch\":\"f9zraa\",\"pt\":[32.78036128806451,49.92314112161292]},{\"kind\":\"region\",\"sketch\":\"f9zraa\",\"pt\":[64.78036128806451,49.92314112161292]}]"
+    }
+   }
+  },
+  {
+   "id": "fbdhtb",
+   "type": "plane",
+   "name": "Lit Layer Plane",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "front"
+     }
+    ],
+    "offset": "4.2",
+    "flip": false,
+    "__sel": {
+     "ref": "front"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"front\"}]"
+    }
+   }
+  },
+  {
+   "id": "fc50y3",
+   "type": "sketch",
+   "name": "Lit Shapes Sketch",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "fbdhtb"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -32,
+       "y": 46
+      },
+      {
+       "id": "p2",
+       "x": -39,
+       "y": 46
+      },
+      {
+       "id": "p3",
+       "x": 0,
+       "y": 46
+      },
+      {
+       "id": "p4",
+       "x": -14,
+       "y": 32
+      },
+      {
+       "id": "p5",
+       "x": 0,
+       "y": 32
+      },
+      {
+       "id": "p6",
+       "x": 0,
+       "y": 60
+      },
+      {
+       "id": "p7",
+       "x": -14,
+       "y": 60
+      },
+      {
+       "id": "p8",
+       "x": 32,
+       "y": 46
+      },
+      {
+       "id": "p9",
+       "x": 39,
+       "y": 46
+      },
+      {
+       "id": "p10",
+       "x": 64,
+       "y": 46
+      }
+     ],
+     "ents": [
+      {
+       "id": "circle1",
+       "type": "circle",
+       "c": "p1",
+       "r": 12,
+       "construction": false
+      },
+      {
+       "id": "circle2",
+       "type": "circle",
+       "c": "p2",
+       "r": 12,
+       "construction": false
+      },
+      {
+       "id": "circle3",
+       "type": "circle",
+       "c": "p3",
+       "r": 12,
+       "construction": false
+      },
+      {
+       "id": "rectangle4.bottom",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "rectangle4.right",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "rectangle4.top",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "rectangle4.left",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "circle5",
+       "type": "circle",
+       "c": "p8",
+       "r": 12,
+       "construction": false
+      },
+      {
+       "id": "circle6",
+       "type": "circle",
+       "c": "p9",
+       "r": 12,
+       "construction": false
+      },
+      {
+       "id": "circle7",
+       "type": "circle",
+       "c": "p10",
+       "r": 12,
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0bfn",
+       "type": "horizontal",
+       "e1": "rectangle4.bottom"
+      },
+      {
+       "id": "c0yzh",
+       "type": "vertical",
+       "e1": "rectangle4.right"
+      },
+      {
+       "id": "c00nn",
+       "type": "horizontal",
+       "e1": "rectangle4.top"
+      },
+      {
+       "id": "c0zb1",
+       "type": "vertical",
+       "e1": "rectangle4.left"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "center": [
+        -32,
+        46
+       ],
+       "radius": 12
+      },
+      {
+       "type": "circle",
+       "center": [
+        -39,
+        46
+       ],
+       "radius": 12
+      },
+      {
+       "type": "circle",
+       "center": [
+        0,
+        46
+       ],
+       "radius": 12
+      },
+      {
+       "type": "rectangle",
+       "corner1": [
+        -14,
+        32
+       ],
+       "corner2": [
+        0,
+        60
+       ]
+      },
+      {
+       "type": "circle",
+       "center": [
+        32,
+        46
+       ],
+       "radius": 12
+      },
+      {
+       "type": "circle",
+       "center": [
+        39,
+        46
+       ],
+       "radius": 12
+      },
+      {
+       "type": "circle",
+       "center": [
+        64,
+        46
+       ],
+       "radius": 12
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "Lit Layer Plane"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"fbdhtb\"}]"
+    }
+   }
+  },
+  {
+   "id": "fe7p6z",
+   "type": "sketch",
+   "name": "Crescent Sketch",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "fbdhtb"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -32,
+       "y": 46
+      },
+      {
+       "id": "p2",
+       "x": -32,
+       "y": 34
+      },
+      {
+       "id": "p3",
+       "x": -32,
+       "y": 58
+      },
+      {
+       "id": "p4",
+       "x": -48,
+       "y": 46
+      }
+     ],
+     "ents": [
+      {
+       "id": "arc1",
+       "type": "arc",
+       "c": "p1",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "arc2",
+       "type": "arc",
+       "c": "p4",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "arc",
+       "start": [
+        -32,
+        58
+       ],
+       "end": [
+        -32,
+        34
+       ],
+       "mid": [
+        -20,
+        46
+       ]
+      },
+      {
+       "type": "arc",
+       "start": [
+        -32,
+        34
+       ],
+       "end": [
+        -32,
+        58
+       ],
+       "mid": [
+        -28,
+        46
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "Lit Layer Plane"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"fbdhtb\"}]"
+    }
+   }
+  },
+  {
+   "id": "ffasaa",
+   "type": "sketch",
+   "name": "Quarter Sketch",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "fbdhtb"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 0,
+       "y": 46
+      },
+      {
+       "id": "p2",
+       "x": 0,
+       "y": 34
+      },
+      {
+       "id": "p3",
+       "x": 0,
+       "y": 58
+      }
+     ],
+     "ents": [
+      {
+       "id": "arc1",
+       "type": "arc",
+       "c": "p1",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "line2",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c05li",
+       "type": "vertical",
+       "e1": "line2"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "arc",
+       "start": [
+        0,
+        58
+       ],
+       "end": [
+        0,
+        34
+       ],
+       "mid": [
+        12,
+        46
+       ]
+      },
+      {
+       "type": "line",
+       "from": [
+        0,
+        34
+       ],
+       "to": [
+        0,
+        58
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "Lit Layer Plane"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"fbdhtb\"}]"
+    }
+   }
+  },
+  {
+   "id": "fguejf",
+   "type": "sketch",
+   "name": "Gibbous Sketch",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "fbdhtb"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 32,
+       "y": 46
+      },
+      {
+       "id": "p2",
+       "x": 32,
+       "y": 34
+      },
+      {
+       "id": "p3",
+       "x": 32,
+       "y": 58
+      },
+      {
+       "id": "p4",
+       "x": 41,
+       "y": 46
+      }
+     ],
+     "ents": [
+      {
+       "id": "arc1",
+       "type": "arc",
+       "c": "p1",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "arc2",
+       "type": "arc",
+       "c": "p4",
+       "p1": "p3",
+       "p2": "p2",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "arc",
+       "start": [
+        32,
+        58
+       ],
+       "end": [
+        32,
+        34
+       ],
+       "mid": [
+        44,
+        46
+       ]
+      },
+      {
+       "type": "arc",
+       "start": [
+        32,
+        34
+       ],
+       "end": [
+        32,
+        58
+       ],
+       "mid": [
+        26,
+        46
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "Lit Layer Plane"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"fbdhtb\"}]"
+    }
+   }
+  },
+  {
+   "id": "fhikm1",
+   "type": "sketch",
+   "name": "Full Sketch",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "fbdhtb"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 64,
+       "y": 46
+      }
+     ],
+     "ents": [
+      {
+       "id": "circle1",
+       "type": "circle",
+       "c": "p1",
+       "r": 12,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "center": [
+        64,
+        46
+       ],
+       "radius": 12
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "Lit Layer Plane"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"fbdhtb\"}]"
+    }
+   }
+  },
+  {
+   "id": "fio0tf",
+   "type": "extrude",
+   "name": "Lit Crescent",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fe7p6z",
+      "pt": [
+       -24.535150718542024,
+       39.87375651797487
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "0.8",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Crescent Sketch"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fe7p6z\",\"pt\":[-24.535150718542024,39.87375651797487]}]"
+    }
+   }
+  },
+  {
+   "id": "fj0kuo",
+   "type": "extrude",
+   "name": "Lit Quarter",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "ffasaa",
+      "pt": [
+       6.828427124746191,
+       44.82842712474619
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "0.8",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Quarter Sketch"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"ffasaa\",\"pt\":[6.828427124746191,44.82842712474619]}]"
+    }
+   }
+  },
+  {
+   "id": "fk16za",
+   "type": "extrude",
+   "name": "Lit Gibbous",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fguejf",
+      "pt": [
+       35.56591490446883,
+       47.52459629765145
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "0.8",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Gibbous Sketch"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fguejf\",\"pt\":[35.56591490446883,47.52459629765145]}]"
+    }
+   }
+  },
+  {
+   "id": "flayj7",
+   "type": "extrude",
+   "name": "Lit Full",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fhikm1",
+      "pt": [
+       64.78036128806451,
+       49.92314112161292
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "0.8",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Full Sketch"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fhikm1\",\"pt\":[64.78036128806451,49.92314112161292]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f2nis8": {
+   "name": "Arch Body (Filament 1 - Navy)",
+   "color": "#1f2a44",
+   "material": "pla",
+   "hidden": false
+  },
+  "fapi98": {
+   "name": "Dark Disc 3 (Filament 2 - Slate)",
+   "color": "#4a5470",
+   "material": "pla",
+   "hidden": false
+  },
+  "fapi98.1": {
+   "name": "Dark Disc 1 (Filament 2 - Slate)",
+   "color": "#4a5470",
+   "material": "pla",
+   "hidden": false
+  },
+  "fapi98.2": {
+   "name": "Dark Disc 5 (Filament 2 - Slate)",
+   "color": "#4a5470",
+   "material": "pla",
+   "hidden": false
+  },
+  "fapi98.3": {
+   "name": "Dark Disc 2 (Filament 2 - Slate)",
+   "color": "#4a5470",
+   "material": "pla",
+   "hidden": false
+  },
+  "fapi98.4": {
+   "name": "Dark Disc 4 (Filament 2 - Slate)",
+   "color": "#4a5470",
+   "material": "pla",
+   "hidden": false
+  },
+  "fio0tf": {
+   "name": "Lit Waxing Crescent (Filament 3 - Cream)",
+   "color": "#f1e6c8",
+   "material": "pla",
+   "hidden": false
+  },
+  "fj0kuo": {
+   "name": "Lit First Quarter (Filament 3 - Cream)",
+   "color": "#f1e6c8",
+   "material": "pla",
+   "hidden": false
+  },
+  "fk16za": {
+   "name": "Lit Waxing Gibbous (Filament 3 - Cream)",
+   "color": "#f1e6c8",
+   "material": "pla",
+   "hidden": false
+  },
+  "flayj7": {
+   "name": "Lit Full Moon (Filament 3 - Cream)",
+   "color": "#f1e6c8",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 8,
+  "extrude": 7,
+  "fillet": 2,
+  "plane": 2
+ }
+}
