@@ -1,0 +1,505 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "twist-hex-lantern",
+ "features": [
+  {
+   "id": "f1lrop",
+   "type": "variable",
+   "name": "Variable 1",
+   "params": {
+    "vname": "height",
+    "value": "90"
+   }
+  },
+  {
+   "id": "f27kxx",
+   "type": "sketch",
+   "name": "Base",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 2.7554552980815448e-15,
+       "y": 45
+      },
+      {
+       "id": "p2",
+       "x": -38.97114317029973,
+       "y": 22.500000000000014
+      },
+      {
+       "id": "p3",
+       "x": -38.97114317029975,
+       "y": -22.499999999999986
+      },
+      {
+       "id": "p4",
+       "x": -8.266365894244634e-15,
+       "y": -45
+      },
+      {
+       "id": "p5",
+       "x": 38.971143170299726,
+       "y": -22.50000000000002
+      },
+      {
+       "id": "p6",
+       "x": 38.97114317029974,
+       "y": 22.5
+      }
+     ],
+     "ents": [
+      {
+       "id": "hex0.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 45,
+       "construction": true
+      },
+      {
+       "id": "hex0.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "hex0.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "hex0.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "hex0.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "hex0.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "hex0.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c09mu",
+       "type": "onEntity",
+       "a": "p1",
+       "e1": "hex0.circle"
+      },
+      {
+       "id": "c1m4j",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "hex0.circle"
+      },
+      {
+       "id": "c2dmp",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "hex0.circle"
+      },
+      {
+       "id": "c3vkl",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "hex0.circle"
+      },
+      {
+       "id": "c4hns",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "hex0.circle"
+      },
+      {
+       "id": "c52qt",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "hex0.circle"
+      },
+      {
+       "id": "c6thc",
+       "type": "equal",
+       "e1": "hex0.0",
+       "e2": "hex0.1"
+      },
+      {
+       "id": "c74da",
+       "type": "equal",
+       "e1": "hex0.0",
+       "e2": "hex0.2"
+      },
+      {
+       "id": "c89ir",
+       "type": "equal",
+       "e1": "hex0.0",
+       "e2": "hex0.3"
+      },
+      {
+       "id": "c9iya",
+       "type": "equal",
+       "e1": "hex0.0",
+       "e2": "hex0.4"
+      },
+      {
+       "id": "c106vs",
+       "type": "equal",
+       "e1": "hex0.0",
+       "e2": "hex0.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "hex0",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 45,
+       "sides": 6,
+       "angle": 0
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f3b1q0",
+   "type": "plane",
+   "name": "TopPlane",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "#height",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f4ygmm",
+   "type": "sketch",
+   "name": "Crown",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f3b1q0"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 43.466662183008076,
+       "y": 11.646857029613432
+      },
+      {
+       "id": "p2",
+       "x": 11.646857029613443,
+       "y": 43.46666218300807
+      },
+      {
+       "id": "p3",
+       "x": -31.819805153394636,
+       "y": 31.81980515339464
+      },
+      {
+       "id": "p4",
+       "x": -43.466662183008076,
+       "y": -11.646857029613436
+      },
+      {
+       "id": "p5",
+       "x": -11.646857029613468,
+       "y": -43.46666218300806
+      },
+      {
+       "id": "p6",
+       "x": 31.81980515339463,
+       "y": -31.819805153394647
+      }
+     ],
+     "ents": [
+      {
+       "id": "hex1.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 45,
+       "construction": true
+      },
+      {
+       "id": "hex1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "hex1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "hex1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "hex1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "hex1.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "hex1.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0nuw",
+       "type": "onEntity",
+       "a": "p1",
+       "e1": "hex1.circle"
+      },
+      {
+       "id": "c1cwl",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "hex1.circle"
+      },
+      {
+       "id": "c2w4s",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "hex1.circle"
+      },
+      {
+       "id": "c36rh",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "hex1.circle"
+      },
+      {
+       "id": "c40fr",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "hex1.circle"
+      },
+      {
+       "id": "c5bjr",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "hex1.circle"
+      },
+      {
+       "id": "c6pu2",
+       "type": "equal",
+       "e1": "hex1.0",
+       "e2": "hex1.1"
+      },
+      {
+       "id": "c74io",
+       "type": "equal",
+       "e1": "hex1.0",
+       "e2": "hex1.2"
+      },
+      {
+       "id": "c8ovf",
+       "type": "equal",
+       "e1": "hex1.0",
+       "e2": "hex1.3"
+      },
+      {
+       "id": "c9etb",
+       "type": "equal",
+       "e1": "hex1.0",
+       "e2": "hex1.4"
+      },
+      {
+       "id": "c10zol",
+       "type": "equal",
+       "e1": "hex1.0",
+       "e2": "hex1.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "hex1",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 45,
+       "sides": 6,
+       "angle": 15
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "TopPlane"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f3b1q0\"}]"
+    }
+   }
+  },
+  {
+   "id": "f55ja1",
+   "type": "loft",
+   "name": "TwistBody",
+   "params": {
+    "profiles": [
+     {
+      "kind": "region",
+      "sketch": "f27kxx",
+      "pt": [
+       -7.105427357601002e-15,
+       -2.3684757858670005e-15
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f4ygmm",
+      "pt": [
+       -9.473903143468002e-15,
+       3.552713678800501e-15
+      ]
+     }
+    ],
+    "op": "new",
+    "targets": [],
+    "__sel": {
+     "profiles": [
+      {
+       "sketch": "Base"
+      },
+      {
+       "sketch": "Crown"
+      }
+     ]
+    },
+    "__selres": {
+     "profiles": "[{\"kind\":\"region\",\"sketch\":\"f27kxx\",\"pt\":[-7.105427357601002e-15,-2.3684757858670005e-15]},{\"kind\":\"region\",\"sketch\":\"f4ygmm\",\"pt\":[-9.473903143468002e-15,3.552713678800501e-15]}]"
+    }
+   }
+  },
+  {
+   "id": "f69q3l",
+   "type": "shell",
+   "name": "Shell",
+   "params": {
+    "faces": [
+     {
+      "kind": "face",
+      "part": "f55ja1",
+      "n": [
+       0,
+       0,
+       1
+      ],
+      "p": [
+       -6.871768951416016,
+       5.723570505777994,
+       90
+      ]
+     }
+    ],
+    "part": [],
+    "thickness": "1.6",
+    "__sel": {
+     "faces": [
+      {
+       "face": "top"
+      }
+     ]
+    },
+    "__selres": {
+     "faces": "[{\"kind\":\"face\",\"part\":\"f55ja1\",\"n\":[0,0,1],\"p\":[-6.871768951416016,5.723570505777994,90]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f55ja1": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "variable": 1,
+  "sketch": 2,
+  "plane": 1,
+  "loft": 1,
+  "shell": 1
+ }
+}
