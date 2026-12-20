@@ -1,0 +1,722 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Open-Frame Phone Stand",
+ "features": [
+  {
+   "id": "f1xzhb",
+   "type": "variable",
+   "name": "Variable 1",
+   "params": {
+    "vname": "width",
+    "value": "80"
+   }
+  },
+  {
+   "id": "f2oeuc",
+   "type": "sketch",
+   "name": "Profile",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "right"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 95,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 65,
+       "y": 85
+      },
+      {
+       "id": "p3",
+       "x": 57,
+       "y": 85
+      },
+      {
+       "id": "p4",
+       "x": 20,
+       "y": 5
+      },
+      {
+       "id": "p5",
+       "x": 6,
+       "y": 5
+      },
+      {
+       "id": "p6",
+       "x": 6,
+       "y": 16
+      },
+      {
+       "id": "p7",
+       "x": 0,
+       "y": 16
+      },
+      {
+       "id": "p8",
+       "x": 29,
+       "y": 10
+      },
+      {
+       "id": "p9",
+       "x": 84.5,
+       "y": 10
+      },
+      {
+       "id": "p10",
+       "x": 58.5,
+       "y": 74
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "O",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline1.6",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "polyline1.7",
+       "type": "line",
+       "p1": "p7",
+       "p2": "O",
+       "construction": false
+      },
+      {
+       "id": "polyline2.0",
+       "type": "line",
+       "p1": "p8",
+       "p2": "p9",
+       "construction": false
+      },
+      {
+       "id": "polyline2.1",
+       "type": "line",
+       "p1": "p9",
+       "p2": "p10",
+       "construction": false
+      },
+      {
+       "id": "polyline2.2",
+       "type": "line",
+       "p1": "p10",
+       "p2": "p8",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0u9i",
+       "type": "horizontal",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c1lh6",
+       "type": "horizontal",
+       "e1": "polyline1.2"
+      },
+      {
+       "id": "c2ij2",
+       "type": "horizontal",
+       "e1": "polyline1.4"
+      },
+      {
+       "id": "c3esk",
+       "type": "vertical",
+       "e1": "polyline1.5"
+      },
+      {
+       "id": "c4exc",
+       "type": "horizontal",
+       "e1": "polyline1.6"
+      },
+      {
+       "id": "c5foe",
+       "type": "vertical",
+       "e1": "polyline1.7"
+      },
+      {
+       "id": "c6u35",
+       "type": "horizontal",
+       "e1": "polyline2.0"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         95,
+         0
+        ],
+        [
+         65,
+         85
+        ],
+        [
+         57,
+         85
+        ],
+        [
+         20,
+         5
+        ],
+        [
+         6,
+         5
+        ],
+        [
+         6,
+         16
+        ],
+        [
+         0,
+         16
+        ]
+       ],
+       "closed": true
+      },
+      {
+       "type": "polyline",
+       "points": [
+        [
+         29,
+         10
+        ],
+        [
+         84.5,
+         10
+        ],
+        [
+         58.5,
+         74
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "right"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"right\"}]"
+    }
+   }
+  },
+  {
+   "id": "f3ga8t",
+   "type": "extrude",
+   "name": "Stand body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f2oeuc",
+      "pt": [
+       59.833333333333336,
+       3.3333333333333335
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "symmetric",
+    "depth": "#width",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Profile",
+      "region": 0
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f2oeuc\",\"pt\":[59.833333333333336,3.3333333333333335]}]"
+    }
+   }
+  },
+  {
+   "id": "f4v2f2",
+   "type": "plane",
+   "name": "Floor plane",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "5",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f5cdvv",
+   "type": "sketch",
+   "name": "Port slot",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f4v2f2"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -13,
+       "y": -1
+      },
+      {
+       "id": "p2",
+       "x": 13,
+       "y": -1
+      },
+      {
+       "id": "p3",
+       "x": 13,
+       "y": 7
+      },
+      {
+       "id": "p4",
+       "x": -13,
+       "y": 7
+      }
+     ],
+     "ents": [
+      {
+       "id": "rectangle1.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "rectangle1.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0irw",
+       "type": "horizontal",
+       "e1": "rectangle1.bottom"
+      },
+      {
+       "id": "c0os4",
+       "type": "vertical",
+       "e1": "rectangle1.right"
+      },
+      {
+       "id": "c0wsi",
+       "type": "horizontal",
+       "e1": "rectangle1.top"
+      },
+      {
+       "id": "c0003",
+       "type": "vertical",
+       "e1": "rectangle1.left"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "corner1": [
+        -13,
+        -1
+       ],
+       "corner2": [
+        13,
+        7
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "Floor plane"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f4v2f2\"}]"
+    }
+   }
+  },
+  {
+   "id": "f69u7w",
+   "type": "extrude",
+   "name": "Port slot cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f5cdvv",
+      "pt": [
+       -4.333333333333333,
+       4.333333333333333
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "14",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Port slot"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f5cdvv\",\"pt\":[-4.333333333333333,4.333333333333333]}]"
+    }
+   }
+  },
+  {
+   "id": "f797h2",
+   "type": "fillet",
+   "name": "Soften profile edges",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "part": "f3ga8t",
+      "a": [
+       -40,
+       29,
+       10
+      ],
+      "b": [
+       40,
+       29,
+       10
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3ga8t",
+      "a": [
+       -40,
+       84.5,
+       10
+      ],
+      "b": [
+       40,
+       84.5,
+       10
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3ga8t",
+      "a": [
+       -40,
+       58.5,
+       74
+      ],
+      "b": [
+       40,
+       58.5,
+       74
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3ga8t",
+      "a": [
+       40,
+       0,
+       0
+      ],
+      "b": [
+       -40,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3ga8t",
+      "a": [
+       40,
+       95,
+       0
+      ],
+      "b": [
+       -40,
+       95,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3ga8t",
+      "a": [
+       40,
+       65,
+       85
+      ],
+      "b": [
+       -40,
+       65,
+       85
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3ga8t",
+      "a": [
+       40,
+       57,
+       85
+      ],
+      "b": [
+       -40,
+       57,
+       85
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3ga8t",
+      "a": [
+       -40,
+       20,
+       5
+      ],
+      "b": [
+       40,
+       20,
+       5
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3ga8t",
+      "a": [
+       -13,
+       0,
+       5
+      ],
+      "b": [
+       13,
+       0,
+       5
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3ga8t",
+      "a": [
+       -40,
+       0,
+       16
+      ],
+      "b": [
+       -13,
+       0,
+       16
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3ga8t",
+      "a": [
+       40,
+       0,
+       16
+      ],
+      "b": [
+       13,
+       0,
+       16
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3ga8t",
+      "a": [
+       -40,
+       6,
+       16
+      ],
+      "b": [
+       -13,
+       6,
+       16
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3ga8t",
+      "a": [
+       40,
+       6,
+       16
+      ],
+      "b": [
+       13,
+       6,
+       16
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3ga8t",
+      "a": [
+       -40,
+       6,
+       5
+      ],
+      "b": [
+       -13,
+       6,
+       5
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3ga8t",
+      "a": [
+       40,
+       6,
+       5
+      ],
+      "b": [
+       13,
+       6,
+       5
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3ga8t",
+      "a": [
+       -13,
+       6,
+       5
+      ],
+      "b": [
+       13,
+       6,
+       5
+      ]
+     }
+    ],
+    "radius": "2",
+    "__sel": {
+     "edges": {
+      "parallel_to": "x"
+     }
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"part\":\"f3ga8t\",\"a\":[-40,29,10],\"b\":[40,29,10]},{\"kind\":\"edge\",\"part\":\"f3ga8t\",\"a\":[-40,84.5,10],\"b\":[40,84.5,10]},{\"kind\":\"edge\",\"part\":\"f3ga8t\",\"a\":[-40,58.5,74],\"b\":[40,58.5,74]},{\"kind\":\"edge\",\"part\":\"f3ga8t\",\"a\":[40,0,0],\"b\":[-40,0,0]},{\"kind\":\"edge\",\"part\":\"f3ga8t\",\"a\":[40,95,0],\"b\":[-40,95,0]},{\"kind\":\"edge\",\"part\":\"f3ga8t\",\"a\":[40,65,85],\"b\":[-40,65,85]},{\"kind\":\"edge\",\"part\":\"f3ga8t\",\"a\":[40,57,85],\"b\":[-40,57,85]},{\"kind\":\"edge\",\"part\":\"f3ga8t\",\"a\":[-40,20,5],\"b\":[40,20,5]},{\"kind\":\"edge\",\"part\":\"f3ga8t\",\"a\":[-13,0,5],\"b\":[13,0,5]},{\"kind\":\"edge\",\"part\":\"f3ga8t\",\"a\":[-40,0,16],\"b\":[-13,0,16]},{\"kind\":\"edge\",\"part\":\"f3ga8t\",\"a\":[40,0,16],\"b\":[13,0,16]},{\"kind\":\"edge\",\"part\":\"f3ga8t\",\"a\":[-40,6,16],\"b\":[-13,6,16]},{\"kind\":\"edge\",\"part\":\"f3ga8t\",\"a\":[40,6,16],\"b\":[13,6,16]},{\"kind\":\"edge\",\"part\":\"f3ga8t\",\"a\":[-40,6,5],\"b\":[-13,6,5]},{\"kind\":\"edge\",\"part\":\"f3ga8t\",\"a\":[40,6,5],\"b\":[13,6,5]},{\"kind\":\"edge\",\"part\":\"f3ga8t\",\"a\":[-13,6,5],\"b\":[13,6,5]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f3ga8t": {
+   "name": "Open-Frame Phone Stand",
+   "color": "#3f7d6e",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "variable": 1,
+  "sketch": 2,
+  "extrude": 2,
+  "plane": 1,
+  "fillet": 1
+ }
+}
