@@ -1,0 +1,365 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "cloud-desk-organizer",
+ "features": [
+  {
+   "id": "f3fka0",
+   "type": "variable",
+   "name": "Variable 3",
+   "params": {
+    "vname": "height",
+    "value": "85"
+   }
+  },
+  {
+   "id": "f2p66c",
+   "type": "variable",
+   "name": "Variable 2",
+   "params": {
+    "vname": "floor",
+    "value": "2"
+   }
+  },
+  {
+   "id": "f1ooe0",
+   "type": "variable",
+   "name": "Variable 1",
+   "params": {
+    "vname": "wall",
+    "value": "1.6"
+   }
+  },
+  {
+   "id": "f4ubkr",
+   "type": "primitive",
+   "name": "Lobe A",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "#height",
+    "r": "18",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "-34",
+    "y": "-2",
+    "z": "0",
+    "op": "new",
+    "targets": []
+   }
+  },
+  {
+   "id": "f5gxuk",
+   "type": "primitive",
+   "name": "Lobe B",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "#height",
+    "r": "24",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "-12",
+    "y": "8",
+    "z": "0",
+    "op": "add",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f4ubkr"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"f4ubkr\"}]"
+    }
+   }
+  },
+  {
+   "id": "f63q53",
+   "type": "primitive",
+   "name": "Lobe C",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "#height",
+    "r": "22",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "16",
+    "y": "10",
+    "z": "0",
+    "op": "add",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f4ubkr"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"f4ubkr\"}]"
+    }
+   }
+  },
+  {
+   "id": "f7s58u",
+   "type": "primitive",
+   "name": "Lobe D",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "#height",
+    "r": "18",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "38",
+    "y": "0",
+    "z": "0",
+    "op": "add",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f4ubkr"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"f4ubkr\"}]"
+    }
+   }
+  },
+  {
+   "id": "f8a5fk",
+   "type": "primitive",
+   "name": "Lobe E",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "#height",
+    "r": "20",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "2",
+    "y": "-4",
+    "z": "0",
+    "op": "add",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f4ubkr"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"f4ubkr\"}]"
+    }
+   }
+  },
+  {
+   "id": "f9ycsb",
+   "type": "primitive",
+   "name": "Cavity A",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "#height",
+    "r": "18 - #wall",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "-34",
+    "y": "-2",
+    "z": "#floor",
+    "op": "remove",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f4ubkr"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"f4ubkr\"}]"
+    }
+   }
+  },
+  {
+   "id": "fam1f9",
+   "type": "primitive",
+   "name": "Cavity B",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "#height",
+    "r": "24 - #wall",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "-12",
+    "y": "8",
+    "z": "#floor",
+    "op": "remove",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f4ubkr"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"f4ubkr\"}]"
+    }
+   }
+  },
+  {
+   "id": "fbe2vp",
+   "type": "primitive",
+   "name": "Cavity C",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "#height",
+    "r": "22 - #wall",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "16",
+    "y": "10",
+    "z": "#floor",
+    "op": "remove",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f4ubkr"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"f4ubkr\"}]"
+    }
+   }
+  },
+  {
+   "id": "fcbibg",
+   "type": "primitive",
+   "name": "Cavity D",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "#height",
+    "r": "18 - #wall",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "38",
+    "y": "0",
+    "z": "#floor",
+    "op": "remove",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f4ubkr"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"f4ubkr\"}]"
+    }
+   }
+  },
+  {
+   "id": "fd7qnn",
+   "type": "primitive",
+   "name": "Cavity E",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "#height",
+    "r": "20 - #wall",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "2",
+    "y": "-4",
+    "z": "#floor",
+    "op": "remove",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f4ubkr"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"f4ubkr\"}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f4ubkr": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "variable": 3,
+  "primitive": 10
+ }
+}
