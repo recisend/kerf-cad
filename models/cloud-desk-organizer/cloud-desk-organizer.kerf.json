@@ -1,0 +1,566 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "cloud-desk-organizer",
+ "features": [
+  {
+   "id": "fhakza",
+   "type": "sketch",
+   "name": "Cloud outline",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -27.8756,
+       "y": -28
+      },
+      {
+       "id": "p2",
+       "x": 42.8348,
+       "y": -28
+      },
+      {
+       "id": "p3",
+       "x": 52.000028199730814,
+       "y": -8.00000208144676
+      },
+      {
+       "id": "p4",
+       "x": 55.4065,
+       "y": 13.7347
+      },
+      {
+       "id": "p5",
+       "x": 27.99996912407763,
+       "y": 7.9998621723957
+      },
+      {
+       "id": "p6",
+       "x": 14.5313,
+       "y": 32.5478
+      },
+      {
+       "id": "p7",
+       "x": -10.00003809368688,
+       "y": 11.999899363227133
+      },
+      {
+       "id": "p8",
+       "x": -40.7112,
+       "y": 20.9903
+      },
+      {
+       "id": "p9",
+       "x": -39.99999153814169,
+       "y": -4.9999934538464075
+      }
+     ],
+     "ents": [
+      {
+       "id": "bot",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "arcD",
+       "type": "arc",
+       "c": "p3",
+       "p1": "p2",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "arcC",
+       "type": "arc",
+       "c": "p5",
+       "p1": "p4",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "arcB",
+       "type": "arc",
+       "c": "p7",
+       "p1": "p6",
+       "p2": "p8",
+       "construction": false
+      },
+      {
+       "id": "arcA",
+       "type": "arc",
+       "c": "p9",
+       "p1": "p8",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "line",
+       "id": "bot",
+       "from": [
+        -27.8756,
+        -28
+       ],
+       "to": [
+        42.8348,
+        -28
+       ]
+      },
+      {
+       "type": "arc",
+       "id": "arcD",
+       "start": [
+        42.8348,
+        -28
+       ],
+       "end": [
+        55.4065,
+        13.7347
+       ],
+       "mid": [
+        73.0651,
+        -14.3454
+       ]
+      },
+      {
+       "type": "arc",
+       "id": "arcC",
+       "start": [
+        55.4065,
+        13.7347
+       ],
+       "end": [
+        14.5313,
+        32.5478
+       ],
+       "mid": [
+        39.7068,
+        33.4352
+       ]
+      },
+      {
+       "type": "arc",
+       "id": "arcB",
+       "start": [
+        14.5313,
+        32.5478
+       ],
+       "end": [
+        -40.7112,
+        20.9903
+       ],
+       "mid": [
+        -16.553,
+        43.3218
+       ]
+      },
+      {
+       "type": "arc",
+       "id": "arcA",
+       "start": [
+        -40.7112,
+        20.9903
+       ],
+       "end": [
+        -27.8756,
+        -28
+       ],
+       "mid": [
+        -65.1511,
+        -11.5896
+       ]
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "fio6fe",
+   "type": "extrude",
+   "name": "Cloud body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fhakza",
+      "pt": [
+       11.602220220941774,
+       -5.903445913513695
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "90",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Cloud outline"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fhakza\",\"pt\":[11.602220220941774,-5.903445913513695]}]"
+    }
+   }
+  },
+  {
+   "id": "fjq695",
+   "type": "sketch",
+   "name": "Pen holes",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "fio6fe",
+      "n": [
+       0,
+       0,
+       1
+      ],
+      "p": [
+       11.602219899495442,
+       -5.903446197509766,
+       90
+      ]
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -40,
+       "y": -5
+      },
+      {
+       "id": "p2",
+       "x": -10,
+       "y": 12
+      },
+      {
+       "id": "p3",
+       "x": 28,
+       "y": 8
+      },
+      {
+       "id": "p4",
+       "x": 52,
+       "y": -8
+      }
+     ],
+     "ents": [
+      {
+       "id": "h1",
+       "type": "circle",
+       "c": "p1",
+       "r": 9,
+       "construction": false
+      },
+      {
+       "id": "h2",
+       "type": "circle",
+       "c": "p2",
+       "r": 9,
+       "construction": false
+      },
+      {
+       "id": "h3",
+       "type": "circle",
+       "c": "p3",
+       "r": 9,
+       "construction": false
+      },
+      {
+       "id": "h4",
+       "type": "circle",
+       "c": "p4",
+       "r": 8,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "id": "h1",
+       "center": [
+        -40,
+        -5
+       ],
+       "diameter": 18
+      },
+      {
+       "type": "circle",
+       "id": "h2",
+       "center": [
+        -10,
+        12
+       ],
+       "diameter": 18
+      },
+      {
+       "type": "circle",
+       "id": "h3",
+       "center": [
+        28,
+        8
+       ],
+       "diameter": 18
+      },
+      {
+       "type": "circle",
+       "id": "h4",
+       "center": [
+        52,
+        -8
+       ],
+       "diameter": 16
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": {
+      "face": "top"
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"fio6fe\",\"n\":[0,0,1],\"p\":[11.602219899495442,-5.903446197509766,90]}]"
+    }
+   }
+  },
+  {
+   "id": "fksiuu",
+   "type": "sketch",
+   "name": "Card slot",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "fio6fe",
+      "n": [
+       0,
+       0,
+       1
+      ],
+      "p": [
+       11.602219899495442,
+       -5.903446197509766,
+       90
+      ]
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 0,
+       "y": -22
+      },
+      {
+       "id": "p2",
+       "x": 38,
+       "y": -22
+      },
+      {
+       "id": "p3",
+       "x": 38,
+       "y": -10
+      },
+      {
+       "id": "p4",
+       "x": 0,
+       "y": -10
+      }
+     ],
+     "ents": [
+      {
+       "id": "s.bottom",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "s.right",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "s.top",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "s.left",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "rectangle",
+       "id": "s",
+       "corner1": [
+        0,
+        -22
+       ],
+       "corner2": [
+        38,
+        -10
+       ]
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": {
+      "face": "top"
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"fio6fe\",\"n\":[0,0,1],\"p\":[11.602219899495442,-5.903446197509766,90]}]"
+    }
+   }
+  },
+  {
+   "id": "fl7znf",
+   "type": "extrude",
+   "name": "Cut pen holes",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fjq695",
+      "pt": [
+       -41.6231325191928,
+       -5.370469405576201
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "fjq695",
+      "pt": [
+       -11.623132519192799,
+       11.629530594423798
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "fjq695",
+      "pt": [
+       26.376867480807203,
+       7.629530594423799
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "fjq695",
+      "pt": [
+       51.31338144603351,
+       -7.63963478350264
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "87.6",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Pen holes",
+      "region": "all"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fjq695\",\"pt\":[-41.6231325191928,-5.370469405576201]},{\"kind\":\"region\",\"sketch\":\"fjq695\",\"pt\":[-11.623132519192799,11.629530594423798]},{\"kind\":\"region\",\"sketch\":\"fjq695\",\"pt\":[26.376867480807203,7.629530594423799]},{\"kind\":\"region\",\"sketch\":\"fjq695\",\"pt\":[51.31338144603351,-7.63963478350264]}]"
+    }
+   }
+  },
+  {
+   "id": "fmsbt1",
+   "type": "extrude",
+   "name": "Cut card slot",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fksiuu",
+      "pt": [
+       12.666666666666666,
+       -14
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "60",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Card slot"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fksiuu\",\"pt\":[12.666666666666666,-14]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "fio6fe": {
+   "name": "Cloud Desk Organizer",
+   "color": "#f2f5f9",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 3,
+  "extrude": 3
+ }
+}
