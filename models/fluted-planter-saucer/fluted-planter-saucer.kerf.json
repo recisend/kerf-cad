@@ -1,0 +1,741 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Fluted Planter and Saucer",
+ "features": [
+  {
+   "id": "f7lkel",
+   "type": "sketch",
+   "name": "BodySk",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [],
+     "ents": [
+      {
+       "id": "circle1",
+       "type": "circle",
+       "c": "O",
+       "r": 45,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 45
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "fadfpn",
+   "type": "plane",
+   "name": "P3",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "3",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "fe73hu",
+   "type": "sketch",
+   "name": "ProfileSk",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "front"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 43.5,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 45,
+       "y": 1.5
+      },
+      {
+       "id": "p3",
+       "x": 45,
+       "y": 80
+      },
+      {
+       "id": "p4",
+       "x": 0,
+       "y": 80
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "O",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p4",
+       "p2": "O",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         43.5,
+         0
+        ],
+        [
+         45,
+         1.5
+        ],
+        [
+         45,
+         80
+        ],
+        [
+         0,
+         80
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "front"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"front\"}]"
+    }
+   }
+  },
+  {
+   "id": "ffspu4",
+   "type": "revolve",
+   "name": "Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fe73hu",
+      "pt": [
+       15,
+       53.333333333333336
+      ]
+     }
+    ],
+    "op": "new",
+    "axisSel": "Z",
+    "axis": [],
+    "revType": "full",
+    "angle": "180",
+    "flip": false,
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "ProfileSk"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fe73hu\",\"pt\":[15,53.333333333333336]}]"
+    }
+   }
+  },
+  {
+   "id": "fgwe1c",
+   "type": "sketch",
+   "name": "PocketSk",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "fadfpn"
+     }
+    ],
+    "data": {
+     "pts": [],
+     "ents": [
+      {
+       "id": "circle1",
+       "type": "circle",
+       "c": "O",
+       "r": 42,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 42
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "P3"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"fadfpn\"}]"
+    }
+   }
+  },
+  {
+   "id": "fhe4xk",
+   "type": "sketch",
+   "name": "DrainSk",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [],
+     "ents": [
+      {
+       "id": "circle1",
+       "type": "circle",
+       "c": "O",
+       "r": 4,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 4
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "fidh7g",
+   "type": "sketch",
+   "name": "FluteSk",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 46.8,
+       "y": 0
+      }
+     ],
+     "ents": [
+      {
+       "id": "circle1",
+       "type": "circle",
+       "c": "p1",
+       "r": 3,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "center": [
+        46.8,
+        0
+       ],
+       "radius": 3
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "fjwv5a",
+   "type": "extrude",
+   "name": "Pocket",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fgwe1c",
+      "pt": [
+       4.788282006559361,
+       -8.29354771632867
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "80",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "ffspu4"
+     }
+    ],
+    "__sel": {
+     "entities": {
+      "sketch": "PocketSk"
+     },
+     "targets": [
+      "Part 2"
+     ]
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fgwe1c\",\"pt\":[4.788282006559361,-8.29354771632867]}]",
+     "targets": "[{\"kind\":\"part\",\"id\":\"ffspu4\"}]"
+    }
+   }
+  },
+  {
+   "id": "fkzo42",
+   "type": "extrude",
+   "name": "Drain",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fhe4xk",
+      "pt": [
+       0.40648765236145495,
+       -0.711202061784074
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "4",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "ffspu4"
+     }
+    ],
+    "__sel": {
+     "entities": {
+      "sketch": "DrainSk"
+     },
+     "targets": [
+      "Part 2"
+     ]
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fhe4xk\",\"pt\":[0.40648765236145495,-0.711202061784074]}]",
+     "targets": "[{\"kind\":\"part\",\"id\":\"ffspu4\"}]"
+    }
+   }
+  },
+  {
+   "id": "fl6j8p",
+   "type": "extrude",
+   "name": "Flute",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fidh7g",
+      "pt": [
+       46.417316567634906,
+       -0.923879532511287
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "80",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "ffspu4"
+     }
+    ],
+    "__sel": {
+     "entities": {
+      "sketch": "FluteSk"
+     },
+     "targets": [
+      "Part 2"
+     ]
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fidh7g\",\"pt\":[46.417316567634906,-0.923879532511287]}]",
+     "targets": "[{\"kind\":\"part\",\"id\":\"ffspu4\"}]"
+    }
+   }
+  },
+  {
+   "id": "fm2g80",
+   "type": "cpattern",
+   "name": "FlutePattern",
+   "params": {
+    "mode": "feature",
+    "parts": [],
+    "features": [
+     {
+      "kind": "feature",
+      "id": "fl6j8p"
+     }
+    ],
+    "axisSel": "Z",
+    "axis": [],
+    "angle": "360",
+    "count": "24",
+    "equal": true,
+    "flip": false,
+    "merge": false,
+    "__sel": {
+     "features": "Flute"
+    },
+    "__selres": {
+     "features": "[{\"kind\":\"feature\",\"id\":\"fl6j8p\"}]"
+    }
+   }
+  },
+  {
+   "id": "fn1tna",
+   "type": "plane",
+   "name": "P2",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "2",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "fo8wvg",
+   "type": "sketch",
+   "name": "SaucerSk",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 110,
+       "y": 0
+      }
+     ],
+     "ents": [
+      {
+       "id": "circle1",
+       "type": "circle",
+       "c": "p1",
+       "r": 50,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "center": [
+        110,
+        0
+       ],
+       "radius": 50
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "fpsn4o",
+   "type": "extrude",
+   "name": "Saucer",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fo8wvg",
+      "pt": [
+       115.7003357220945,
+       -9.87327109086746
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "12",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "SaucerSk"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fo8wvg\",\"pt\":[115.7003357220945,-9.87327109086746]}]"
+    }
+   }
+  },
+  {
+   "id": "fqeaos",
+   "type": "sketch",
+   "name": "SaucerRecessSk",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "fn1tna"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 110,
+       "y": 0
+      }
+     ],
+     "ents": [
+      {
+       "id": "circle1",
+       "type": "circle",
+       "c": "p1",
+       "r": 47.5,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "center": [
+        110,
+        0
+       ],
+       "radius": 47.5
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "P2"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"fn1tna\"}]"
+    }
+   }
+  },
+  {
+   "id": "frb6mm",
+   "type": "extrude",
+   "name": "SaucerRecess",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fqeaos",
+      "pt": [
+       115.41531893598976,
+       -9.379607536324087
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "12",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "fpsn4o"
+     }
+    ],
+    "__sel": {
+     "entities": {
+      "sketch": "SaucerRecessSk"
+     },
+     "targets": [
+      "Part 3"
+     ]
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fqeaos\",\"pt\":[115.41531893598976,-9.379607536324087]}]",
+     "targets": "[{\"kind\":\"part\",\"id\":\"fpsn4o\"}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f8f39v": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  },
+  "ffspu4": {
+   "name": "Part 2",
+   "color": "#c7a76a",
+   "material": "aluminum",
+   "hidden": false
+  },
+  "fpsn4o": {
+   "name": "Part 3",
+   "color": "#7f9fb8",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 7,
+  "extrude": 6,
+  "plane": 2,
+  "revolve": 1,
+  "cpattern": 1
+ }
+}
