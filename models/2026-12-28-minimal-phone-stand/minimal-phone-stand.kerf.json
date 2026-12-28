@@ -1,0 +1,712 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Minimal Phone Stand",
+ "features": [
+  {
+   "id": "f1nijq",
+   "type": "sketch",
+   "name": "Profile",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "front"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 100,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 62,
+       "y": 84
+      },
+      {
+       "id": "p3",
+       "x": 52,
+       "y": 84
+      },
+      {
+       "id": "p4",
+       "x": 20,
+       "y": 6
+      },
+      {
+       "id": "p5",
+       "x": 8,
+       "y": 6
+      },
+      {
+       "id": "p6",
+       "x": 8,
+       "y": 16
+      },
+      {
+       "id": "p7",
+       "x": 0,
+       "y": 16
+      },
+      {
+       "id": "p8",
+       "x": 36,
+       "y": 12
+      },
+      {
+       "id": "p9",
+       "x": 86,
+       "y": 12
+      },
+      {
+       "id": "p10",
+       "x": 60,
+       "y": 62
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "O",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline1.6",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "polyline1.7",
+       "type": "line",
+       "p1": "p7",
+       "p2": "O",
+       "construction": false
+      },
+      {
+       "id": "polyline2.0",
+       "type": "line",
+       "p1": "p8",
+       "p2": "p9",
+       "construction": false
+      },
+      {
+       "id": "polyline2.1",
+       "type": "line",
+       "p1": "p9",
+       "p2": "p10",
+       "construction": false
+      },
+      {
+       "id": "polyline2.2",
+       "type": "line",
+       "p1": "p10",
+       "p2": "p8",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c02ya",
+       "type": "horizontal",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c1p88",
+       "type": "horizontal",
+       "e1": "polyline1.2"
+      },
+      {
+       "id": "c2zrz",
+       "type": "horizontal",
+       "e1": "polyline1.4"
+      },
+      {
+       "id": "c3obv",
+       "type": "vertical",
+       "e1": "polyline1.5"
+      },
+      {
+       "id": "c461n",
+       "type": "horizontal",
+       "e1": "polyline1.6"
+      },
+      {
+       "id": "c5v85",
+       "type": "vertical",
+       "e1": "polyline1.7"
+      },
+      {
+       "id": "c6n9p",
+       "type": "horizontal",
+       "e1": "polyline2.0"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         100,
+         0
+        ],
+        [
+         62,
+         84
+        ],
+        [
+         52,
+         84
+        ],
+        [
+         20,
+         6
+        ],
+        [
+         8,
+         6
+        ],
+        [
+         8,
+         16
+        ],
+        [
+         0,
+         16
+        ]
+       ],
+       "closed": true
+      },
+      {
+       "type": "polyline",
+       "points": [
+        [
+         36,
+         12
+        ],
+        [
+         86,
+         12
+        ],
+        [
+         60,
+         62
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "front"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"front\"}]"
+    }
+   }
+  },
+  {
+   "id": "f2yxdm",
+   "type": "extrude",
+   "name": "Stand Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f1nijq",
+      "pt": [
+       44,
+       50.666666666666664
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "symmetric",
+    "depth": "76",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Profile",
+      "region": 0
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f1nijq\",\"pt\":[44,50.666666666666664]}]"
+    }
+   }
+  },
+  {
+   "id": "f3h62a",
+   "type": "sketch",
+   "name": "Cable Slot",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 14,
+       "y": -12
+      },
+      {
+       "id": "p2",
+       "x": 14,
+       "y": 12
+      },
+      {
+       "id": "p3",
+       "x": 9,
+       "y": -12
+      },
+      {
+       "id": "p4",
+       "x": 9,
+       "y": 12
+      },
+      {
+       "id": "p5",
+       "x": 19,
+       "y": 12
+      },
+      {
+       "id": "p6",
+       "x": 19,
+       "y": -12
+      }
+     ],
+     "ents": [
+      {
+       "id": "slot1.line1",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "slot1.arc2",
+       "type": "arc",
+       "c": "p2",
+       "p1": "p5",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "slot1.line2",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "slot1.arc1",
+       "type": "arc",
+       "c": "p1",
+       "p1": "p3",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "slot1.axis",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": true
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0lcr",
+       "type": "tangent",
+       "e1": "slot1.line1",
+       "e2": "slot1.arc1"
+      },
+      {
+       "id": "c1mhr",
+       "type": "tangent",
+       "e1": "slot1.line1",
+       "e2": "slot1.arc2"
+      },
+      {
+       "id": "c22my",
+       "type": "tangent",
+       "e1": "slot1.line2",
+       "e2": "slot1.arc1"
+      },
+      {
+       "id": "c3ita",
+       "type": "tangent",
+       "e1": "slot1.line2",
+       "e2": "slot1.arc2"
+      },
+      {
+       "id": "c48z8",
+       "type": "equal",
+       "e1": "slot1.arc1",
+       "e2": "slot1.arc2"
+      },
+      {
+       "id": "c44rh",
+       "type": "parallel",
+       "e1": "slot1.line1",
+       "e2": "slot1.axis"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "slot",
+       "radius": 5,
+       "center1": [
+        14,
+        -12
+       ],
+       "center2": [
+        14,
+        12
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f4i57r",
+   "type": "extrude",
+   "name": "Cable Slot Cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f3h62a",
+      "pt": [
+       13.727511473236477,
+       3.771467334470883
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "through",
+    "depth": "20",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Cable Slot"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f3h62a\",\"pt\":[13.727511473236477,3.771467334470883]}]"
+    }
+   }
+  },
+  {
+   "id": "f54jbn",
+   "type": "fillet",
+   "name": "Round Edges",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "part": "f2yxdm",
+      "a": [
+       36,
+       38,
+       12
+      ],
+      "b": [
+       36,
+       -38,
+       12
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2yxdm",
+      "a": [
+       86,
+       38,
+       12
+      ],
+      "b": [
+       86,
+       -38,
+       12
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2yxdm",
+      "a": [
+       60,
+       38,
+       62
+      ],
+      "b": [
+       60,
+       -38,
+       62
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2yxdm",
+      "a": [
+       0,
+       -38,
+       16
+      ],
+      "b": [
+       0,
+       38,
+       16
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2yxdm",
+      "a": [
+       8,
+       38,
+       16
+      ],
+      "b": [
+       8,
+       -38,
+       16
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2yxdm",
+      "a": [
+       8,
+       -38,
+       6
+      ],
+      "b": [
+       8,
+       38,
+       6
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2yxdm",
+      "a": [
+       0,
+       -38,
+       0
+      ],
+      "b": [
+       0,
+       38,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2yxdm",
+      "a": [
+       52,
+       -38,
+       84
+      ],
+      "b": [
+       52,
+       38,
+       84
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2yxdm",
+      "a": [
+       62,
+       38,
+       84
+      ],
+      "b": [
+       62,
+       -38,
+       84
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2yxdm",
+      "a": [
+       100,
+       -38,
+       0
+      ],
+      "b": [
+       100,
+       38,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2yxdm",
+      "a": [
+       20,
+       38,
+       6
+      ],
+      "b": [
+       20,
+       -38,
+       6
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2yxdm",
+      "a": [
+       19,
+       -12,
+       0
+      ],
+      "b": [
+       19,
+       12,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2yxdm",
+      "a": [
+       9,
+       12,
+       0
+      ],
+      "b": [
+       9,
+       -12,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2yxdm",
+      "a": [
+       9,
+       12,
+       6
+      ],
+      "b": [
+       9,
+       -12,
+       6
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2yxdm",
+      "a": [
+       19,
+       12,
+       6
+      ],
+      "b": [
+       19,
+       -12,
+       6
+      ]
+     }
+    ],
+    "radius": "2",
+    "__sel": {
+     "edges": {
+      "parallel_to": "y"
+     }
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"part\":\"f2yxdm\",\"a\":[36,38,12],\"b\":[36,-38,12]},{\"kind\":\"edge\",\"part\":\"f2yxdm\",\"a\":[86,38,12],\"b\":[86,-38,12]},{\"kind\":\"edge\",\"part\":\"f2yxdm\",\"a\":[60,38,62],\"b\":[60,-38,62]},{\"kind\":\"edge\",\"part\":\"f2yxdm\",\"a\":[0,-38,16],\"b\":[0,38,16]},{\"kind\":\"edge\",\"part\":\"f2yxdm\",\"a\":[8,38,16],\"b\":[8,-38,16]},{\"kind\":\"edge\",\"part\":\"f2yxdm\",\"a\":[8,-38,6],\"b\":[8,38,6]},{\"kind\":\"edge\",\"part\":\"f2yxdm\",\"a\":[0,-38,0],\"b\":[0,38,0]},{\"kind\":\"edge\",\"part\":\"f2yxdm\",\"a\":[52,-38,84],\"b\":[52,38,84]},{\"kind\":\"edge\",\"part\":\"f2yxdm\",\"a\":[62,38,84],\"b\":[62,-38,84]},{\"kind\":\"edge\",\"part\":\"f2yxdm\",\"a\":[100,-38,0],\"b\":[100,38,0]},{\"kind\":\"edge\",\"part\":\"f2yxdm\",\"a\":[20,38,6],\"b\":[20,-38,6]},{\"kind\":\"edge\",\"part\":\"f2yxdm\",\"a\":[19,-12,0],\"b\":[19,12,0]},{\"kind\":\"edge\",\"part\":\"f2yxdm\",\"a\":[9,12,0],\"b\":[9,-12,0]},{\"kind\":\"edge\",\"part\":\"f2yxdm\",\"a\":[9,12,6],\"b\":[9,-12,6]},{\"kind\":\"edge\",\"part\":\"f2yxdm\",\"a\":[19,12,6],\"b\":[19,-12,6]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f2yxdm": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 2,
+  "extrude": 2,
+  "fillet": 1
+ }
+}
