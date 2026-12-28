@@ -1,0 +1,1069 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Hex Facet Planter",
+ "features": [
+  {
+   "id": "f1n5po",
+   "type": "variable",
+   "name": "Variable 1",
+   "params": {
+    "vname": "wall",
+    "value": "1.6"
+   }
+  },
+  {
+   "id": "f2qtli",
+   "type": "sketch",
+   "name": "Base Hex",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 1.83697019872103e-15,
+       "y": 30
+      },
+      {
+       "id": "p2",
+       "x": -25.980762113533153,
+       "y": 15.00000000000001
+      },
+      {
+       "id": "p3",
+       "x": -25.980762113533164,
+       "y": -14.999999999999991
+      },
+      {
+       "id": "p4",
+       "x": -5.510910596163089e-15,
+       "y": -30
+      },
+      {
+       "id": "p5",
+       "x": 25.980762113533153,
+       "y": -15.000000000000014
+      },
+      {
+       "id": "p6",
+       "x": 25.980762113533157,
+       "y": 15
+      }
+     ],
+     "ents": [
+      {
+       "id": "hex.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 30,
+       "construction": true
+      },
+      {
+       "id": "hex.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "hex.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "hex.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "hex.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "hex.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "hex.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c040p",
+       "type": "onEntity",
+       "a": "p1",
+       "e1": "hex.circle"
+      },
+      {
+       "id": "c1m4z",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "hex.circle"
+      },
+      {
+       "id": "c2ozp",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "hex.circle"
+      },
+      {
+       "id": "c3apz",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "hex.circle"
+      },
+      {
+       "id": "c47im",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "hex.circle"
+      },
+      {
+       "id": "c5vje",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "hex.circle"
+      },
+      {
+       "id": "c6ruo",
+       "type": "equal",
+       "e1": "hex.0",
+       "e2": "hex.1"
+      },
+      {
+       "id": "c7pq5",
+       "type": "equal",
+       "e1": "hex.0",
+       "e2": "hex.2"
+      },
+      {
+       "id": "c8c9u",
+       "type": "equal",
+       "e1": "hex.0",
+       "e2": "hex.3"
+      },
+      {
+       "id": "c9bj1",
+       "type": "equal",
+       "e1": "hex.0",
+       "e2": "hex.4"
+      },
+      {
+       "id": "c10kul",
+       "type": "equal",
+       "e1": "hex.0",
+       "e2": "hex.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "hex",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 30,
+       "sides": 6,
+       "angle": 0
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f351ep",
+   "type": "plane",
+   "name": "Top Plane",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "70",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f45cu1",
+   "type": "sketch",
+   "name": "Rim Hex",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f351ep"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 2.5717582782094417e-15,
+       "y": 42
+      },
+      {
+       "id": "p2",
+       "x": -36.37306695894642,
+       "y": 21.000000000000014
+      },
+      {
+       "id": "p3",
+       "x": -36.37306695894643,
+       "y": -20.99999999999999
+      },
+      {
+       "id": "p4",
+       "x": -7.715274834628325e-15,
+       "y": -42
+      },
+      {
+       "id": "p5",
+       "x": 36.37306695894641,
+       "y": -21.000000000000018
+      },
+      {
+       "id": "p6",
+       "x": 36.373066958946424,
+       "y": 21
+      }
+     ],
+     "ents": [
+      {
+       "id": "hex2.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 42,
+       "construction": true
+      },
+      {
+       "id": "hex2.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "hex2.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "hex2.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "hex2.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "hex2.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "hex2.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0lig",
+       "type": "onEntity",
+       "a": "p1",
+       "e1": "hex2.circle"
+      },
+      {
+       "id": "c173r",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "hex2.circle"
+      },
+      {
+       "id": "c2st5",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "hex2.circle"
+      },
+      {
+       "id": "c3czi",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "hex2.circle"
+      },
+      {
+       "id": "c4j9b",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "hex2.circle"
+      },
+      {
+       "id": "c5lub",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "hex2.circle"
+      },
+      {
+       "id": "c6ak4",
+       "type": "equal",
+       "e1": "hex2.0",
+       "e2": "hex2.1"
+      },
+      {
+       "id": "c7nrc",
+       "type": "equal",
+       "e1": "hex2.0",
+       "e2": "hex2.2"
+      },
+      {
+       "id": "c8cg8",
+       "type": "equal",
+       "e1": "hex2.0",
+       "e2": "hex2.3"
+      },
+      {
+       "id": "c9ibd",
+       "type": "equal",
+       "e1": "hex2.0",
+       "e2": "hex2.4"
+      },
+      {
+       "id": "c10h6g",
+       "type": "equal",
+       "e1": "hex2.0",
+       "e2": "hex2.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "hex2",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 42,
+       "sides": 6,
+       "angle": 0
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "Top Plane"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f351ep\"}]"
+    }
+   }
+  },
+  {
+   "id": "f5fmdy",
+   "type": "loft",
+   "name": "Planter Body",
+   "params": {
+    "profiles": [
+     {
+      "kind": "region",
+      "sketch": "f2qtli",
+      "pt": [
+       -2.3684757858670005e-15,
+       -1.7763568394002505e-15
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f45cu1",
+      "pt": [
+       -7.105427357601002e-15,
+       -2.3684757858670005e-15
+      ]
+     }
+    ],
+    "op": "new",
+    "targets": [],
+    "__sel": {
+     "profiles": [
+      {
+       "sketch": "Base Hex"
+      },
+      {
+       "sketch": "Rim Hex"
+      }
+     ]
+    },
+    "__selres": {
+     "profiles": "[{\"kind\":\"region\",\"sketch\":\"f2qtli\",\"pt\":[-2.3684757858670005e-15,-1.7763568394002505e-15]},{\"kind\":\"region\",\"sketch\":\"f45cu1\",\"pt\":[-7.105427357601002e-15,-2.3684757858670005e-15]}]"
+    }
+   }
+  },
+  {
+   "id": "f6mjhj",
+   "type": "shell",
+   "name": "Hollow",
+   "params": {
+    "faces": [
+     {
+      "kind": "face",
+      "part": "f5fmdy",
+      "n": [
+       0,
+       0,
+       1
+      ],
+      "p": [
+       -0.7577722072601318,
+       12.6875,
+       70
+      ]
+     }
+    ],
+    "part": [],
+    "thickness": "#wall",
+    "__sel": {
+     "faces": [
+      {
+       "face": "top"
+      }
+     ]
+    },
+    "__selres": {
+     "faces": "[{\"kind\":\"face\",\"part\":\"f5fmdy\",\"n\":[0,0,1],\"p\":[-0.7577722072601318,12.6875,70]}]"
+    }
+   }
+  },
+  {
+   "id": "f7z1ja",
+   "type": "sketch",
+   "name": "Drain",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [],
+     "ents": [
+      {
+       "id": "circle1",
+       "type": "circle",
+       "c": "O",
+       "r": 3,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "center": [
+        0,
+        0
+       ],
+       "diameter": 6
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f8ike4",
+   "type": "extrude",
+   "name": "Drain Hole",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f7z1ja",
+      "pt": [
+       0.3826834323650896,
+       0.9238795325112862
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "5",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Drain"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f7z1ja\",\"pt\":[0.3826834323650896,0.9238795325112862]}]"
+    }
+   }
+  },
+  {
+   "id": "f9jur8",
+   "type": "sketch",
+   "name": "Saucer Outer",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 95,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 95,
+       "y": 35
+      },
+      {
+       "id": "p3",
+       "x": 64.68911086754466,
+       "y": 17.50000000000001
+      },
+      {
+       "id": "p4",
+       "x": 64.68911086754464,
+       "y": -17.49999999999999
+      },
+      {
+       "id": "p5",
+       "x": 95,
+       "y": -35
+      },
+      {
+       "id": "p6",
+       "x": 125.31088913245534,
+       "y": -17.500000000000014
+      },
+      {
+       "id": "p7",
+       "x": 125.31088913245534,
+       "y": 17.5
+      }
+     ],
+     "ents": [
+      {
+       "id": "so.circle",
+       "type": "circle",
+       "c": "p1",
+       "r": 35,
+       "construction": true
+      },
+      {
+       "id": "so.0",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "so.1",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "so.2",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "so.3",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "so.4",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "so.5",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p2",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0bdu",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "so.circle"
+      },
+      {
+       "id": "c139k",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "so.circle"
+      },
+      {
+       "id": "c2cxb",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "so.circle"
+      },
+      {
+       "id": "c3uom",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "so.circle"
+      },
+      {
+       "id": "c4b1t",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "so.circle"
+      },
+      {
+       "id": "c5ssb",
+       "type": "onEntity",
+       "a": "p7",
+       "e1": "so.circle"
+      },
+      {
+       "id": "c689d",
+       "type": "equal",
+       "e1": "so.0",
+       "e2": "so.1"
+      },
+      {
+       "id": "c7qcp",
+       "type": "equal",
+       "e1": "so.0",
+       "e2": "so.2"
+      },
+      {
+       "id": "c8fhm",
+       "type": "equal",
+       "e1": "so.0",
+       "e2": "so.3"
+      },
+      {
+       "id": "c9dfu",
+       "type": "equal",
+       "e1": "so.0",
+       "e2": "so.4"
+      },
+      {
+       "id": "c10nee",
+       "type": "equal",
+       "e1": "so.0",
+       "e2": "so.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "so",
+       "center": [
+        95,
+        0
+       ],
+       "radius": 35,
+       "sides": 6,
+       "angle": 0
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "faqoex",
+   "type": "plane",
+   "name": "Saucer Floor Plane",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "2",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "fb01ve",
+   "type": "extrude",
+   "name": "Saucer Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f9jur8",
+      "pt": [
+       95,
+       -1.1842378929335002e-15
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "10",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Saucer Outer"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f9jur8\",\"pt\":[95,-1.1842378929335002e-15]}]"
+    }
+   }
+  },
+  {
+   "id": "fcw8jz",
+   "type": "sketch",
+   "name": "Saucer Pocket",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "faqoex"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 95,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 95,
+       "y": 33
+      },
+      {
+       "id": "p3",
+       "x": 66.42116167511352,
+       "y": 16.50000000000001
+      },
+      {
+       "id": "p4",
+       "x": 66.42116167511352,
+       "y": -16.49999999999999
+      },
+      {
+       "id": "p5",
+       "x": 95,
+       "y": -33
+      },
+      {
+       "id": "p6",
+       "x": 123.57883832488646,
+       "y": -16.500000000000014
+      },
+      {
+       "id": "p7",
+       "x": 123.57883832488648,
+       "y": 16.5
+      }
+     ],
+     "ents": [
+      {
+       "id": "sp.circle",
+       "type": "circle",
+       "c": "p1",
+       "r": 33,
+       "construction": true
+      },
+      {
+       "id": "sp.0",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "sp.1",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "sp.2",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "sp.3",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "sp.4",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "sp.5",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p2",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c00yz",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "sp.circle"
+      },
+      {
+       "id": "c1cmf",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "sp.circle"
+      },
+      {
+       "id": "c2mt1",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "sp.circle"
+      },
+      {
+       "id": "c31x5",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "sp.circle"
+      },
+      {
+       "id": "c4b7t",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "sp.circle"
+      },
+      {
+       "id": "c5807",
+       "type": "onEntity",
+       "a": "p7",
+       "e1": "sp.circle"
+      },
+      {
+       "id": "c6put",
+       "type": "equal",
+       "e1": "sp.0",
+       "e2": "sp.1"
+      },
+      {
+       "id": "c7b0t",
+       "type": "equal",
+       "e1": "sp.0",
+       "e2": "sp.2"
+      },
+      {
+       "id": "c8wfd",
+       "type": "equal",
+       "e1": "sp.0",
+       "e2": "sp.3"
+      },
+      {
+       "id": "c9f3y",
+       "type": "equal",
+       "e1": "sp.0",
+       "e2": "sp.4"
+      },
+      {
+       "id": "c10ci4",
+       "type": "equal",
+       "e1": "sp.0",
+       "e2": "sp.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "sp",
+       "center": [
+        95,
+        0
+       ],
+       "radius": 33,
+       "sides": 6,
+       "angle": 0
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "Saucer Floor Plane"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"faqoex\"}]"
+    }
+   }
+  },
+  {
+   "id": "fdaehi",
+   "type": "extrude",
+   "name": "Saucer Cavity",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "fcw8jz",
+      "pt": [
+       95,
+       -1.1842378929335002e-15
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "8.5",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "fb01ve"
+     }
+    ],
+    "__sel": {
+     "entities": {
+      "sketch": "Saucer Pocket"
+     },
+     "targets": [
+      "Part 2"
+     ]
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"fcw8jz\",\"pt\":[95,-1.1842378929335002e-15]}]",
+     "targets": "[{\"kind\":\"part\",\"id\":\"fb01ve\"}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f5fmdy": {
+   "name": "Hex Planter",
+   "color": "#7fae8b",
+   "material": "pla",
+   "hidden": false
+  },
+  "fb01ve": {
+   "name": "Hex Saucer",
+   "color": "#e8e1d2",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "variable": 1,
+  "sketch": 5,
+  "plane": 2,
+  "loft": 1,
+  "shell": 1,
+  "extrude": 3
+ }
+}
