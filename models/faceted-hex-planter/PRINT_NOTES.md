@@ -14,7 +14,7 @@ Original geometry, no real-world products, brands, characters or logos.
 
 ## Suggested U1 / 0.4 mm settings (starting point, tune in your slicer)
 - Layer 0.2 mm, first layer 0.2-0.25 mm, line width 0.42-0.45 mm
-- Walls: 3 loops (about 1.3 mm) + 0.8 mm top/bottom is already satisfied by the 2.4 mm walls; use 5-6 loops for a solid 2.4 mm wall
+- Walls: 6 loops (about 2.4 mm, makes the wall solid); 6 top/bottom layers
 - Infill 10-15 % (floor only), no supports, brim not needed
 - The Planter's 12 degree outward wall taper is well under the 45 degree overhang limit
 - Colours: Planter #5f8f7a, Saucer #e8e2d4 are only defaults; the U1 toolchanger can print the two parts in different filaments
