@@ -1,0 +1,594 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Facet Desk Caddy",
+ "features": [
+  {
+   "id": "f1bxqw",
+   "type": "sketch",
+   "name": "Profile",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "right"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 100,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 100,
+       "y": 75
+      },
+      {
+       "id": "p3",
+       "x": 48,
+       "y": 75
+      },
+      {
+       "id": "p4",
+       "x": 48,
+       "y": 36
+      },
+      {
+       "id": "p5",
+       "x": 0,
+       "y": 36
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "O",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p5",
+       "p2": "O",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0mmf",
+       "type": "horizontal",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c1lb2",
+       "type": "vertical",
+       "e1": "polyline1.1"
+      },
+      {
+       "id": "c21a2",
+       "type": "horizontal",
+       "e1": "polyline1.2"
+      },
+      {
+       "id": "c35ok",
+       "type": "vertical",
+       "e1": "polyline1.3"
+      },
+      {
+       "id": "c4wz6",
+       "type": "horizontal",
+       "e1": "polyline1.4"
+      },
+      {
+       "id": "c55j6",
+       "type": "vertical",
+       "e1": "polyline1.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         100,
+         0
+        ],
+        [
+         100,
+         75
+        ],
+        [
+         48,
+         75
+        ],
+        [
+         48,
+         36
+        ],
+        [
+         0,
+         36
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "right"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"right\"}]"
+    }
+   }
+  },
+  {
+   "id": "f2crwn",
+   "type": "extrude",
+   "name": "Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f1bxqw",
+      "pt": [
+       82.66666666666667,
+       50
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "symmetric",
+    "depth": "100",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Profile"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f1bxqw\",\"pt\":[82.66666666666667,50]}]"
+    }
+   }
+  },
+  {
+   "id": "f3gket",
+   "type": "sketch",
+   "name": "PhoneSlot",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "right"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 62,
+       "y": 12
+      },
+      {
+       "id": "p2",
+       "x": 76,
+       "y": 12
+      },
+      {
+       "id": "p3",
+       "x": 90.5,
+       "y": 80
+      },
+      {
+       "id": "p4",
+       "x": 76.5,
+       "y": 80
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0per",
+       "type": "horizontal",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c1o3e",
+       "type": "horizontal",
+       "e1": "polyline1.2"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         62,
+         12
+        ],
+        [
+         76,
+         12
+        ],
+        [
+         90.5,
+         80
+        ],
+        [
+         76.5,
+         80
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "right"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"right\"}]"
+    }
+   }
+  },
+  {
+   "id": "f44avo",
+   "type": "extrude",
+   "name": "Slot cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f3gket",
+      "pt": [
+       76.33333333333333,
+       57.333333333333336
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "symmetric",
+    "depth": "88",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "PhoneSlot"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f3gket\",\"pt\":[76.33333333333333,57.333333333333336]}]"
+    }
+   }
+  },
+  {
+   "id": "f541fh",
+   "type": "plane",
+   "name": "CupPlane",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "36",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f6pe7a",
+   "type": "sketch",
+   "name": "Cups",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f541fh"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -24,
+       "y": 24
+      },
+      {
+       "id": "p2",
+       "x": 24,
+       "y": 24
+      }
+     ],
+     "ents": [
+      {
+       "id": "circle1",
+       "type": "circle",
+       "c": "p1",
+       "r": 18,
+       "construction": false
+      },
+      {
+       "id": "circle2",
+       "type": "circle",
+       "c": "p2",
+       "r": 18,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "center": [
+        -24,
+        24
+       ],
+       "diameter": 36
+      },
+      {
+       "type": "circle",
+       "center": [
+        24,
+        24
+       ],
+       "diameter": 36
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "CupPlane"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f541fh\"}]"
+    }
+   }
+  },
+  {
+   "id": "f7zq5n",
+   "type": "extrude",
+   "name": "Cup cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f6pe7a",
+      "pt": [
+       -21.947879140045984,
+       20.445622407287715
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f6pe7a",
+      "pt": [
+       26.052120859954016,
+       20.445622407287715
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "28",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Cups",
+      "region": "all"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f6pe7a\",\"pt\":[-21.947879140045984,20.445622407287715]},{\"kind\":\"region\",\"sketch\":\"f6pe7a\",\"pt\":[26.052120859954016,20.445622407287715]}]"
+    }
+   }
+  },
+  {
+   "id": "f8p48b",
+   "type": "fillet",
+   "name": "Round corners",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "part": "f2crwn",
+      "a": [
+       -50,
+       0,
+       0
+      ],
+      "b": [
+       -50,
+       0,
+       36
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2crwn",
+      "a": [
+       50,
+       0,
+       0
+      ],
+      "b": [
+       50,
+       0,
+       36
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2crwn",
+      "a": [
+       50,
+       48,
+       36
+      ],
+      "b": [
+       50,
+       48,
+       75
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2crwn",
+      "a": [
+       -50,
+       100,
+       75
+      ],
+      "b": [
+       -50,
+       100,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2crwn",
+      "a": [
+       50,
+       100,
+       0
+      ],
+      "b": [
+       50,
+       100,
+       75
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2crwn",
+      "a": [
+       -50,
+       48,
+       36
+      ],
+      "b": [
+       -50,
+       48,
+       75
+      ]
+     }
+    ],
+    "radius": "6",
+    "__sel": {
+     "edges": {
+      "parallel_to": "z",
+      "part": "Part 1"
+     }
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"part\":\"f2crwn\",\"a\":[-50,0,0],\"b\":[-50,0,36]},{\"kind\":\"edge\",\"part\":\"f2crwn\",\"a\":[50,0,0],\"b\":[50,0,36]},{\"kind\":\"edge\",\"part\":\"f2crwn\",\"a\":[50,48,36],\"b\":[50,48,75]},{\"kind\":\"edge\",\"part\":\"f2crwn\",\"a\":[-50,100,75],\"b\":[-50,100,0]},{\"kind\":\"edge\",\"part\":\"f2crwn\",\"a\":[50,100,0],\"b\":[50,100,75]},{\"kind\":\"edge\",\"part\":\"f2crwn\",\"a\":[-50,48,36],\"b\":[-50,48,75]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f2crwn": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 3,
+  "extrude": 3,
+  "plane": 1,
+  "fillet": 1
+ }
+}
