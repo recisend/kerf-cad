@@ -1,0 +1,644 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "wedge-phone-stand-2026-12-29",
+ "features": [
+  {
+   "id": "f18f27",
+   "type": "variable",
+   "name": "Variable 1",
+   "params": {
+    "vname": "width",
+    "value": "70"
+   }
+  },
+  {
+   "id": "f2cyp7",
+   "type": "sketch",
+   "name": "Profile",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "right"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 72,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 60.8,
+       "y": 80.2
+      },
+      {
+       "id": "p3",
+       "x": 53.4,
+       "y": 80.2
+      },
+      {
+       "id": "p4",
+       "x": 26,
+       "y": 5
+      },
+      {
+       "id": "p5",
+       "x": 10,
+       "y": 5
+      },
+      {
+       "id": "p6",
+       "x": 10,
+       "y": 14
+      },
+      {
+       "id": "p7",
+       "x": 0,
+       "y": 14
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "O",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline1.6",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "polyline1.7",
+       "type": "line",
+       "p1": "p7",
+       "p2": "O",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0ias",
+       "type": "horizontal",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c1b9e",
+       "type": "horizontal",
+       "e1": "polyline1.2"
+      },
+      {
+       "id": "c2as5",
+       "type": "horizontal",
+       "e1": "polyline1.4"
+      },
+      {
+       "id": "c3mg2",
+       "type": "vertical",
+       "e1": "polyline1.5"
+      },
+      {
+       "id": "c4ejn",
+       "type": "horizontal",
+       "e1": "polyline1.6"
+      },
+      {
+       "id": "c5ow1",
+       "type": "vertical",
+       "e1": "polyline1.7"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         72,
+         0
+        ],
+        [
+         60.8,
+         80.2
+        ],
+        [
+         53.4,
+         80.2
+        ],
+        [
+         26,
+         5
+        ],
+        [
+         10,
+         5
+        ],
+        [
+         10,
+         14
+        ],
+        [
+         0,
+         14
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "right"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"right\"}]"
+    }
+   }
+  },
+  {
+   "id": "f3uhek",
+   "type": "extrude",
+   "name": "Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f2cyp7",
+      "pt": [
+       50.46666666666667,
+       28.400000000000002
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "symmetric",
+    "depth": "#width",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Profile"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f2cyp7\",\"pt\":[50.46666666666667,28.400000000000002]}]"
+    }
+   }
+  },
+  {
+   "id": "f4tve3",
+   "type": "sketch",
+   "name": "Window",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "right"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 36,
+       "y": 9
+      },
+      {
+       "id": "p2",
+       "x": 65,
+       "y": 9
+      },
+      {
+       "id": "p3",
+       "x": 58.5,
+       "y": 58
+      },
+      {
+       "id": "p4",
+       "x": 50.5,
+       "y": 58
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0ois",
+       "type": "horizontal",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c1137",
+       "type": "horizontal",
+       "e1": "polyline1.2"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         36,
+         9
+        ],
+        [
+         65,
+         9
+        ],
+        [
+         58.5,
+         58
+        ],
+        [
+         50.5,
+         58
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "right"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"right\"}]"
+    }
+   }
+  },
+  {
+   "id": "f5q38g",
+   "type": "extrude",
+   "name": "Window cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f4tve3",
+      "pt": [
+       53.166666666666664,
+       25.333333333333332
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "symmetric",
+    "depth": "#width + 10",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Window"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f4tve3\",\"pt\":[53.166666666666664,25.333333333333332]}]"
+    }
+   }
+  },
+  {
+   "id": "f6l03h",
+   "type": "fillet",
+   "name": "Soften edges",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "part": "f3uhek",
+      "a": [
+       -35,
+       0,
+       14
+      ],
+      "b": [
+       35,
+       0,
+       14
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3uhek",
+      "a": [
+       -35,
+       10,
+       14
+      ],
+      "b": [
+       35,
+       10,
+       14
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3uhek",
+      "a": [
+       -35,
+       10,
+       5
+      ],
+      "b": [
+       35,
+       10,
+       5
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3uhek",
+      "a": [
+       -35,
+       26,
+       5
+      ],
+      "b": [
+       35,
+       26,
+       5
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3uhek",
+      "a": [
+       -35,
+       53.400001525878906,
+       80.19999694824219
+      ],
+      "b": [
+       35,
+       53.400001525878906,
+       80.19999694824219
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3uhek",
+      "a": [
+       -35,
+       60.79999923706055,
+       80.19999694824219
+      ],
+      "b": [
+       35,
+       60.79999923706055,
+       80.19999694824219
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3uhek",
+      "a": [
+       -35,
+       72,
+       0
+      ],
+      "b": [
+       35,
+       72,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3uhek",
+      "a": [
+       -35,
+       0,
+       0
+      ],
+      "b": [
+       35,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3uhek",
+      "a": [
+       -35,
+       36,
+       9
+      ],
+      "b": [
+       35,
+       36,
+       9
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3uhek",
+      "a": [
+       -35,
+       65,
+       9
+      ],
+      "b": [
+       35,
+       65,
+       9
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3uhek",
+      "a": [
+       -35,
+       50.5,
+       58
+      ],
+      "b": [
+       35,
+       50.5,
+       58
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3uhek",
+      "a": [
+       -35,
+       58.5,
+       58
+      ],
+      "b": [
+       35,
+       58.5,
+       58
+      ]
+     }
+    ],
+    "radius": "2",
+    "__sel": {
+     "edges": {
+      "parallel_to": "x"
+     }
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"part\":\"f3uhek\",\"a\":[-35,0,14],\"b\":[35,0,14]},{\"kind\":\"edge\",\"part\":\"f3uhek\",\"a\":[-35,10,14],\"b\":[35,10,14]},{\"kind\":\"edge\",\"part\":\"f3uhek\",\"a\":[-35,10,5],\"b\":[35,10,5]},{\"kind\":\"edge\",\"part\":\"f3uhek\",\"a\":[-35,26,5],\"b\":[35,26,5]},{\"kind\":\"edge\",\"part\":\"f3uhek\",\"a\":[-35,53.400001525878906,80.19999694824219],\"b\":[35,53.400001525878906,80.19999694824219]},{\"kind\":\"edge\",\"part\":\"f3uhek\",\"a\":[-35,60.79999923706055,80.19999694824219],\"b\":[35,60.79999923706055,80.19999694824219]},{\"kind\":\"edge\",\"part\":\"f3uhek\",\"a\":[-35,72,0],\"b\":[35,72,0]},{\"kind\":\"edge\",\"part\":\"f3uhek\",\"a\":[-35,0,0],\"b\":[35,0,0]},{\"kind\":\"edge\",\"part\":\"f3uhek\",\"a\":[-35,36,9],\"b\":[35,36,9]},{\"kind\":\"edge\",\"part\":\"f3uhek\",\"a\":[-35,65,9],\"b\":[35,65,9]},{\"kind\":\"edge\",\"part\":\"f3uhek\",\"a\":[-35,50.5,58],\"b\":[35,50.5,58]},{\"kind\":\"edge\",\"part\":\"f3uhek\",\"a\":[-35,58.5,58],\"b\":[35,58.5,58]}]"
+    }
+   }
+  },
+  {
+   "id": "f7d2iu",
+   "type": "transform",
+   "name": "Lay on side for print",
+   "params": {
+    "parts": [
+     {
+      "kind": "part",
+      "id": "f3uhek"
+     }
+    ],
+    "kind": "rotate",
+    "dx": "0",
+    "dy": "0",
+    "dz": "20",
+    "axisSel": "Y",
+    "axis": [],
+    "angle": "90",
+    "copy": false,
+    "__sel": {
+     "parts": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "parts": "[{\"kind\":\"part\",\"id\":\"f3uhek\"}]"
+    }
+   }
+  },
+  {
+   "id": "f8lgyy",
+   "type": "transform",
+   "name": "Drop to build plate",
+   "params": {
+    "parts": [
+     {
+      "kind": "part",
+      "id": "f3uhek"
+     }
+    ],
+    "kind": "translate",
+    "dx": "0",
+    "dy": "0",
+    "dz": "35.002",
+    "axisSel": "Z",
+    "axis": [],
+    "angle": "90",
+    "copy": false,
+    "__sel": {
+     "parts": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "parts": "[{\"kind\":\"part\",\"id\":\"f3uhek\"}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f3uhek": {
+   "name": "Wedge Phone Stand",
+   "color": "#e8e4dc",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "variable": 1,
+  "sketch": 2,
+  "extrude": 2,
+  "fillet": 1,
+  "transform": 2
+ }
+}
