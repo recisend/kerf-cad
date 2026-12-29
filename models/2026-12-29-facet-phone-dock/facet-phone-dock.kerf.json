@@ -1,0 +1,774 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Facet Phone Dock",
+ "features": [
+  {
+   "id": "f1sov4",
+   "type": "sketch",
+   "name": "Side Profile",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "right"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 80,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 70,
+       "y": 90
+      },
+      {
+       "id": "p3",
+       "x": 58,
+       "y": 90
+      },
+      {
+       "id": "p4",
+       "x": 24,
+       "y": 8
+      },
+      {
+       "id": "p5",
+       "x": 6,
+       "y": 8
+      },
+      {
+       "id": "p6",
+       "x": 6,
+       "y": 16
+      },
+      {
+       "id": "p7",
+       "x": 0,
+       "y": 16
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "O",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline1.6",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "polyline1.7",
+       "type": "line",
+       "p1": "p7",
+       "p2": "O",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         80,
+         0
+        ],
+        [
+         70,
+         90
+        ],
+        [
+         58,
+         90
+        ],
+        [
+         24,
+         8
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         6,
+         16
+        ],
+        [
+         0,
+         16
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "right"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"right\"}]"
+    }
+   }
+  },
+  {
+   "id": "f2kfv9",
+   "type": "extrude",
+   "name": "Dock Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f1sov4",
+      "pt": [
+       54,
+       32.666666666666664
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "symmetric",
+    "depth": "80",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Side Profile"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f1sov4\",\"pt\":[54,32.666666666666664]}]"
+    }
+   }
+  },
+  {
+   "id": "f3wevp",
+   "type": "sketch",
+   "name": "Cable Channel",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "front"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -8,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": -8,
+       "y": 9
+      },
+      {
+       "id": "p3",
+       "x": -4,
+       "y": 13
+      },
+      {
+       "id": "p4",
+       "x": 4,
+       "y": 13
+      },
+      {
+       "id": "p5",
+       "x": 8,
+       "y": 9
+      },
+      {
+       "id": "p6",
+       "x": 8,
+       "y": 0
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         -8,
+         0
+        ],
+        [
+         -8,
+         9
+        ],
+        [
+         -4,
+         13
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         8,
+         9
+        ],
+        [
+         8,
+         0
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "front"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"front\"}]"
+    }
+   }
+  },
+  {
+   "id": "f4yo3y",
+   "type": "sketch",
+   "name": "Hex Windows",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "right"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 58,
+       "y": 28
+      },
+      {
+       "id": "p2",
+       "x": 58,
+       "y": 37
+      },
+      {
+       "id": "p3",
+       "x": 50.20577136594005,
+       "y": 32.5
+      },
+      {
+       "id": "p4",
+       "x": 50.20577136594005,
+       "y": 23.500000000000004
+      },
+      {
+       "id": "p5",
+       "x": 58,
+       "y": 19
+      },
+      {
+       "id": "p6",
+       "x": 65.79422863405995,
+       "y": 23.499999999999996
+      },
+      {
+       "id": "p7",
+       "x": 65.79422863405995,
+       "y": 32.5
+      },
+      {
+       "id": "p8",
+       "x": 60,
+       "y": 52
+      },
+      {
+       "id": "p9",
+       "x": 60,
+       "y": 61
+      },
+      {
+       "id": "p10",
+       "x": 52.20577136594005,
+       "y": 56.5
+      },
+      {
+       "id": "p11",
+       "x": 52.20577136594005,
+       "y": 47.5
+      },
+      {
+       "id": "p12",
+       "x": 60,
+       "y": 43
+      },
+      {
+       "id": "p13",
+       "x": 67.79422863405995,
+       "y": 47.5
+      },
+      {
+       "id": "p14",
+       "x": 67.79422863405995,
+       "y": 56.5
+      }
+     ],
+     "ents": [
+      {
+       "id": "polygon1.circle",
+       "type": "circle",
+       "c": "p1",
+       "r": 9,
+       "construction": true
+      },
+      {
+       "id": "polygon1.0",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polygon1.1",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polygon1.2",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polygon1.3",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polygon1.4",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "polygon1.5",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polygon2.circle",
+       "type": "circle",
+       "c": "p8",
+       "r": 9,
+       "construction": true
+      },
+      {
+       "id": "polygon2.0",
+       "type": "line",
+       "p1": "p9",
+       "p2": "p10",
+       "construction": false
+      },
+      {
+       "id": "polygon2.1",
+       "type": "line",
+       "p1": "p10",
+       "p2": "p11",
+       "construction": false
+      },
+      {
+       "id": "polygon2.2",
+       "type": "line",
+       "p1": "p11",
+       "p2": "p12",
+       "construction": false
+      },
+      {
+       "id": "polygon2.3",
+       "type": "line",
+       "p1": "p12",
+       "p2": "p13",
+       "construction": false
+      },
+      {
+       "id": "polygon2.4",
+       "type": "line",
+       "p1": "p13",
+       "p2": "p14",
+       "construction": false
+      },
+      {
+       "id": "polygon2.5",
+       "type": "line",
+       "p1": "p14",
+       "p2": "p9",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "center": [
+        58,
+        28
+       ],
+       "radius": 9,
+       "sides": 6,
+       "angle": 90
+      },
+      {
+       "type": "polygon",
+       "center": [
+        60,
+        52
+       ],
+       "radius": 9,
+       "sides": 6,
+       "angle": 90
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "right"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"right\"}]"
+    }
+   }
+  },
+  {
+   "id": "f7ofd2",
+   "type": "extrude",
+   "name": "Cable Channel Cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f3wevp",
+      "pt": [
+       1.3333333333333333,
+       7.333333333333333
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "symmetric",
+    "depth": "200",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Cable Channel"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f3wevp\",\"pt\":[1.3333333333333333,7.333333333333333]}]"
+    }
+   }
+  },
+  {
+   "id": "f8b7i1",
+   "type": "extrude",
+   "name": "Hex Window Cut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f4yo3y",
+      "pt": [
+       58,
+       28
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f4yo3y",
+      "pt": [
+       60,
+       52
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "symmetric",
+    "depth": "200",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Hex Windows",
+      "region": "all"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f4yo3y\",\"pt\":[58,28]},{\"kind\":\"region\",\"sketch\":\"f4yo3y\",\"pt\":[60,52]}]"
+    }
+   }
+  },
+  {
+   "id": "famook",
+   "type": "chamfer",
+   "name": "Bed Edge Chamfer",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "part": "f2kfv9",
+      "a": [
+       -40,
+       80,
+       0
+      ],
+      "b": [
+       -8,
+       80,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2kfv9",
+      "a": [
+       40,
+       80,
+       0
+      ],
+      "b": [
+       8,
+       80,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2kfv9",
+      "a": [
+       -8,
+       80,
+       0
+      ],
+      "b": [
+       -8,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2kfv9",
+      "a": [
+       -40,
+       0,
+       0
+      ],
+      "b": [
+       -40,
+       80,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2kfv9",
+      "a": [
+       -40,
+       0,
+       0
+      ],
+      "b": [
+       -8,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2kfv9",
+      "a": [
+       40,
+       0,
+       0
+      ],
+      "b": [
+       8,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2kfv9",
+      "a": [
+       8,
+       0,
+       0
+      ],
+      "b": [
+       8,
+       80,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f2kfv9",
+      "a": [
+       40,
+       0,
+       0
+      ],
+      "b": [
+       40,
+       80,
+       0
+      ]
+     }
+    ],
+    "distance": "0.8",
+    "asym": false,
+    "distance2": "4",
+    "__sel": {
+     "edges": {
+      "edges_of": "-z"
+     }
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"part\":\"f2kfv9\",\"a\":[-40,80,0],\"b\":[-8,80,0]},{\"kind\":\"edge\",\"part\":\"f2kfv9\",\"a\":[40,80,0],\"b\":[8,80,0]},{\"kind\":\"edge\",\"part\":\"f2kfv9\",\"a\":[-8,80,0],\"b\":[-8,0,0]},{\"kind\":\"edge\",\"part\":\"f2kfv9\",\"a\":[-40,0,0],\"b\":[-40,80,0]},{\"kind\":\"edge\",\"part\":\"f2kfv9\",\"a\":[-40,0,0],\"b\":[-8,0,0]},{\"kind\":\"edge\",\"part\":\"f2kfv9\",\"a\":[40,0,0],\"b\":[8,0,0]},{\"kind\":\"edge\",\"part\":\"f2kfv9\",\"a\":[8,0,0],\"b\":[8,80,0]},{\"kind\":\"edge\",\"part\":\"f2kfv9\",\"a\":[40,0,0],\"b\":[40,80,0]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f2kfv9": {
+   "name": "Facet Phone Dock",
+   "color": "#2f6f73",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 3,
+  "extrude": 5,
+  "chamfer": 1
+ }
+}
