@@ -1,0 +1,292 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Cloud Desk Organizer",
+ "features": [
+  {
+   "id": "f9b0ew",
+   "type": "sketch",
+   "name": "Cloud Outline",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 24,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 106,
+       "y": 0
+      },
+      {
+       "id": "p3",
+       "x": 105.99999999999997,
+       "y": 23.999999999999986
+      },
+      {
+       "id": "p4",
+       "x": 98.87456436388375,
+       "y": 46.91785694596169
+      },
+      {
+       "id": "p5",
+       "x": 64.99999999999999,
+       "y": 44
+      },
+      {
+       "id": "p6",
+       "x": 31.12543563611625,
+       "y": 46.91785694596169
+      },
+      {
+       "id": "p7",
+       "x": 23.999999999999996,
+       "y": 23.999999999999996
+      }
+     ],
+     "ents": [
+      {
+       "id": "base",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "aR",
+       "type": "arc",
+       "c": "p3",
+       "p1": "p2",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "aC",
+       "type": "arc",
+       "c": "p5",
+       "p1": "p4",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "aL",
+       "type": "arc",
+       "c": "p7",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "line",
+       "id": "base",
+       "from": [
+        24,
+        0
+       ],
+       "to": [
+        106,
+        0
+       ]
+      },
+      {
+       "type": "arc",
+       "id": "aR",
+       "start": [
+        106,
+        0
+       ],
+       "end": [
+        98.87456436388375,
+        46.91785694596169
+       ],
+       "mid": [
+        130,
+        24
+       ]
+      },
+      {
+       "type": "arc",
+       "id": "aC",
+       "start": [
+        98.87456436388375,
+        46.91785694596169
+       ],
+       "end": [
+        31.12543563611625,
+        46.91785694596169
+       ],
+       "mid": [
+        65,
+        78
+       ]
+      },
+      {
+       "type": "arc",
+       "id": "aL",
+       "start": [
+        31.12543563611625,
+        46.91785694596169
+       ],
+       "end": [
+        24,
+        0
+       ],
+       "mid": [
+        0,
+        24
+       ]
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "falqba",
+   "type": "extrude",
+   "name": "Cloud Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f9b0ew",
+      "pt": [
+       79.1616419215672,
+       24.603812549520185
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "85",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Cloud Outline"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f9b0ew\",\"pt\":[79.1616419215672,24.603812549520185]}]"
+    }
+   }
+  },
+  {
+   "id": "fblqzu",
+   "type": "primitive",
+   "name": "Cup Left",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "90",
+    "r": "20",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "24",
+    "y": "24",
+    "z": "3",
+    "op": "remove",
+    "targets": []
+   }
+  },
+  {
+   "id": "fc4qr9",
+   "type": "primitive",
+   "name": "Cup Right",
+   "params": {
+    "shape": "cylinder",
+    "w": "40",
+    "d": "30",
+    "h": "90",
+    "r": "20",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "106",
+    "y": "24",
+    "z": "3",
+    "op": "remove",
+    "targets": []
+   }
+  },
+  {
+   "id": "fdurqa",
+   "type": "primitive",
+   "name": "Phone Slot",
+   "params": {
+    "shape": "box",
+    "w": "56",
+    "d": "14",
+    "h": "80",
+    "r": "15",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "65",
+    "y": "52",
+    "z": "15",
+    "op": "remove",
+    "targets": []
+   }
+  },
+  {
+   "id": "fe8906",
+   "type": "primitive",
+   "name": "Clip Tray",
+   "params": {
+    "shape": "box",
+    "w": "28",
+    "d": "22",
+    "h": "50",
+    "r": "15",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "65",
+    "y": "14",
+    "z": "40",
+    "op": "remove",
+    "targets": []
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "falqba": {
+   "name": "Cloud Desk Organizer",
+   "color": "#e8eef7",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 1,
+  "extrude": 1,
+  "primitive": 4
+ }
+}
