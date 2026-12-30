@@ -1,0 +1,1105 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "twist-planter",
+ "features": [
+  {
+   "id": "f1ky8x",
+   "type": "variable",
+   "name": "Variable 1",
+   "params": {
+    "vname": "wall",
+    "value": "2.4"
+   }
+  },
+  {
+   "id": "f29gby",
+   "type": "plane",
+   "name": "PlaneMid",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "50",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f3jrwh",
+   "type": "plane",
+   "name": "PlaneTop",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "100",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f4jdbz",
+   "type": "plane",
+   "name": "PlaneFloor",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "#wall",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f5x1z7",
+   "type": "plane",
+   "name": "PlaneOver",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "102",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f6bidt",
+   "type": "sketch",
+   "name": "OuterBase",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 36.3731,
+       "y": 21
+      },
+      {
+       "id": "p2",
+       "x": 0,
+       "y": 42
+      },
+      {
+       "id": "p3",
+       "x": -36.3731,
+       "y": 21
+      },
+      {
+       "id": "p4",
+       "x": -36.3731,
+       "y": -21
+      },
+      {
+       "id": "p5",
+       "x": 0,
+       "y": -42
+      },
+      {
+       "id": "p6",
+       "x": 36.3731,
+       "y": -21
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0oam",
+       "type": "vertical",
+       "e1": "polyline1.2"
+      },
+      {
+       "id": "c1w2k",
+       "type": "vertical",
+       "e1": "polyline1.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         36.3731,
+         21
+        ],
+        [
+         0,
+         42
+        ],
+        [
+         -36.3731,
+         21
+        ],
+        [
+         -36.3731,
+         -21
+        ],
+        [
+         0,
+         -42
+        ],
+        [
+         36.3731,
+         -21
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f73puf",
+   "type": "sketch",
+   "name": "OuterMid",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f29gby"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 33.234,
+       "y": 33.234
+      },
+      {
+       "id": "p2",
+       "x": -12.1645,
+       "y": 45.3985
+      },
+      {
+       "id": "p3",
+       "x": -45.3985,
+       "y": 12.1645
+      },
+      {
+       "id": "p4",
+       "x": -33.234,
+       "y": -33.234
+      },
+      {
+       "id": "p5",
+       "x": 12.1645,
+       "y": -45.3985
+      },
+      {
+       "id": "p6",
+       "x": 45.3985,
+       "y": -12.1645
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         33.234,
+         33.234
+        ],
+        [
+         -12.1645,
+         45.3985
+        ],
+        [
+         -45.3985,
+         12.1645
+        ],
+        [
+         -33.234,
+         -33.234
+        ],
+        [
+         12.1645,
+         -45.3985
+        ],
+        [
+         45.3985,
+         -12.1645
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "PlaneMid"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f29gby\"}]"
+    }
+   }
+  },
+  {
+   "id": "f8et9l",
+   "type": "sketch",
+   "name": "OuterTop",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f3jrwh"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 26,
+       "y": 45.0333
+      },
+      {
+       "id": "p2",
+       "x": -26,
+       "y": 45.0333
+      },
+      {
+       "id": "p3",
+       "x": -52,
+       "y": 0
+      },
+      {
+       "id": "p4",
+       "x": -26,
+       "y": -45.0333
+      },
+      {
+       "id": "p5",
+       "x": 26,
+       "y": -45.0333
+      },
+      {
+       "id": "p6",
+       "x": 52,
+       "y": 0
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0cy7",
+       "type": "horizontal",
+       "e1": "polyline1.0"
+      },
+      {
+       "id": "c1gik",
+       "type": "horizontal",
+       "e1": "polyline1.3"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         26,
+         45.0333
+        ],
+        [
+         -26,
+         45.0333
+        ],
+        [
+         -52,
+         0
+        ],
+        [
+         -26,
+         -45.0333
+        ],
+        [
+         26,
+         -45.0333
+        ],
+        [
+         52,
+         0
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "PlaneTop"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f3jrwh\"}]"
+    }
+   }
+  },
+  {
+   "id": "f99dtv",
+   "type": "sketch",
+   "name": "InnerFloor",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f4jdbz"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 33.9055,
+       "y": 20.1476
+      },
+      {
+       "id": "p2",
+       "x": -0.4956,
+       "y": 39.4369
+      },
+      {
+       "id": "p3",
+       "x": -34.4011,
+       "y": 19.2892
+      },
+      {
+       "id": "p4",
+       "x": -33.9055,
+       "y": -20.1476
+      },
+      {
+       "id": "p5",
+       "x": 0.4956,
+       "y": -39.4369
+      },
+      {
+       "id": "p6",
+       "x": 34.4011,
+       "y": -19.2892
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         33.9055,
+         20.1476
+        ],
+        [
+         -0.4956,
+         39.4369
+        ],
+        [
+         -34.4011,
+         19.2892
+        ],
+        [
+         -33.9055,
+         -20.1476
+        ],
+        [
+         0.4956,
+         -39.4369
+        ],
+        [
+         34.4011,
+         -19.2892
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "PlaneFloor"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f4jdbz\"}]"
+    }
+   }
+  },
+  {
+   "id": "faujdn",
+   "type": "sketch",
+   "name": "InnerMid",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f29gby"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 31.2541,
+       "y": 31.2541
+      },
+      {
+       "id": "p2",
+       "x": -11.4398,
+       "y": 42.6939
+      },
+      {
+       "id": "p3",
+       "x": -42.6939,
+       "y": 11.4398
+      },
+      {
+       "id": "p4",
+       "x": -31.2541,
+       "y": -31.2541
+      },
+      {
+       "id": "p5",
+       "x": 11.4398,
+       "y": -42.6939
+      },
+      {
+       "id": "p6",
+       "x": 42.6939,
+       "y": -11.4398
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         31.2541,
+         31.2541
+        ],
+        [
+         -11.4398,
+         42.6939
+        ],
+        [
+         -42.6939,
+         11.4398
+        ],
+        [
+         -31.2541,
+         -31.2541
+        ],
+        [
+         11.4398,
+         -42.6939
+        ],
+        [
+         42.6939,
+         -11.4398
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "PlaneMid"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f29gby\"}]"
+    }
+   }
+  },
+  {
+   "id": "fbnn9p",
+   "type": "sketch",
+   "name": "InnerOver",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f5x1z7"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 24.2506,
+       "y": 43.038
+      },
+      {
+       "id": "p2",
+       "x": -25.1466,
+       "y": 42.5207
+      },
+      {
+       "id": "p3",
+       "x": -49.3973,
+       "y": -0.5173
+      },
+      {
+       "id": "p4",
+       "x": -24.2506,
+       "y": -43.038
+      },
+      {
+       "id": "p5",
+       "x": 25.1466,
+       "y": -42.5207
+      },
+      {
+       "id": "p6",
+       "x": 49.3973,
+       "y": 0.5173
+      }
+     ],
+     "ents": [
+      {
+       "id": "polyline1.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "polyline1.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "polyline1.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "polyline1.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "polyline1.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "polyline1.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "points": [
+        [
+         24.2506,
+         43.038
+        ],
+        [
+         -25.1466,
+         42.5207
+        ],
+        [
+         -49.3973,
+         -0.5173
+        ],
+        [
+         -24.2506,
+         -43.038
+        ],
+        [
+         25.1466,
+         -42.5207
+        ],
+        [
+         49.3973,
+         0.5173
+        ]
+       ],
+       "closed": true
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "PlaneOver"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f5x1z7\"}]"
+    }
+   }
+  },
+  {
+   "id": "fcafj2",
+   "type": "loft",
+   "name": "OuterLoft",
+   "params": {
+    "profiles": [
+     {
+      "kind": "region",
+      "sketch": "f6bidt",
+      "pt": [
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f73puf",
+      "pt": [
+       0,
+       1.1842378929335002e-15
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f8et9l",
+      "pt": [
+       0,
+       0
+      ]
+     }
+    ],
+    "op": "new",
+    "targets": [],
+    "__sel": {
+     "profiles": [
+      {
+       "sketch": "OuterBase"
+      },
+      {
+       "sketch": "OuterMid"
+      },
+      {
+       "sketch": "OuterTop"
+      }
+     ]
+    },
+    "__selres": {
+     "profiles": "[{\"kind\":\"region\",\"sketch\":\"f6bidt\",\"pt\":[0,0]},{\"kind\":\"region\",\"sketch\":\"f73puf\",\"pt\":[0,1.1842378929335002e-15]},{\"kind\":\"region\",\"sketch\":\"f8et9l\",\"pt\":[0,0]}]"
+    }
+   }
+  },
+  {
+   "id": "fh2kvq",
+   "type": "shell",
+   "name": "ShellWall",
+   "params": {
+    "faces": [
+     {
+      "kind": "face",
+      "part": "fcafj2",
+      "n": [
+       0,
+       0,
+       1
+      ],
+      "p": [
+       5.958332220713297,
+       -14.072909037272135,
+       100
+      ]
+     }
+    ],
+    "part": [],
+    "thickness": "#wall",
+    "__sel": {
+     "faces": [
+      {
+       "face": "top"
+      }
+     ]
+    },
+    "__selres": {
+     "faces": "[{\"kind\":\"face\",\"part\":\"fcafj2\",\"n\":[0,0,1],\"p\":[5.958332220713297,-14.072909037272135,100]}]"
+    }
+   }
+  },
+  {
+   "id": "fk101w",
+   "type": "sketch",
+   "name": "DrainPt",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f4jdbz"
+     }
+    ],
+    "data": {
+     "pts": [],
+     "ents": [
+      {
+       "id": "point1",
+       "type": "point",
+       "p": "O"
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "point",
+       "at": [
+        0,
+        0
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "PlaneFloor"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f4jdbz\"}]"
+    }
+   }
+  },
+  {
+   "id": "flfclt",
+   "type": "hole",
+   "name": "DrainHoleH",
+   "params": {
+    "sketch": [
+     {
+      "kind": "sketch",
+      "id": "fk101w"
+     }
+    ],
+    "style": "simple",
+    "dia": "8",
+    "cboreDia": "11",
+    "cboreDepth": "6.4",
+    "csinkDia": "13",
+    "csinkAngle": "90",
+    "endType": "through",
+    "depth": "10",
+    "tipAngle": "118",
+    "flip": false,
+    "targets": [
+     {
+      "kind": "part",
+      "id": "fcafj2"
+     }
+    ],
+    "__sel": {
+     "sketch": "DrainPt",
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "sketch": "[{\"kind\":\"sketch\",\"id\":\"fk101w\"}]",
+     "targets": "[{\"kind\":\"part\",\"id\":\"fcafj2\"}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "fcafj2": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "variable": 1,
+  "plane": 4,
+  "sketch": 7,
+  "loft": 1,
+  "shell": 1,
+  "hole": 1
+ }
+}
