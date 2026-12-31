@@ -1,0 +1,547 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Cloud Desk Organizer",
+ "features": [
+  {
+   "id": "f14hsbj",
+   "type": "variable",
+   "name": "Variable 1",
+   "params": {
+    "vname": "h",
+    "value": "75"
+   }
+  },
+  {
+   "id": "f15pb82",
+   "type": "sketch",
+   "name": "Outline",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -30,
+       "y": -18
+      },
+      {
+       "id": "p2",
+       "x": 30,
+       "y": -18
+      },
+      {
+       "id": "p3",
+       "x": 30.00005489924145,
+       "y": -0.000027994811789106937
+      },
+      {
+       "id": "p4",
+       "x": 40.8077,
+       "y": 14.3942
+      },
+      {
+       "id": "p5",
+       "x": 26.00002965993286,
+       "y": 12.000023707369852
+      },
+      {
+       "id": "p6",
+       "x": 20.3719,
+       "y": 25.9041
+      },
+      {
+       "id": "p7",
+       "x": 2.0000230559711936,
+       "y": 17.999904300880473
+      },
+      {
+       "id": "p8",
+       "x": -15.0702,
+       "y": 28.4215
+      },
+      {
+       "id": "p9",
+       "x": -21.999934597372274,
+       "y": 13.999908634399313
+      },
+      {
+       "id": "p10",
+       "x": -37.8482,
+       "y": 16.199
+      },
+      {
+       "id": "p11",
+       "x": -30.000023144135145,
+       "y": 0.00002165210089479954
+      }
+     ],
+     "ents": [
+      {
+       "id": "line1",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "arc2",
+       "type": "arc",
+       "c": "p3",
+       "p1": "p2",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "arc3",
+       "type": "arc",
+       "c": "p5",
+       "p1": "p4",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "arc4",
+       "type": "arc",
+       "c": "p7",
+       "p1": "p6",
+       "p2": "p8",
+       "construction": false
+      },
+      {
+       "id": "arc5",
+       "type": "arc",
+       "c": "p9",
+       "p1": "p8",
+       "p2": "p10",
+       "construction": false
+      },
+      {
+       "id": "arc6",
+       "type": "arc",
+       "c": "p11",
+       "p1": "p10",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "line",
+       "from": [
+        -30,
+        -18
+       ],
+       "to": [
+        30,
+        -18
+       ]
+      },
+      {
+       "type": "arc",
+       "start": [
+        30,
+        -18
+       ],
+       "end": [
+        40.8077,
+        14.3942
+       ],
+       "mid": [
+        47.0748,
+        -5.6967
+       ]
+      },
+      {
+       "type": "arc",
+       "start": [
+        40.8077,
+        14.3942
+       ],
+       "end": [
+        20.3719,
+        25.9041
+       ],
+       "mid": [
+        33.3611,
+        25.0696
+       ]
+      },
+      {
+       "type": "arc",
+       "start": [
+        20.3719,
+        25.9041
+       ],
+       "end": [
+        -15.0702,
+        28.4215
+       ],
+       "mid": [
+        3.417,
+        37.9497
+       ]
+      },
+      {
+       "type": "arc",
+       "start": [
+        -15.0702,
+        28.4215
+       ],
+       "end": [
+        -37.8482,
+        16.199
+       ],
+       "mid": [
+        -29.5652,
+        28.0985
+       ]
+      },
+      {
+       "type": "arc",
+       "start": [
+        -37.8482,
+        16.199
+       ],
+       "end": [
+        -30,
+        -18
+       ],
+       "mid": [
+        -47.544,
+        -4.0261
+       ]
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f165zwi",
+   "type": "extrude",
+   "name": "Cloud Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f15pb82",
+      "pt": [
+       4.673501623708347,
+       8.055145832678091
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "#h",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Outline"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f15pb82\",\"pt\":[4.673501623708347,8.055145832678091]}]"
+    }
+   }
+  },
+  {
+   "id": "f17opvm",
+   "type": "sketch",
+   "name": "Cavity",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "f165zwi",
+      "n": [
+       0,
+       0,
+       1
+      ],
+      "p": [
+       4.673501332600911,
+       8.055145899454752,
+       75
+      ]
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": -30,
+       "y": -16.4
+      },
+      {
+       "id": "p2",
+       "x": 30,
+       "y": -16.4
+      },
+      {
+       "id": "p3",
+       "x": 29.999971238681493,
+       "y": -0.000012307311128771414
+      },
+      {
+       "id": "p4",
+       "x": 39.3161,
+       "y": 13.497
+      },
+      {
+       "id": "p5",
+       "x": 25.99997461883118,
+       "y": 12.000006643451897
+      },
+      {
+       "id": "p6",
+       "x": 19.4907,
+       "y": 23.7128
+      },
+      {
+       "id": "p7",
+       "x": 2.000035646875404,
+       "y": 18.000062600420893
+      },
+      {
+       "id": "p8",
+       "x": -14.4429,
+       "y": 26.2577
+      },
+      {
+       "id": "p9",
+       "x": -21.999936717076785,
+       "y": 13.999963191857383
+      },
+      {
+       "id": "p10",
+       "x": -36.3565,
+       "y": 15.118
+      },
+      {
+       "id": "p11",
+       "x": -30.000012727059143,
+       "y": -0.000018172934563988868
+      }
+     ],
+     "ents": [
+      {
+       "id": "line1",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "arc2",
+       "type": "arc",
+       "c": "p3",
+       "p1": "p2",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "arc3",
+       "type": "arc",
+       "c": "p5",
+       "p1": "p4",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "arc4",
+       "type": "arc",
+       "c": "p7",
+       "p1": "p6",
+       "p2": "p8",
+       "construction": false
+      },
+      {
+       "id": "arc5",
+       "type": "arc",
+       "c": "p9",
+       "p1": "p8",
+       "p2": "p10",
+       "construction": false
+      },
+      {
+       "id": "arc6",
+       "type": "arc",
+       "c": "p11",
+       "p1": "p10",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "line",
+       "from": [
+        -30,
+        -16.4
+       ],
+       "to": [
+        30,
+        -16.4
+       ]
+      },
+      {
+       "type": "arc",
+       "start": [
+        30,
+        -16.4
+       ],
+       "end": [
+        39.3161,
+        13.497
+       ],
+       "mid": [
+        45.6574,
+        -4.879
+       ]
+      },
+      {
+       "type": "arc",
+       "start": [
+        39.3161,
+        13.497
+       ],
+       "end": [
+        19.4907,
+        23.7128
+       ],
+       "mid": [
+        32.1379,
+        23.9116
+       ]
+      },
+      {
+       "type": "arc",
+       "start": [
+        19.4907,
+        23.7128
+       ],
+       "end": [
+        -14.4429,
+        26.2577
+       ],
+       "mid": [
+        3.3761,
+        36.3485
+       ]
+      },
+      {
+       "type": "arc",
+       "start": [
+        -14.4429,
+        26.2577
+       ],
+       "end": [
+        -36.3565,
+        15.118
+       ],
+       "mid": [
+        -28.5254,
+        26.8366
+       ]
+      },
+      {
+       "type": "arc",
+       "start": [
+        -36.3565,
+        15.118
+       ],
+       "end": [
+        -30,
+        -16.4
+       ],
+       "mid": [
+        -46.0763,
+        -3.2423
+       ]
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": {
+      "face": "top"
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"f165zwi\",\"n\":[0,0,1],\"p\":[4.673501332600911,8.055145899454752,75]}]"
+    }
+   }
+  },
+  {
+   "id": "f18yg04",
+   "type": "extrude",
+   "name": "Hollow",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f17opvm",
+      "pt": [
+       4.839894547600326,
+       7.496476865968728
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "#h - 2",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Cavity"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f17opvm\",\"pt\":[4.839894547600326,7.496476865968728]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f165zwi": {
+   "name": "Cloud Desk Organizer",
+   "color": "#e8eef5",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "variable": 1,
+  "sketch": 2,
+  "extrude": 2
+ }
+}
