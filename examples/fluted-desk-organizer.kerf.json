@@ -1,0 +1,322 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "fluted-desk-organizer",
+ "features": [
+  {
+   "id": "f1jszo",
+   "type": "variable",
+   "name": "Variable 1",
+   "params": {
+    "vname": "wall",
+    "value": "1.2 mm"
+   }
+  },
+  {
+   "id": "f29a5x",
+   "type": "sketch",
+   "name": "Outer",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [],
+     "ents": [
+      {
+       "id": "c1",
+       "type": "circle",
+       "c": "O",
+       "r": 37,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "id": "c1",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 37
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f39afz",
+   "type": "extrude",
+   "name": "Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f29a5x",
+      "pt": [
+       4.2182484343499125,
+       -7.306220607241921
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "100",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Outer"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f29a5x\",\"pt\":[4.2182484343499125,-7.306220607241921]}]"
+    }
+   }
+  },
+  {
+   "id": "f44dwz",
+   "type": "sketch",
+   "name": "Flute",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 40.5,
+       "y": 0
+      }
+     ],
+     "ents": [
+      {
+       "id": "f1",
+       "type": "circle",
+       "c": "p1",
+       "r": 5.5,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "id": "f1",
+       "center": [
+        40.5,
+        0
+       ],
+       "radius": 5.5
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f55pd3",
+   "type": "extrude",
+   "name": "FluteCut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f44dwz",
+      "pt": [
+       41.06782269113271,
+       5.205780530770565e-16
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "100",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Flute"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f44dwz\",\"pt\":[41.06782269113271,5.205780530770565e-16]}]"
+    }
+   }
+  },
+  {
+   "id": "f606mr",
+   "type": "cpattern",
+   "name": "FlutePattern",
+   "params": {
+    "mode": "feature",
+    "parts": [],
+    "features": [
+     {
+      "kind": "feature",
+      "id": "f55pd3"
+     }
+    ],
+    "axisSel": "Z",
+    "axis": [],
+    "angle": "360",
+    "count": "16",
+    "equal": true,
+    "flip": false,
+    "merge": false,
+    "__sel": {
+     "features": "FluteCut"
+    },
+    "__selres": {
+     "features": "[{\"kind\":\"feature\",\"id\":\"f55pd3\"}]"
+    }
+   }
+  },
+  {
+   "id": "f7tfmy",
+   "type": "plane",
+   "name": "FloorPlane",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "2",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f8xnoq",
+   "type": "sketch",
+   "name": "Cavity",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f7tfmy"
+     }
+    ],
+    "data": {
+     "pts": [],
+     "ents": [
+      {
+       "id": "k1",
+       "type": "circle",
+       "c": "O",
+       "r": 32.8,
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "circle",
+       "id": "k1",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 32.8
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "FloorPlane"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f7tfmy\"}]"
+    }
+   }
+  },
+  {
+   "id": "f9hfbg",
+   "type": "extrude",
+   "name": "CavityCut",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f8xnoq",
+      "pt": [
+       3.7394202336939766,
+       -6.476865835609055
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "98",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Cavity"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f8xnoq\",\"pt\":[3.7394202336939766,-6.476865835609055]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f39afz": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "variable": 1,
+  "sketch": 3,
+  "extrude": 3,
+  "cpattern": 1,
+  "plane": 1
+ }
+}
