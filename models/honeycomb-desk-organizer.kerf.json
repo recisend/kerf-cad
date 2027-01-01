@@ -1,0 +1,1033 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Honeycomb Desk Organizer",
+ "features": [
+  {
+   "id": "f1lkm2",
+   "type": "variable",
+   "name": "Variable 1",
+   "params": {
+    "vname": "wall",
+    "value": "1.6"
+   }
+  },
+  {
+   "id": "f2591h",
+   "type": "sketch",
+   "name": "Outer A",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 20.999990208747718,
+       "y": 12.124349999999998
+      },
+      {
+       "id": "p2",
+       "x": 1.4848046419242212e-15,
+       "y": 24.2487
+      },
+      {
+       "id": "p3",
+       "x": -20.999990208747715,
+       "y": 12.124350000000009
+      },
+      {
+       "id": "p4",
+       "x": -20.99999020874772,
+       "y": -12.124349999999993
+      },
+      {
+       "id": "p5",
+       "x": -4.454413925772663e-15,
+       "y": -24.2487
+      },
+      {
+       "id": "p6",
+       "x": 20.99999020874772,
+       "y": -12.12434999999999
+      }
+     ],
+     "ents": [
+      {
+       "id": "hexA.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 24.2487,
+       "construction": true
+      },
+      {
+       "id": "hexA.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "hexA.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "hexA.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "hexA.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "hexA.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "hexA.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "hexA",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 24.2487,
+       "sides": 6,
+       "angle": 30
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f3u3f4",
+   "type": "extrude",
+   "name": "Cell A body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f2591h",
+      "pt": [
+       0,
+       2.3684757858670005e-15
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "90",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Outer A"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f2591h\",\"pt\":[0,2.3684757858670005e-15]}]"
+    }
+   }
+  },
+  {
+   "id": "f4rl67",
+   "type": "sketch",
+   "name": "Outer B",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 40.4,
+       "y": 0
+      },
+      {
+       "id": "p2",
+       "x": 61.39999020874772,
+       "y": 12.124349999999998
+      },
+      {
+       "id": "p3",
+       "x": 40.4,
+       "y": 24.2487
+      },
+      {
+       "id": "p4",
+       "x": 19.400009791252284,
+       "y": 12.124350000000009
+      },
+      {
+       "id": "p5",
+       "x": 19.400009791252277,
+       "y": -12.124349999999993
+      },
+      {
+       "id": "p6",
+       "x": 40.39999999999999,
+       "y": -24.2487
+      },
+      {
+       "id": "p7",
+       "x": 61.399990208747724,
+       "y": -12.12434999999999
+      }
+     ],
+     "ents": [
+      {
+       "id": "hexB.circle",
+       "type": "circle",
+       "c": "p1",
+       "r": 24.2487,
+       "construction": true
+      },
+      {
+       "id": "hexB.0",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "hexB.1",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "hexB.2",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "hexB.3",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "hexB.4",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "hexB.5",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p2",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "hexB",
+       "center": [
+        40.4,
+        0
+       ],
+       "radius": 24.2487,
+       "sides": 6,
+       "angle": 30
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f5kjtx",
+   "type": "sketch",
+   "name": "Outer C",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 20.2,
+       "y": 34.9866
+      },
+      {
+       "id": "p2",
+       "x": 41.19999020874772,
+       "y": 47.11095
+      },
+      {
+       "id": "p3",
+       "x": 20.2,
+       "y": 59.2353
+      },
+      {
+       "id": "p4",
+       "x": -0.7999902087477153,
+       "y": 47.11095000000001
+      },
+      {
+       "id": "p5",
+       "x": -0.7999902087477224,
+       "y": 22.86225000000001
+      },
+      {
+       "id": "p6",
+       "x": 20.199999999999996,
+       "y": 10.737900000000003
+      },
+      {
+       "id": "p7",
+       "x": 41.19999020874772,
+       "y": 22.86225000000001
+      }
+     ],
+     "ents": [
+      {
+       "id": "hexC.circle",
+       "type": "circle",
+       "c": "p1",
+       "r": 24.2487,
+       "construction": true
+      },
+      {
+       "id": "hexC.0",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "hexC.1",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "hexC.2",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "hexC.3",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "hexC.4",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "hexC.5",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p2",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "hexC",
+       "center": [
+        20.2,
+        34.9866
+       ],
+       "radius": 24.2487,
+       "sides": 6,
+       "angle": 30
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f6yajo",
+   "type": "extrude",
+   "name": "Cell B body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f4rl67",
+      "pt": [
+       40.4,
+       2.3684757858670005e-15
+      ]
+     }
+    ],
+    "op": "add",
+    "endType": "blind",
+    "depth": "70",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Outer B"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f4rl67\",\"pt\":[40.4,2.3684757858670005e-15]}]"
+    }
+   }
+  },
+  {
+   "id": "f7hk7w",
+   "type": "extrude",
+   "name": "Cell C body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f5kjtx",
+      "pt": [
+       20.2,
+       34.9866
+      ]
+     }
+    ],
+    "op": "add",
+    "endType": "blind",
+    "depth": "56",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Outer C"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f5kjtx\",\"pt\":[20.2,34.9866]}]"
+    }
+   }
+  },
+  {
+   "id": "f84rfs",
+   "type": "plane",
+   "name": "Floor plane",
+   "params": {
+    "ref": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "offset": "#wall",
+    "flip": false,
+    "__sel": {
+     "ref": "top"
+    },
+    "__selres": {
+     "ref": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f9uymq",
+   "type": "sketch",
+   "name": "Pockets",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "f84rfs"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 19.399748467634833,
+       "y": 11.200449999999998
+      },
+      {
+       "id": "p2",
+       "x": 1.3716595241509973e-15,
+       "y": 22.4009
+      },
+      {
+       "id": "p3",
+       "x": -19.39974846763483,
+       "y": 11.200450000000007
+      },
+      {
+       "id": "p4",
+       "x": -19.399748467634836,
+       "y": -11.200449999999993
+      },
+      {
+       "id": "p5",
+       "x": -4.114978572452991e-15,
+       "y": -22.4009
+      },
+      {
+       "id": "p6",
+       "x": 19.399748467634836,
+       "y": -11.200449999999993
+      },
+      {
+       "id": "p7",
+       "x": 40.4,
+       "y": 0
+      },
+      {
+       "id": "p8",
+       "x": 59.79974846763483,
+       "y": 11.200449999999998
+      },
+      {
+       "id": "p9",
+       "x": 40.4,
+       "y": 22.4009
+      },
+      {
+       "id": "p10",
+       "x": 21.00025153236517,
+       "y": 11.200450000000007
+      },
+      {
+       "id": "p11",
+       "x": 21.000251532365162,
+       "y": -11.200449999999993
+      },
+      {
+       "id": "p12",
+       "x": 40.39999999999999,
+       "y": -22.4009
+      },
+      {
+       "id": "p13",
+       "x": 59.799748467634835,
+       "y": -11.200449999999993
+      },
+      {
+       "id": "p14",
+       "x": 20.2,
+       "y": 34.9866
+      },
+      {
+       "id": "p15",
+       "x": 39.59974846763483,
+       "y": 46.18705
+      },
+      {
+       "id": "p16",
+       "x": 20.2,
+       "y": 57.3875
+      },
+      {
+       "id": "p17",
+       "x": 0.80025153236517,
+       "y": 46.18705000000001
+      },
+      {
+       "id": "p18",
+       "x": 0.8002515323651629,
+       "y": 23.78615000000001
+      },
+      {
+       "id": "p19",
+       "x": 20.199999999999996,
+       "y": 12.585700000000003
+      },
+      {
+       "id": "p20",
+       "x": 39.59974846763484,
+       "y": 23.78615000000001
+      }
+     ],
+     "ents": [
+      {
+       "id": "pA.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 22.4009,
+       "construction": true
+      },
+      {
+       "id": "pA.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "pA.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "pA.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "pA.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "pA.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "pA.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      },
+      {
+       "id": "pB.circle",
+       "type": "circle",
+       "c": "p7",
+       "r": 22.4009,
+       "construction": true
+      },
+      {
+       "id": "pB.0",
+       "type": "line",
+       "p1": "p8",
+       "p2": "p9",
+       "construction": false
+      },
+      {
+       "id": "pB.1",
+       "type": "line",
+       "p1": "p9",
+       "p2": "p10",
+       "construction": false
+      },
+      {
+       "id": "pB.2",
+       "type": "line",
+       "p1": "p10",
+       "p2": "p11",
+       "construction": false
+      },
+      {
+       "id": "pB.3",
+       "type": "line",
+       "p1": "p11",
+       "p2": "p12",
+       "construction": false
+      },
+      {
+       "id": "pB.4",
+       "type": "line",
+       "p1": "p12",
+       "p2": "p13",
+       "construction": false
+      },
+      {
+       "id": "pB.5",
+       "type": "line",
+       "p1": "p13",
+       "p2": "p8",
+       "construction": false
+      },
+      {
+       "id": "pC.circle",
+       "type": "circle",
+       "c": "p14",
+       "r": 22.4009,
+       "construction": true
+      },
+      {
+       "id": "pC.0",
+       "type": "line",
+       "p1": "p15",
+       "p2": "p16",
+       "construction": false
+      },
+      {
+       "id": "pC.1",
+       "type": "line",
+       "p1": "p16",
+       "p2": "p17",
+       "construction": false
+      },
+      {
+       "id": "pC.2",
+       "type": "line",
+       "p1": "p17",
+       "p2": "p18",
+       "construction": false
+      },
+      {
+       "id": "pC.3",
+       "type": "line",
+       "p1": "p18",
+       "p2": "p19",
+       "construction": false
+      },
+      {
+       "id": "pC.4",
+       "type": "line",
+       "p1": "p19",
+       "p2": "p20",
+       "construction": false
+      },
+      {
+       "id": "pC.5",
+       "type": "line",
+       "p1": "p20",
+       "p2": "p15",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "pA",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 22.4009,
+       "sides": 6,
+       "angle": 30
+      },
+      {
+       "type": "polygon",
+       "id": "pB",
+       "center": [
+        40.4,
+        0
+       ],
+       "radius": 22.4009,
+       "sides": 6,
+       "angle": 30
+      },
+      {
+       "type": "polygon",
+       "id": "pC",
+       "center": [
+        20.2,
+        34.9866
+       ],
+       "radius": 22.4009,
+       "sides": 6,
+       "angle": 30
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "Floor plane"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"f84rfs\"}]"
+    }
+   }
+  },
+  {
+   "id": "faye27",
+   "type": "extrude",
+   "name": "Cut pockets",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f9uymq",
+      "pt": [
+       0,
+       1.7763568394002505e-15
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f9uymq",
+      "pt": [
+       40.4,
+       1.7763568394002505e-15
+      ]
+     },
+     {
+      "kind": "region",
+      "sketch": "f9uymq",
+      "pt": [
+       20.2,
+       34.9866
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "100",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Pockets",
+      "region": "all"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f9uymq\",\"pt\":[0,1.7763568394002505e-15]},{\"kind\":\"region\",\"sketch\":\"f9uymq\",\"pt\":[40.4,1.7763568394002505e-15]},{\"kind\":\"region\",\"sketch\":\"f9uymq\",\"pt\":[20.2,34.9866]}]"
+    }
+   }
+  },
+  {
+   "id": "fcr377",
+   "type": "chamfer",
+   "name": "Elephant-foot chamfer",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "part": "f3u3f4",
+      "a": [
+       -20.999990463256836,
+       -12.124349594116211,
+       0
+      ],
+      "b": [
+       -20.999990463256836,
+       12.124349594116211,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3u3f4",
+      "a": [
+       -20.999990463256836,
+       12.124349594116211,
+       0
+      ],
+      "b": [
+       -0.7999902367591858,
+       23.78682518005371,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3u3f4",
+      "a": [
+       -4.454414132470594e-15,
+       -24.248699188232422,
+       0
+      ],
+      "b": [
+       20.200000762939453,
+       -12.586224555969238,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3u3f4",
+      "a": [
+       -0.7999902367591858,
+       23.78682518005371,
+       0
+      ],
+      "b": [
+       1.4848046049444129e-15,
+       24.248699188232422,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3u3f4",
+      "a": [
+       1.4848046049444129e-15,
+       24.248699188232422,
+       0
+      ],
+      "b": [
+       20.200000762939453,
+       12.586224555969238,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3u3f4",
+      "a": [
+       20.200000762939453,
+       12.586224555969238,
+       0
+      ],
+      "b": [
+       20.999990463256836,
+       12.124349594116211,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3u3f4",
+      "a": [
+       20.999990463256836,
+       12.124349594116211,
+       0
+      ],
+      "b": [
+       20.999990463256836,
+       -12.124349594116211,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3u3f4",
+      "a": [
+       20.999990463256836,
+       -12.124349594116211,
+       0
+      ],
+      "b": [
+       20.200000762939453,
+       -12.586224555969238,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3u3f4",
+      "a": [
+       -20.999990463256836,
+       -12.124349594116211,
+       0
+      ],
+      "b": [
+       -4.454414132470594e-15,
+       -24.248699188232422,
+       0
+      ]
+     }
+    ],
+    "distance": "0.4",
+    "asym": false,
+    "distance2": "4",
+    "__sel": {
+     "edges": {
+      "edges_of": "-z"
+     }
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"part\":\"f3u3f4\",\"a\":[-20.999990463256836,-12.124349594116211,0],\"b\":[-20.999990463256836,12.124349594116211,0]},{\"kind\":\"edge\",\"part\":\"f3u3f4\",\"a\":[-20.999990463256836,12.124349594116211,0],\"b\":[-0.7999902367591858,23.78682518005371,0]},{\"kind\":\"edge\",\"part\":\"f3u3f4\",\"a\":[-4.454414132470594e-15,-24.248699188232422,0],\"b\":[20.200000762939453,-12.586224555969238,0]},{\"kind\":\"edge\",\"part\":\"f3u3f4\",\"a\":[-0.7999902367591858,23.78682518005371,0],\"b\":[1.4848046049444129e-15,24.248699188232422,0]},{\"kind\":\"edge\",\"part\":\"f3u3f4\",\"a\":[1.4848046049444129e-15,24.248699188232422,0],\"b\":[20.200000762939453,12.586224555969238,0]},{\"kind\":\"edge\",\"part\":\"f3u3f4\",\"a\":[20.200000762939453,12.586224555969238,0],\"b\":[20.999990463256836,12.124349594116211,0]},{\"kind\":\"edge\",\"part\":\"f3u3f4\",\"a\":[20.999990463256836,12.124349594116211,0],\"b\":[20.999990463256836,-12.124349594116211,0]},{\"kind\":\"edge\",\"part\":\"f3u3f4\",\"a\":[20.999990463256836,-12.124349594116211,0],\"b\":[20.200000762939453,-12.586224555969238,0]},{\"kind\":\"edge\",\"part\":\"f3u3f4\",\"a\":[-20.999990463256836,-12.124349594116211,0],\"b\":[-4.454414132470594e-15,-24.248699188232422,0]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f3u3f4": {
+   "name": "Part 1",
+   "color": "#9aa7b4",
+   "material": "aluminum",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "variable": 1,
+  "sketch": 4,
+  "extrude": 4,
+  "plane": 1,
+  "chamfer": 1
+ }
+}
