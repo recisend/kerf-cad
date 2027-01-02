@@ -1,0 +1,311 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Toadstool Pen Cup",
+ "features": [
+  {
+   "id": "f1r1m5",
+   "type": "sketch",
+   "name": "Profile",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "front"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 0,
+       "y": 2.4
+      },
+      {
+       "id": "p2",
+       "x": 30,
+       "y": 0
+      },
+      {
+       "id": "p3",
+       "x": 30,
+       "y": 45
+      },
+      {
+       "id": "p4",
+       "x": 62,
+       "y": 81
+      },
+      {
+       "id": "p5",
+       "x": 26.8125,
+       "y": 50.625
+      },
+      {
+       "id": "p6",
+       "x": 30,
+       "y": 97
+      },
+      {
+       "id": "p7",
+       "x": 26,
+       "y": 97
+      },
+      {
+       "id": "p8",
+       "x": 26,
+       "y": 2.4
+      }
+     ],
+     "ents": [
+      {
+       "id": "body.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "O",
+       "construction": false
+      },
+      {
+       "id": "body.1",
+       "type": "line",
+       "p1": "O",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "body.2",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "body.3",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "dome",
+       "type": "arc",
+       "c": "p5",
+       "p1": "p4",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "inner.0",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p7",
+       "construction": false
+      },
+      {
+       "id": "inner.1",
+       "type": "line",
+       "p1": "p7",
+       "p2": "p8",
+       "construction": false
+      },
+      {
+       "id": "inner.2",
+       "type": "line",
+       "p1": "p8",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": []
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polyline",
+       "id": "body",
+       "points": [
+        [
+         0,
+         2.4
+        ],
+        [
+         0,
+         0
+        ],
+        [
+         30,
+         0
+        ],
+        [
+         30,
+         45
+        ],
+        [
+         62,
+         81
+        ]
+       ],
+       "closed": false
+      },
+      {
+       "type": "arc",
+       "id": "dome",
+       "start": [
+        62,
+        81
+       ],
+       "end": [
+        30,
+        97
+       ],
+       "mid": [
+        48,
+        92
+       ]
+      },
+      {
+       "type": "polyline",
+       "id": "inner",
+       "points": [
+        [
+         30,
+         97
+        ],
+        [
+         26,
+         97
+        ],
+        [
+         26,
+         2.4
+        ],
+        [
+         0,
+         2.4
+        ]
+       ],
+       "closed": false
+      }
+     ],
+     "constraints": [],
+     "auto_constraints": false
+    },
+    "__sel": {
+     "plane": "front"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"front\"}]"
+    }
+   }
+  },
+  {
+   "id": "f2uj7w",
+   "type": "revolve",
+   "name": "Body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f1r1m5",
+      "pt": [
+       32.266588948393625,
+       78.9850310077564
+      ]
+     }
+    ],
+    "op": "new",
+    "axisSel": "Z",
+    "axis": [],
+    "revType": "full",
+    "angle": "180",
+    "flip": false,
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "Profile"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f1r1m5\",\"pt\":[32.266588948393625,78.9850310077564]}]"
+    }
+   }
+  },
+  {
+   "id": "f3nvi1",
+   "type": "primitive",
+   "name": "Spot",
+   "params": {
+    "shape": "sphere",
+    "w": "40",
+    "d": "30",
+    "h": "20",
+    "r": "5.5",
+    "r2": "5",
+    "R": "25",
+    "rt": "6",
+    "x": "46",
+    "y": "0",
+    "z": "91.5",
+    "op": "add",
+    "targets": [
+     {
+      "kind": "part",
+      "id": "f2uj7w"
+     }
+    ],
+    "__sel": {
+     "targets": [
+      "Part 1"
+     ]
+    },
+    "__selres": {
+     "targets": "[{\"kind\":\"part\",\"id\":\"f2uj7w\"}]"
+    }
+   }
+  },
+  {
+   "id": "f48ngc",
+   "type": "cpattern",
+   "name": "Spots",
+   "params": {
+    "mode": "feature",
+    "parts": [],
+    "features": [
+     {
+      "kind": "feature",
+      "id": "f3nvi1"
+     }
+    ],
+    "axisSel": "Z",
+    "axis": [],
+    "angle": "360",
+    "count": "6",
+    "equal": true,
+    "flip": false,
+    "merge": false,
+    "__sel": {
+     "features": "Spot"
+    },
+    "__selres": {
+     "features": "[{\"kind\":\"feature\",\"id\":\"f3nvi1\"}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f2uj7w": {
+   "name": "Toadstool Pen Cup",
+   "color": "#c0392b",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 1,
+  "revolve": 1,
+  "primitive": 1,
+  "cpattern": 1
+ }
+}
