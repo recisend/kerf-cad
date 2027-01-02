@@ -1,0 +1,758 @@
+{
+ "app": "kerf",
+ "v": 1,
+ "name": "Hive Hex Desk Organizer",
+ "features": [
+  {
+   "id": "f1fdld",
+   "type": "sketch",
+   "name": "outer_hex",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "top"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 2.4492935982947065e-15,
+       "y": 40
+      },
+      {
+       "id": "p2",
+       "x": -34.64101615137754,
+       "y": 20.000000000000014
+      },
+      {
+       "id": "p3",
+       "x": -34.641016151377556,
+       "y": -19.99999999999999
+      },
+      {
+       "id": "p4",
+       "x": -7.347880794884118e-15,
+       "y": -40
+      },
+      {
+       "id": "p5",
+       "x": 34.641016151377535,
+       "y": -20.000000000000018
+      },
+      {
+       "id": "p6",
+       "x": 34.64101615137754,
+       "y": 20
+      }
+     ],
+     "ents": [
+      {
+       "id": "hex.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 40,
+       "construction": true
+      },
+      {
+       "id": "hex.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "hex.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "hex.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "hex.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "hex.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "hex.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0i3y",
+       "type": "onEntity",
+       "a": "p1",
+       "e1": "hex.circle"
+      },
+      {
+       "id": "c1m02",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "hex.circle"
+      },
+      {
+       "id": "c2s9o",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "hex.circle"
+      },
+      {
+       "id": "c36cp",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "hex.circle"
+      },
+      {
+       "id": "c4tl6",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "hex.circle"
+      },
+      {
+       "id": "c5y8f",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "hex.circle"
+      },
+      {
+       "id": "c61z4",
+       "type": "equal",
+       "e1": "hex.0",
+       "e2": "hex.1"
+      },
+      {
+       "id": "c7jyc",
+       "type": "equal",
+       "e1": "hex.0",
+       "e2": "hex.2"
+      },
+      {
+       "id": "c88i8",
+       "type": "equal",
+       "e1": "hex.0",
+       "e2": "hex.3"
+      },
+      {
+       "id": "c9kpf",
+       "type": "equal",
+       "e1": "hex.0",
+       "e2": "hex.4"
+      },
+      {
+       "id": "c10gt9",
+       "type": "equal",
+       "e1": "hex.0",
+       "e2": "hex.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "hex",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 40,
+       "sides": 6,
+       "angle": 0
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "top"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"top\"}]"
+    }
+   }
+  },
+  {
+   "id": "f3hole",
+   "type": "extrude",
+   "name": "body",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f1fdld",
+      "pt": [
+       -7.105427357601002e-15,
+       -2.3684757858670005e-15
+      ]
+     }
+    ],
+    "op": "new",
+    "endType": "blind",
+    "depth": "95",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "outer_hex"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f1fdld\",\"pt\":[-7.105427357601002e-15,-2.3684757858670005e-15]}]"
+    }
+   }
+  },
+  {
+   "id": "f4or32",
+   "type": "sketch",
+   "name": "inner_hex",
+   "params": {
+    "plane": [
+     {
+      "kind": "face",
+      "part": "f3hole",
+      "n": [
+       0,
+       0,
+       1
+      ],
+      "p": [
+       0,
+       0,
+       95
+      ]
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 2.2796800166127977e-15,
+       "y": 37.23
+      },
+      {
+       "id": "p2",
+       "x": -32.24212578289464,
+       "y": 18.61500000000001
+      },
+      {
+       "id": "p3",
+       "x": -32.242125782894654,
+       "y": -18.614999999999988
+      },
+      {
+       "id": "p4",
+       "x": -6.839040049838393e-15,
+       "y": -37.23
+      },
+      {
+       "id": "p5",
+       "x": 32.24212578289464,
+       "y": -18.615000000000016
+      },
+      {
+       "id": "p6",
+       "x": 32.24212578289465,
+       "y": 18.615
+      }
+     ],
+     "ents": [
+      {
+       "id": "ih.circle",
+       "type": "circle",
+       "c": "O",
+       "r": 37.23,
+       "construction": true
+      },
+      {
+       "id": "ih.0",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": false
+      },
+      {
+       "id": "ih.1",
+       "type": "line",
+       "p1": "p2",
+       "p2": "p3",
+       "construction": false
+      },
+      {
+       "id": "ih.2",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "ih.3",
+       "type": "line",
+       "p1": "p4",
+       "p2": "p5",
+       "construction": false
+      },
+      {
+       "id": "ih.4",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "ih.5",
+       "type": "line",
+       "p1": "p6",
+       "p2": "p1",
+       "construction": false
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0ejo",
+       "type": "onEntity",
+       "a": "p1",
+       "e1": "ih.circle"
+      },
+      {
+       "id": "c1lod",
+       "type": "onEntity",
+       "a": "p2",
+       "e1": "ih.circle"
+      },
+      {
+       "id": "c229q",
+       "type": "onEntity",
+       "a": "p3",
+       "e1": "ih.circle"
+      },
+      {
+       "id": "c3is2",
+       "type": "onEntity",
+       "a": "p4",
+       "e1": "ih.circle"
+      },
+      {
+       "id": "c42is",
+       "type": "onEntity",
+       "a": "p5",
+       "e1": "ih.circle"
+      },
+      {
+       "id": "c5p1n",
+       "type": "onEntity",
+       "a": "p6",
+       "e1": "ih.circle"
+      },
+      {
+       "id": "c67hn",
+       "type": "equal",
+       "e1": "ih.0",
+       "e2": "ih.1"
+      },
+      {
+       "id": "c7w15",
+       "type": "equal",
+       "e1": "ih.0",
+       "e2": "ih.2"
+      },
+      {
+       "id": "c8axw",
+       "type": "equal",
+       "e1": "ih.0",
+       "e2": "ih.3"
+      },
+      {
+       "id": "c924p",
+       "type": "equal",
+       "e1": "ih.0",
+       "e2": "ih.4"
+      },
+      {
+       "id": "c10ytf",
+       "type": "equal",
+       "e1": "ih.0",
+       "e2": "ih.5"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "polygon",
+       "id": "ih",
+       "center": [
+        0,
+        0
+       ],
+       "radius": 37.23,
+       "sides": 6,
+       "angle": 0
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": {
+      "face": "top"
+     }
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"face\",\"part\":\"f3hole\",\"n\":[0,0,1],\"p\":[0,0,95]}]"
+    }
+   }
+  },
+  {
+   "id": "f5ks0z",
+   "type": "extrude",
+   "name": "pocket",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f4or32",
+      "pt": [
+       -4.736951571734001e-15,
+       -2.3684757858670005e-15
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "blind",
+    "depth": "93",
+    "flip": true,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "inner_hex"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f4or32\",\"pt\":[-4.736951571734001e-15,-2.3684757858670005e-15]}]"
+    }
+   }
+  },
+  {
+   "id": "f6ddha",
+   "type": "sketch",
+   "name": "cable_notch",
+   "params": {
+    "plane": [
+     {
+      "kind": "plane",
+      "id": "right"
+     }
+    ],
+    "data": {
+     "pts": [
+      {
+       "id": "p1",
+       "x": 0,
+       "y": 80
+      },
+      {
+       "id": "p2",
+       "x": 0,
+       "y": 105
+      },
+      {
+       "id": "p3",
+       "x": -7,
+       "y": 80
+      },
+      {
+       "id": "p4",
+       "x": -7,
+       "y": 105
+      },
+      {
+       "id": "p5",
+       "x": 7,
+       "y": 105
+      },
+      {
+       "id": "p6",
+       "x": 7,
+       "y": 80
+      }
+     ],
+     "ents": [
+      {
+       "id": "n.line1",
+       "type": "line",
+       "p1": "p3",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "n.arc2",
+       "type": "arc",
+       "c": "p2",
+       "p1": "p5",
+       "p2": "p4",
+       "construction": false
+      },
+      {
+       "id": "n.line2",
+       "type": "line",
+       "p1": "p5",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "n.arc1",
+       "type": "arc",
+       "c": "p1",
+       "p1": "p3",
+       "p2": "p6",
+       "construction": false
+      },
+      {
+       "id": "n.axis",
+       "type": "line",
+       "p1": "p1",
+       "p2": "p2",
+       "construction": true
+      }
+     ],
+     "cons": [
+      {
+       "id": "c0cpz",
+       "type": "tangent",
+       "e1": "n.line1",
+       "e2": "n.arc1"
+      },
+      {
+       "id": "c1tgi",
+       "type": "tangent",
+       "e1": "n.line1",
+       "e2": "n.arc2"
+      },
+      {
+       "id": "c2n4c",
+       "type": "tangent",
+       "e1": "n.line2",
+       "e2": "n.arc1"
+      },
+      {
+       "id": "c3suy",
+       "type": "tangent",
+       "e1": "n.line2",
+       "e2": "n.arc2"
+      },
+      {
+       "id": "c4t0m",
+       "type": "equal",
+       "e1": "n.arc1",
+       "e2": "n.arc2"
+      },
+      {
+       "id": "c41mq",
+       "type": "parallel",
+       "e1": "n.line1",
+       "e2": "n.axis"
+      }
+     ]
+    },
+    "spec": {
+     "entities": [
+      {
+       "type": "slot",
+       "id": "n",
+       "radius": 7,
+       "center1": [
+        0,
+        80
+       ],
+       "center2": [
+        0,
+        105
+       ]
+      }
+     ],
+     "constraints": []
+    },
+    "__sel": {
+     "plane": "right"
+    },
+    "__selres": {
+     "plane": "[{\"kind\":\"plane\",\"id\":\"right\"}]"
+    }
+   }
+  },
+  {
+   "id": "f7ku57",
+   "type": "extrude",
+   "name": "notch",
+   "params": {
+    "entities": [
+     {
+      "kind": "region",
+      "sketch": "f6ddha",
+      "pt": [
+       0.2737386578147906,
+       88.19834036630402
+      ]
+     }
+    ],
+    "op": "remove",
+    "endType": "symmetric",
+    "depth": "100",
+    "flip": false,
+    "depth2On": false,
+    "depth2": "10",
+    "targets": [],
+    "__sel": {
+     "entities": {
+      "sketch": "cable_notch"
+     }
+    },
+    "__selres": {
+     "entities": "[{\"kind\":\"region\",\"sketch\":\"f6ddha\",\"pt\":[0.2737386578147906,88.19834036630402]}]"
+    }
+   }
+  },
+  {
+   "id": "fafxb9",
+   "type": "chamfer",
+   "name": "first_layer_chamfer",
+   "params": {
+    "edges": [
+     {
+      "kind": "edge",
+      "part": "f3hole",
+      "a": [
+       2.4492935992912173e-15,
+       40,
+       0
+      ],
+      "b": [
+       34.64101791381836,
+       20,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3hole",
+      "a": [
+       34.64101791381836,
+       -20,
+       0
+      ],
+      "b": [
+       34.64101791381836,
+       20,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3hole",
+      "a": [
+       -34.64101791381836,
+       -20,
+       0
+      ],
+      "b": [
+       -34.64101791381836,
+       20,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3hole",
+      "a": [
+       2.4492935992912173e-15,
+       40,
+       0
+      ],
+      "b": [
+       -34.64101791381836,
+       20,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3hole",
+      "a": [
+       -34.64101791381836,
+       -20,
+       0
+      ],
+      "b": [
+       -7.347880374357178e-15,
+       -40,
+       0
+      ]
+     },
+     {
+      "kind": "edge",
+      "part": "f3hole",
+      "a": [
+       34.64101791381836,
+       -20,
+       0
+      ],
+      "b": [
+       -7.347880374357178e-15,
+       -40,
+       0
+      ]
+     }
+    ],
+    "distance": "0.8",
+    "asym": false,
+    "distance2": "4",
+    "__sel": {
+     "edges": {
+      "edges_of": "-z"
+     }
+    },
+    "__selres": {
+     "edges": "[{\"kind\":\"edge\",\"part\":\"f3hole\",\"a\":[2.4492935992912173e-15,40,0],\"b\":[34.64101791381836,20,0]},{\"kind\":\"edge\",\"part\":\"f3hole\",\"a\":[34.64101791381836,-20,0],\"b\":[34.64101791381836,20,0]},{\"kind\":\"edge\",\"part\":\"f3hole\",\"a\":[-34.64101791381836,-20,0],\"b\":[-34.64101791381836,20,0]},{\"kind\":\"edge\",\"part\":\"f3hole\",\"a\":[2.4492935992912173e-15,40,0],\"b\":[-34.64101791381836,20,0]},{\"kind\":\"edge\",\"part\":\"f3hole\",\"a\":[-34.64101791381836,-20,0],\"b\":[-7.347880374357178e-15,-40,0]},{\"kind\":\"edge\",\"part\":\"f3hole\",\"a\":[34.64101791381836,-20,0],\"b\":[-7.347880374357178e-15,-40,0]}]"
+    }
+   }
+  }
+ ],
+ "rollback": null,
+ "partProps": {
+  "f3hole": {
+   "name": "Hive Hex Desk Organizer",
+   "color": "#e8a33d",
+   "material": "pla",
+   "hidden": false
+  }
+ },
+ "vis": {},
+ "counters": {
+  "sketch": 3,
+  "extrude": 3,
+  "chamfer": 1
+ }
+}
